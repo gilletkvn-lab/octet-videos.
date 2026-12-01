@@ -170,9 +170,9 @@ def chip(d, s, cy, col, alpha):
 def sc_intro(d, t, dur, tx, img):
     a = scene_alpha(t, dur, fin=.2)
     chip(d, tx["tag"], 640, COL["red"], 255 * a * ease_out(prog(t, 0, .3)))
-    ba = ease_out(prog(t, .2, .4)) * a
+    ba = ease_out(prog(t, 0, .2)) * a
     glitch_text(d, tx["big"], font("InterDisplay-Black.otf", 150), 900, COL["text"], 255 * ba, t, 1.5 if t < 1 else .6)
-    draw_rich(d, tx["sub"], font("InterDisplay-SemiBold.otf", 66), 1080, alpha=int(255 * a), reveal=prog(t, .7, .9))
+    draw_rich(d, tx["sub"], font("InterDisplay-SemiBold.otf", 66), 1080, alpha=int(255 * a), reveal=prog(t, .3, .6))
     # lignes de scan
     for i in range(6):
         yy = (t * 900 + i * 330) % H
@@ -264,7 +264,7 @@ def sc_news(d, t, dur, tx, img, sc):
     a = scene_alpha(t, dur)
     chip(d, tx["chip"], 420, COL["red"], 255 * a * ease_out(prog(t, 0, .35)))
     T(d, (W - 150, 160), f"{sc['n']}/{sc.get('of', 3)}", font=font("InterDisplay-Bold.otf", 44), fill=COL["muted"] + (int(255 * a),))
-    p = ease_in_out(prog(t, .5, 2.4))
+    p = ease_in_out(prog(t, .3, 1.6))
     ia = ease_out(prog(t, .2, .5)) * a
     {"fridge": icon_fridge, "ai": icon_ai, "gov": icon_gov, "cloud": icon_cloud, "gift": icon_gift}[sc["icon"]](d, W / 2, 740, p, ia, t)
     big_f = font("InterDisplay-Black.otf", 150)
@@ -275,7 +275,7 @@ def sc_news(d, t, dur, tx, img, sc):
         if "count_fmt" in sc: txt = sc["count_fmt"].format(v)
         glitch_text(d, txt, big_f, 1040, COL["red"] if sc["icon"] != "ai" else COL["amber"], 255 * ia, t, .5)
     else:
-        sa = ease_out(prog(t, 1.4, .25))
+        sa = ease_out(prog(t, .6, .25))
         if sa > 0:
             f = fit(d, tx["stamp"], "InterDisplay-Black.otf", int(150 + 60 * (1 - sa)), 900)
             w = d.textlength(tx["stamp"], font=f)
@@ -283,7 +283,7 @@ def sc_news(d, t, dur, tx, img, sc):
                                 outline=COL["red"] + (int(255 * a * sa),), width=8)
             ctext(d, tx["stamp"], f, 1040, COL["red"], 255 * a * sa, -8)
     ctext(d, tx["label"], font("InterDisplay-SemiBold.otf", 54), 1150, COL["muted"], 255 * ia)
-    draw_rich(d, tx["line"], font("InterDisplay-Bold.otf", 56), 1375, maxw=920, alpha=int(255 * a), accent="red", reveal=prog(t, 1.6, 2.2))
+    draw_rich(d, tx["line"], font("InterDisplay-Bold.otf", 56), 1375, maxw=920, alpha=int(255 * a), accent="red", reveal=prog(t, 1.0, 1.8))
     ctext(d, tx["src"], font("Inter-Medium.otf", 34), 1550, COL["muted"], 200 * a * ease_out(prog(t, 2.5, .5)))
 
 def render_frame(ep, lang, t):

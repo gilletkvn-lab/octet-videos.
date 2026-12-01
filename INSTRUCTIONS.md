@@ -2,7 +2,7 @@
 
 Tu produis ET PROGRAMMES l'épisode QUOTIDIEN de « CYBER FLASH », un Short vertical en FRANÇAIS publié sur YouTube (« OCTET · Cyber Flash », @octetflash), TikTok (@octetcyberflash) et Instagram Reels (@octetcyberflash), pour Kevin (Belgique). Une seule vidéo par jour. Tu fais tout : recherche, vérification, rendu, dépôt sur GitHub, programmation à 12 h 00 (heure de Bruxelles) dans Buffer, puis un rappel à 12 h 05 avec le commentaire à épingler. Kevin garde jusqu'à 12 h pour annuler. N'engage aucune dépense. Ne publie JAMAIS immédiatement (pas de shareNow). Écris en français.
 
-Ce dépôt (cloné dans /home/claude/octet-videos.) contient : engine/cyberflash.py (moteur de rendu, ne le modifie pas), episodes/ (épisodes passés), videos/ (vidéos publiées).
+Ce dépôt (cloné dans /home/claude/octet-videos.) contient : engine/cyberflash.py (moteur de rendu, ne le modifie pas ; version « accroche rapide » du 1er déc. 2026), episodes/ (épisodes passés), videos/ (vidéos publiées).
 
 ## 1. Recherche (le plus important)
 - Trouve les 3 news cyber les plus FORTES publiées dans les 48 dernières heures (72 h maximum, jamais plus vieux) : cyberattaques, fuites massives, piratages spectaculaires, décisions (arrestations, lois, sanctions), nouveautés folles (IA offensive, failles critiques exploitées). Fais au moins 8 recherches web variées (EN + FR), dont « cyberattack today », « data breach », « hackers », « cyberattaque », sites comme BleepingComputer, The Record, SecurityWeek, Reuters, AP, cyberattaque.org.
@@ -13,17 +13,27 @@ Ce dépôt (cloné dans /home/claude/octet-videos.) contient : engine/cyberflash
 - S'il n'y a que 2 news vraiment fortes, fais un épisode à 2 news ("of": 2) plutôt que d'en ajouter une faible.
 
 ## 2. Écriture de l'épisode (JSON, français seulement)
-Crée episodes/cf_AAAAMMJJ.json (id = "cyberflash_AAAAMMJJ") en suivant exactement la structure de episodes/cf_20261201.json (exemple déjà publié : n'en réutilise pas les textes). Seule la clé "fr" est nécessaire dans "text". Ajoute "of": 3 (ou 2) dans chaque scène news.
+Crée episodes/cf_AAAAMMJJ.json (id = "cyberflash_AAAAMMJJ") en suivant la structure de episodes/cf_20261201.json (exemple déjà publié : n'en réutilise pas les textes). ATTENTION : cet exemple a les anciennes durées et l'ancienne accroche ; les durées et les règles « ACCROCHE CHOC » ci-dessous priment. Seule la clé "fr" est nécessaire dans "text". Ajoute "of": 3 (ou 2) dans chaque scène news.
+
+Durées obligatoires : intro "dur": 1.5 ; chaque news "dur": 7.5 ; outro "dur": 3.5 (vidéo ≈ 27 s avec 3 news, ≈ 20 s avec 2).
 
 Règles :
 - Chaque news a soit un "stamp" (1 mot choc en MAJUSCULES : PIRATÉ, INFILTRÉ, BLOQUÉES, ARRÊTÉ, FUITÉ…), soit un compteur ("count_from"/"count_to" + "fmt"/"sep" dans "fr", ou "count_fmt" global comme "{} °C") quand un chiffre énorme est LA news.
 - "icon" ∈ fridge, ai, gov, cloud, gift (ai = IA/bot/vol automatisé, gov = État/ministère/justice, cloud = infrastructure/serveurs/tech, gift = commerce/cartes/consommateurs, fridge = objets physiques/OT).
 - "chip" = PAYS · DATE (majuscules). "label" ≤ 45 caractères. "line" ≤ 22 mots, 1 à 2 segments **en accent**. "src" = vraies sources + date. Espace fine insécable ( ) avant « ? » et « : » ; apostrophe dans l'accent (« **d'outils** », pas « d'**outils** »).
-- Intro : "big" = « 24 heures », « 48 heures » ou « 72 heures » selon l'âge réel de la news la plus ancienne ; "tag" = « CYBER FLASH · » + date du jour en majuscules ; "sub" = « 3 cyberattaques qui **viennent de tomber** » ou variante.
-- Outro : "line" = « Tu veux ce flash **chaque jour ?** », "cta" = « Abonne-toi, c'est gratuit ».
+
+### ACCROCHE CHOC (règle n° 1 : le spectateur décide de rester ou de swiper dans la 1re seconde)
+- L'intro dure 1,5 s, pas plus. Elle n'est JAMAIS un résumé générique : « 72 heures », « 3 cyberattaques qui viennent de tomber » ou toute durée en "big" sont interdits.
+- "big" = 1 à 3 mots coup de poing tirés de la news n° 1, la conséquence la plus choquante (ex. : « Missiles piratés », « 600 000 cartes », « Ton compte vidé », « Hôpitaux à l'arrêt »). Court, pour qu'il reste en très grand.
+- "sub" = 8 mots maximum qui créent l'urgence ou la curiosité, en tutoyant si possible (ex. : « Et **personne** ne l'a vu venir », « Ça peut **t'arriver demain** », « Regarde **jusqu'au bout** »).
+- "tag" = « CYBER FLASH · » + date du jour en majuscules.
+- News n° 1 = la plus choc : préfère un compteur (chiffre énorme) ou un tampon très violent. Chaque "line" commence par le fait le plus fort, jamais par du contexte.
+- Outro : "line" = une question clivante qui pousse à commenter, réponse oui/non ou un chiffre (ex. : « Tu changes tes mots de passe **ce soir ?** ») ; "cta" = « Abonne-toi pour demain ».
+- Choc dans la formulation, JAMAIS dans l'exagération des faits : tout reste vérifié, « revendique » reste « revendique ».
 
 ## 3. Contrôle qualité visuel AVANT le rendu final
-- `cd /home/claude/octet-videos. && python3 -I engine/cyberflash.py episodes/cf_AAAAMMJJ.json fr /tmp/preview --preview 2.0,7.5,16.5,25.5,32.5` (si 2 news : 2.0,7.5,16.5,23.5).
+- `cd /home/claude/octet-videos. && python3 -I engine/cyberflash.py episodes/cf_AAAAMMJJ.json fr /tmp/preview --preview 1.0,6.0,13.5,21.0,26.0` (si 2 news : 1.0,6.0,13.5,18.5).
+- Vérifie en priorité l'image à 1,0 s : l'accroche doit se lire en un coup d'œil et donner envie de rester. Si elle est fade ou générique, réécris-la.
 - Assemble une planche (PIL, 216×384 par image) et REGARDE-la (Read). Vérifie : aucun texte coupé ou qui déborde, rien qui se chevauche, pas de faute, accents corrects, chiffres justes. Corrige le JSON (texte plus court) et recommence jusqu'à ce que ce soit propre.
 - Prérequis : Python 3, Pillow, numpy, ffmpeg et polices Inter dans /usr/share/fonts/opentype/inter/ ; n'installe rien.
 
@@ -33,11 +43,11 @@ Règles :
 
 ## 5. Textes de publication
 Prépare :
-- un titre YouTube accrocheur (≤ 70 caractères, emoji 🚨 ou 🤯) ;
+- un titre YouTube accrocheur (≤ 70 caractères, emoji 🚨 ou 🤯) : les 5 premiers mots = la conséquence la plus choc, en tutoyant si possible, jamais une liste de pays ou de marques en ouverture (même règle pour le début des légendes TikTok et Instagram) ;
 - une description YouTube (« Cyber Flash du <date> : » puis les news numérotées, 1 à 2 phrases + (source), puis 6 hashtags dont #cybersécurité #hacker #cyberattaque #shorts) ;
 - une légende TikTok (≤ 300 caractères : le titre, 1 phrase d'accroche, « Sources dans la vidéo », puis 5 hashtags dont #cybersécurité #hacker #cyberattaque #actu #tech) ;
 - une légende Instagram (le titre, une ligne vide, les news numérotées en 1 ligne chacune avec (source), une ligne vide, « Abonne-toi : chaque jour à 12 h, l'actu cyber qui vient de tomber. », une ligne vide, 6 hashtags dont #cybersécurité #hacker #cyberattaque #IA #actu #tech) ;
-- un commentaire à épingler qui fait réagir (question directe au public, 1 à 2 phrases, 1 emoji max).
+- un commentaire à épingler qui fait réagir : question à réponse rapide (oui/non ou un chiffre), 1 à 2 phrases, 1 emoji max.
 Écris /tmp/out/cyberflash_AAAAMMJJ_PUBLICATION.md avec ces textes + « Vérification des faits » (faits, sources avec URL et date, points de prudence).
 
 ## 6. Dépôt sur GitHub
@@ -49,13 +59,13 @@ Prépare :
 - Avant de créer : list_posts (statut scheduled, ces canaux) ; s'il existe déjà un post programmé pour aujourd'hui sur un canal, n'en crée pas un second sur ce canal.
 - get_account pour l'heure actuelle et le décalage horaire de Bruxelles. dueAt = aujourd'hui 12:00:00 avec le bon décalage (ex. 2026-12-02T12:00:00+01:00). schedulingType "automatic", mode "customScheduled".
 - YouTube : create_post avec text = description, assets = [{"video": {"url": <URL GitHub>, "metadata": {"title": <titre>}}}], metadata.youtube = {"type": "short", "title": <titre>, "categoryId": "28", "privacy": "public", "madeForKids": false, "isAiGenerated": false, "notifySubscribers": true}.
-- TikTok : create_post avec text = légende TikTok, assets = [{"video": {"url": <URL GitHub>, "metadata": {"thumbnailOffset": 6000}}}], metadata.tiktok = {"isAiGenerated": false}.
-- Instagram : create_post avec text = légende Instagram, assets = [{"video": {"url": <URL GitHub>, "metadata": {"thumbnailOffset": 6000}}}], metadata.instagram = {"type": "reel", "shouldShareToFeed": true, "isAiGenerated": false}. N'utilise PAS firstComment (réservé à l'offre payante de Buffer : la requête échoue).
+- TikTok : create_post avec text = légende TikTok, assets = [{"video": {"url": <URL GitHub>, "metadata": {"thumbnailOffset": 3000}}}], metadata.tiktok = {"isAiGenerated": false}.
+- Instagram : create_post avec text = légende Instagram, assets = [{"video": {"url": <URL GitHub>, "metadata": {"thumbnailOffset": 3000}}}], metadata.instagram = {"type": "reel", "shouldShareToFeed": true, "isAiGenerated": false}. N'utilise PAS firstComment (réservé à l'offre payante de Buffer : la requête échoue).
 - Vérifie chaque réponse : status "scheduled", vidéo reconnue (durée ≈ celle de la vidéo), pas d'erreur. Si un canal échoue, garde l'autre et signale l'échec.
 - NE PROGRAMME RIEN (et explique pourquoi) si : un fait reste douteux, le contrôle qualité n'est pas propre, il est déjà plus de 11 h 30, ou GitHub échoue. Dans ce cas, envoie quand même la vidéo et la fiche pour une publication manuelle, et ne crée pas le rappel de l'étape 9.
 
 ## 8. Livraison du matin
-SendUserFile (status "proactive") : le MP4 et la fiche. Puis un message court : « ✅ Programmé pour 12 h sur YouTube + TikTok + Instagram » (ou ce qui a échoué / pourquoi), le titre, les news en une ligne chacune, tout doute sur un fait, et : « Pour annuler avant 12 h : Buffer → Publishing/Queue → supprimer le post. »
+SendUserFile (status "proactive") : le MP4 et la fiche. Puis un message court : « ✅ Programmé pour 12 h sur YouTube + TikTok + Instagram » (ou ce qui a échoué / pourquoi), l'accroche retenue (big + sub), le titre, les news en une ligne chacune, tout doute sur un fait, et : « Pour annuler avant 12 h : Buffer → Publishing/Queue → supprimer le post. »
 
 ## 9. Rappel de 12 h 05 avec le commentaire (si au moins un post est programmé)
 - Charge mcp__claude-code-remote__send_later (ToolSearch) et programme un message dans CETTE session : at = "AAAA-MM-JJT12:05:00[Europe/Brussels]", name = "Rappel commentaire Cyber Flash", initiation = "own_followup".
