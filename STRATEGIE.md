@@ -6,6 +6,7 @@ Kevin a confié toutes les décisions de contenu et de stratégie à Claude (1er
 - Promesse : « L'actu cyber qui TE concerne, en 25 secondes, chaque jour à 12 h. »
 - Public : grand public francophone (Belgique, France). Pas les experts.
 - Ton : choc, direct, tutoiement. Faits toujours vérifiés : le choc est dans la formulation, jamais dans les faits.
+- Direction artistique : décidée par Claude seul (Kevin ne fournit pas de références). Toute évolution de DA se teste comme un changement de la semaine, avec un aperçu vérifié avant de pousser.
 - Identité : même nom (« OCTET · Cyber Flash »), même @, même logo et même bio sur les 3 plateformes.
 
 ## Règles de décision
@@ -36,7 +37,6 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 - [ ] Même nom « OCTET · Cyber Flash » et même photo de profil (logo 8 bits OCTET) sur les 3 plateformes (5 min).
 - [ ] Même bio sur les 3 : « 🚨 L'actu cyber qui te concerne, chaque jour à 12 h · 🇧🇪🇫🇷 · Sources vérifiées » (5 min).
 - [ ] S'abonner, avec les comptes OCTET, à ≈ 20 comptes cyber : YouTube Micode, Korben, IT-Connect, Waked XY, Les Tutos de Processus, Seytonic, John Hammond, NetworkChuck, David Bombal ; TikTok @cybersecuritygirl, @cybersecuritystories, @rossbrouse, Micode ; Instagram Caitlin Sarian, @thecybersecurityhub, Safeonweb, Cybermalveillance.gouv.fr, ANSSI. Vérifier chaque compte avant (pas de faux) (15 min).
-- [ ] Envoyer à Claude 3 ou 4 captures du Reel Facebook dont la DA plaît à Kevin (5 min).
 
 ## Journal
 ### 1er déc. 2026 — épisode 1 (format 3 news, intro « 72 heures », 34,5 s)
