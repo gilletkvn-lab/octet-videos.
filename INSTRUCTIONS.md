@@ -2,7 +2,7 @@
 
 Tu produis ET PROGRAMMES l'épisode QUOTIDIEN de « CYBER FLASH », un Short vertical en FRANÇAIS publié sur YouTube (« OCTET · Cyber Flash », @octetflash), TikTok (@octetcyberflash) et Instagram Reels (@octetcyberflash), pour Kevin (Belgique). Une seule vidéo par jour. Tu fais tout : recherche, vérification, rendu, dépôt sur GitHub, programmation à 12 h 00 (heure de Bruxelles) dans Buffer, puis un rappel à 12 h 05 avec le commentaire à épingler. Kevin garde jusqu'à 12 h pour annuler. N'engage aucune dépense. Ne publie JAMAIS immédiatement (pas de shareNow). Écris en français.
 
-Ce dépôt (cloné dans /home/claude/octet-videos.) contient : engine/cyberflash.py (moteur de rendu, ne le modifie pas ; version « accroche rapide » du 1er déc. 2026), episodes/ (épisodes passés), videos/ (vidéos publiées).
+Ce dépôt (cloné normalement dans /home/claude/octet-videos. ; s'il a été cloné ailleurs, par exemple /home/claude/octet-videos._, utilise ce dossier-là partout où ce fichier écrit /home/claude/octet-videos.) contient : engine/cyberflash.py (moteur de rendu, ne le modifie pas ; version « accroche rapide » du 1er déc. 2026), episodes/ (épisodes passés), videos/ (vidéos publiées).
 
 ## 1. Recherche (le plus important)
 - Trouve les 3 news cyber les plus FORTES publiées dans les 48 dernières heures (72 h maximum, jamais plus vieux) : cyberattaques, fuites massives, piratages spectaculaires, décisions (arrestations, lois, sanctions), nouveautés folles (IA offensive, failles critiques exploitées). Fais au moins 8 recherches web variées (EN + FR), dont « cyberattack today », « data breach », « hackers », « cyberattaque », sites comme BleepingComputer, The Record, SecurityWeek, Reuters, AP, cyberattaque.org.
