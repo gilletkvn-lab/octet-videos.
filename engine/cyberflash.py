@@ -307,6 +307,7 @@ SR = 44100
 def note(m): return 440 * 2 ** ((m - 69) / 12)
 
 def synth_music(ep, total, path, seed=7):
+    """Musique conçue pour les haut-parleurs de téléphone : l'essentiel de l'énergie entre 200 Hz et 5 kHz."""
     rng = np.random.default_rng(seed)
     n = int(total * SR); t = np.arange(n) / SR
     out = np.zeros((n, 2))
@@ -314,51 +315,63 @@ def synth_music(ep, total, path, seed=7):
     chords = [[57, 60, 64, 69], [53, 57, 60, 65], [48, 55, 60, 64], [55, 59, 62, 67]]  # Am F C G
     if ep.get("mood") == "dark":
         bpm = 100; beat = 60 / bpm; bar = beat * 4
-        chords = [[45, 52, 57, 60], [41, 48, 53, 57], [50, 53, 57, 62], [40, 47, 52, 56]]  # Am F Dm E (grave)
+        chords = [[57, 60, 64, 69], [53, 57, 60, 65], [50, 53, 57, 62], [52, 56, 59, 64]]  # Am F Dm E
     seg = bar * 2
+    def saw(f, tt, ph=0.0, nh=8):
+        return sum(np.sin(2*np.pi*f*k*tt + ph*k) / k for k in range(1, nh + 1))
     for i in range(int(total / seg) + 1):
         s0 = i * seg; ch = chords[i % 4]
         a, b = int(s0 * SR), min(n, int((s0 + seg + 1.2) * SR))
         if a >= n: break
         tt = np.arange(b - a) / SR
-        env = np.minimum(tt / 0.9, 1) * np.clip((seg + 1.2 - tt) / 1.2, 0, 1)
-        for k, m in enumerate(ch):
-            for det, pan in ((-0.07, .3), (0.07, .7)):
-                f = note(m) * 2 ** (det / 12)
-                ph = rng.uniform(0, 6.28)
-                w = np.sin(2*np.pi*f*tt + ph) + .35*np.sin(4*np.pi*f*tt + ph) + .12*np.sin(6*np.pi*f*tt)
-                sig = w * env * 0.035
+        env = np.minimum(tt / 0.6, 1) * np.clip((seg + 1.2 - tt) / 1.2, 0, 1)
+        # nappe (médiums, riche en harmoniques)
+        for m in ch:
+            for det, pan in ((-0.08, .3), (0.08, .7)):
+                f = note(m + 12) * 2 ** (det / 12)
+                sig = saw(f, tt, rng.uniform(0, 6.28), 6) * env * 0.022
                 out[a:b, 0] += sig * (1 - pan); out[a:b, 1] += sig * pan
-        # basse
+        # basse audible sur téléphone (fondamentale + harmoniques)
         f = note(ch[0] - 12)
-        bs = np.sin(2*np.pi*f*tt) * env * 0.12
+        bs = (0.35*np.sin(2*np.pi*f*tt) + 0.5*np.sin(4*np.pi*f*tt) + 0.35*np.sin(6*np.pi*f*tt) + 0.2*np.sin(8*np.pi*f*tt)) * env * 0.09
         out[a:b] += bs[:, None]
-    # pulsation (après le hook)
+    # arpège pincé (aigus, porte l'énergie sur mobile)
     start = ep["scenes"][0]["dur"]
+    step = beat / 2; k = 0; s = start
+    while s < total - 2.0:
+        ch = chords[int(s / seg) % 4]
+        m = ch[[0, 1, 2, 3, 2, 1, 3, 2][k % 8]] + 24
+        a = int(s * SR); L = int(.35 * SR); b = min(n, a + L)
+        tt = np.arange(b - a) / SR
+        f = note(m)
+        pl = (np.sin(2*np.pi*f*tt) + .5*np.sin(4*np.pi*f*tt) + .25*np.sin(6*np.pi*f*tt)) * np.exp(-tt * 9) * 0.075
+        pan = .35 if k % 2 else .65
+        out[a:b, 0] += pl * (1 - pan); out[a:b, 1] += pl * pan
+        k += 1; s += step
+    # pulsation : kick avec attaque (clic) + charleston
     nb = int((total - start) / beat)
     for i in range(nb):
         s = start + i * beat
         if s > total - 2.5: break
-        a = int(s * SR); L = int(.28 * SR); b = min(n, a + L)
+        a = int(s * SR); L = int(.22 * SR); b = min(n, a + L)
         tt = np.arange(b - a) / SR
-        fr = 45 + 75 * np.exp(-tt * 30)
-        k = np.sin(2*np.pi*np.cumsum(fr)/SR) * np.exp(-tt * 14) * 0.32
-        out[a:b] += k[:, None]
-        # hat sur contretemps
-        h0 = int((s + beat/2) * SR); hL = int(.06 * SR); h1 = min(n, h0 + hL)
+        fr = 90 + 160 * np.exp(-tt * 35)
+        kk = np.sin(2*np.pi*np.cumsum(fr)/SR) * np.exp(-tt * 16) * 0.22
+        clk = np.diff(rng.standard_normal(b - a), prepend=0) * np.exp(-tt * 300) * 0.12
+        out[a:b] += (kk + clk)[:, None]
+        h0 = int((s + beat/2) * SR); hL = int(.05 * SR); h1 = min(n, h0 + hL)
         if h0 < n:
-            nz = rng.standard_normal(h1 - h0); nz = np.diff(nz, prepend=0)
-            out[h0:h1] += (nz * np.exp(-np.arange(h1-h0)/SR * 70) * 0.035)[:, None]
-    # impacts aux changements de scène
+            nz = np.diff(rng.standard_normal(h1 - h0), prepend=0)
+            out[h0:h1] += (nz * np.exp(-np.arange(h1-h0)/SR * 80) * 0.06)[:, None]
+    # transitions : impact médium + souffle
     acc = 0
     for sc in ep["scenes"][:-1]:
         acc += sc["dur"]
-        a = int(acc * SR); b = min(n, a + int(1.2 * SR)); tt = np.arange(b - a) / SR
-        boom = np.sin(2*np.pi*(38 + 40*np.exp(-tt*8))*tt) * np.exp(-tt * 4) * 0.25
+        a = int(acc * SR); b = min(n, a + int(.9 * SR)); tt = np.arange(b - a) / SR
+        boom = (np.sin(2*np.pi*(110 + 220*np.exp(-tt*10))*tt) + .4*np.sin(2*np.pi*(330 + 330*np.exp(-tt*10))*tt)) * np.exp(-tt * 6) * 0.18
         out[a:b] += boom[:, None]
-        # petit « whoosh » avant
-        w0 = max(0, a - int(.5 * SR)); wn = rng.standard_normal(a - w0)
-        wn = np.convolve(wn, np.ones(30)/30, mode="same") * np.linspace(0, 1, a - w0) ** 2 * 0.25
+        w0 = max(0, a - int(.5 * SR)); wn = np.diff(rng.standard_normal(a - w0), prepend=0)
+        wn = wn * np.linspace(0, 1, a - w0) ** 2 * 0.05
         out[w0:a] += wn[:, None]
     fade_in = np.minimum(t / .4, 1); fade_out = np.clip((total - t) / 1.8, 0, 1)
     out *= (fade_in * fade_out)[:, None]
@@ -388,7 +401,7 @@ def main():
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-",
            "-i", wav,
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart",
-           "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+           "-af", "highpass=f=90,loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.84", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
            "-shortest", base + ".mp4"]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     nf = int(round(total * fps))
