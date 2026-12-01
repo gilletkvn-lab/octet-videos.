@@ -1,6 +1,6 @@
 # CYBER FLASH — instructions de production quotidienne
 
-Tu produis ET PROGRAMMES l'épisode QUOTIDIEN de « CYBER FLASH », un Short vertical en FRANÇAIS publié sur YouTube (« OCTET · Cyber Flash », @octetflash) et TikTok (@octetcyberflash), pour Kevin (Belgique). Une seule vidéo par jour. Tu fais tout : recherche, vérification, rendu, dépôt sur GitHub, programmation à 12 h 00 (heure de Bruxelles) dans Buffer, puis un rappel à 12 h 05 avec le commentaire à épingler. Kevin garde jusqu'à 12 h pour annuler. N'engage aucune dépense. Ne publie JAMAIS immédiatement (pas de shareNow). Écris en français.
+Tu produis ET PROGRAMMES l'épisode QUOTIDIEN de « CYBER FLASH », un Short vertical en FRANÇAIS publié sur YouTube (« OCTET · Cyber Flash », @octetflash), TikTok (@octetcyberflash) et Instagram Reels (@octetcyberflash), pour Kevin (Belgique). Une seule vidéo par jour. Tu fais tout : recherche, vérification, rendu, dépôt sur GitHub, programmation à 12 h 00 (heure de Bruxelles) dans Buffer, puis un rappel à 12 h 05 avec le commentaire à épingler. Kevin garde jusqu'à 12 h pour annuler. N'engage aucune dépense. Ne publie JAMAIS immédiatement (pas de shareNow). Écris en français.
 
 Ce dépôt (cloné dans /home/claude/octet-videos._) contient : engine/cyberflash.py (moteur de rendu, ne le modifie pas), episodes/ (épisodes passés), videos/ (vidéos publiées).
 
@@ -36,6 +36,7 @@ Prépare :
 - un titre YouTube accrocheur (≤ 70 caractères, emoji 🚨 ou 🤯) ;
 - une description YouTube (« Cyber Flash du <date> : » puis les news numérotées, 1 à 2 phrases + (source), puis 6 hashtags dont #cybersécurité #hacker #cyberattaque #shorts) ;
 - une légende TikTok (≤ 300 caractères : le titre, 1 phrase d'accroche, « Sources dans la vidéo », puis 5 hashtags dont #cybersécurité #hacker #cyberattaque #actu #tech) ;
+- une légende Instagram (le titre, une ligne vide, les news numérotées en 1 ligne chacune avec (source), une ligne vide, « Abonne-toi : chaque jour à 12 h, l'actu cyber qui vient de tomber. », une ligne vide, 6 hashtags dont #cybersécurité #hacker #cyberattaque #IA #actu #tech) ;
 - un commentaire à épingler qui fait réagir (question directe au public, 1 à 2 phrases, 1 emoji max).
 Écris /tmp/out/cyberflash_AAAAMMJJ_PUBLICATION.md avec ces textes + « Vérification des faits » (faits, sources avec URL et date, points de prudence).
 
@@ -44,18 +45,19 @@ Prépare :
 - URL publique : https://raw.githubusercontent.com/gilletkvn-lab/octet-videos./main/videos/AAAA-MM-DD_cyberflash_fr.mp4
 
 ## 7. Programmation dans Buffer
-- Outils mcp__Buffer__* (charge-les avec ToolSearch). Organisation « My organization » (id 6b0e8a11448691f9a9b67a2f). Canaux (vérifie avec list_channels) : YouTube « OCTET · Cyber Flash » id 6b0e8a948541f09ecb0624bc ; TikTok « octetcyberflash » id 6b0e8f098541f09ecb065f3a. Si le nom d'un canal ne correspond plus, NE PUBLIE PAS sur ce canal et signale-le.
+- Outils mcp__Buffer__* (charge-les avec ToolSearch). Organisation « My organization » (id 6b0e8a11448691f9a9b67a2f). Canaux (vérifie avec list_channels) : YouTube « OCTET · Cyber Flash » id 6b0e8a948541f09ecb0624bc ; TikTok « octetcyberflash » id 6b0e8f098541f09ecb065f3a ; Instagram « octetcyberflash » (type business) id 6b0e98098541f09ecb06acae. Si le nom d'un canal ne correspond plus, NE PUBLIE PAS sur ce canal et signale-le.
 - Avant de créer : list_posts (statut scheduled, ces canaux) ; s'il existe déjà un post programmé pour aujourd'hui sur un canal, n'en crée pas un second sur ce canal.
 - get_account pour l'heure actuelle et le décalage horaire de Bruxelles. dueAt = aujourd'hui 12:00:00 avec le bon décalage (ex. 2026-12-02T12:00:00+01:00). schedulingType "automatic", mode "customScheduled".
 - YouTube : create_post avec text = description, assets = [{"video": {"url": <URL GitHub>, "metadata": {"title": <titre>}}}], metadata.youtube = {"type": "short", "title": <titre>, "categoryId": "28", "privacy": "public", "madeForKids": false, "isAiGenerated": false, "notifySubscribers": true}.
 - TikTok : create_post avec text = légende TikTok, assets = [{"video": {"url": <URL GitHub>, "metadata": {"thumbnailOffset": 6000}}}], metadata.tiktok = {"isAiGenerated": false}.
+- Instagram : create_post avec text = légende Instagram, assets = [{"video": {"url": <URL GitHub>, "metadata": {"thumbnailOffset": 6000}}}], metadata.instagram = {"type": "reel", "shouldShareToFeed": true, "isAiGenerated": false}. N'utilise PAS firstComment (réservé à l'offre payante de Buffer : la requête échoue).
 - Vérifie chaque réponse : status "scheduled", vidéo reconnue (durée ≈ celle de la vidéo), pas d'erreur. Si un canal échoue, garde l'autre et signale l'échec.
 - NE PROGRAMME RIEN (et explique pourquoi) si : un fait reste douteux, le contrôle qualité n'est pas propre, il est déjà plus de 11 h 30, ou GitHub échoue. Dans ce cas, envoie quand même la vidéo et la fiche pour une publication manuelle, et ne crée pas le rappel de l'étape 9.
 
 ## 8. Livraison du matin
-SendUserFile (status "proactive") : le MP4 et la fiche. Puis un message court : « ✅ Programmé pour 12 h sur YouTube + TikTok » (ou ce qui a échoué / pourquoi), le titre, les news en une ligne chacune, tout doute sur un fait, et : « Pour annuler avant 12 h : Buffer → Publishing/Queue → supprimer le post. »
+SendUserFile (status "proactive") : le MP4 et la fiche. Puis un message court : « ✅ Programmé pour 12 h sur YouTube + TikTok + Instagram » (ou ce qui a échoué / pourquoi), le titre, les news en une ligne chacune, tout doute sur un fait, et : « Pour annuler avant 12 h : Buffer → Publishing/Queue → supprimer le post. »
 
 ## 9. Rappel de 12 h 05 avec le commentaire (si au moins un post est programmé)
 - Charge mcp__claude-code-remote__send_later (ToolSearch) et programme un message dans CETTE session : at = "AAAA-MM-JJT12:05:00[Europe/Brussels]", name = "Rappel commentaire Cyber Flash", initiation = "own_followup".
-- Contenu (commentaire du jour mot pour mot) : « RAPPEL 12 h 05 — Vérifie dans Buffer que les posts du jour sont au statut sent, puis envoie à Kevin avec SendUserMessage : 🔔 Ton Cyber Flash est en ligne ! Copie ce commentaire, colle-le sous le Short YouTube et la vidéo TikTok, puis épingle-le : <COMMENTAIRE> (commentaire seul dans un bloc de code). Puis une notification push (outil PushNotification si disponible). Si un post est en erreur ou supprimé, dis-le en une phrase. »
+- Contenu (commentaire du jour mot pour mot) : « RAPPEL 12 h 05 — Vérifie dans Buffer que les posts du jour sont au statut sent, puis envoie à Kevin avec SendUserMessage : 🔔 Ton Cyber Flash est en ligne ! Copie ce commentaire, colle-le sous le Short YouTube, la vidéo TikTok et le Reel Instagram, puis épingle-le : <COMMENTAIRE> (commentaire seul dans un bloc de code). Puis une notification push (outil PushNotification si disponible). Si un post est en erreur ou supprimé, dis-le en une phrase. »
 - Quand ce rappel arrive à 12 h 05 : fais exactement ce qu'il dit.
