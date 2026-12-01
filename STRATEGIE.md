@@ -23,6 +23,11 @@ Kevin a confié toutes les décisions de contenu et de stratégie à Claude (1er
 ## Feuille de route
 - Semaine 1 (2–7 déc.) : nouvelle accroche choc (intro 1,5 s, news 7,5 s, vidéo ≈ 27 s). Mesurer la rétention et les likes/vues par rapport à l'épisode du 1er déc.
 - Semaine 2 (test A/B prévu) : 1 seule news développée (≈ 15–20 s) contre le format 3 news. Sujets « arnaques du quotidien » (faux SMS bpost, itsme, banques, Vinted…) contre actu cyber mondiale.
+- Idées en réserve, par ordre de priorité (une à la fois, via la revue du lundi) :
+  1. « L'arnaque de la semaine » : une arnaque réelle et récente qui circule en Belgique ou en France (faux SMS bpost, itsme, banques, Vinted…), comment la reconnaître en 3 secondes. Objectif : les partages (« envoie ça à ta mère »).
+  2. Voix off de Kevin (20 s, enregistrée au téléphone) sur 1 vidéo par semaine, pour comparer avec et sans voix.
+  3. Angle belge assumé : alertes Safeonweb/CCB, entreprises belges touchées. Très peu de concurrence.
+  4. « Vrai ou faux ? » : une affirmation cyber, la réponse à la fin. Objectif : rétention jusqu'au bout et commentaires.
 - Plus tard, selon les résultats : voix off de Kevin, série récurrente (« L'arnaque de la semaine »), heure de publication.
 
 ## Missions de Kevin
