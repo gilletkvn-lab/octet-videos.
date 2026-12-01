@@ -67,6 +67,11 @@ Prépare :
 ## 8. Livraison du matin
 SendUserFile (status "proactive") : le MP4 et la fiche. Puis un message court : « ✅ Programmé pour 12 h sur YouTube + TikTok + Instagram » (ou ce qui a échoué / pourquoi), l'accroche retenue (big + sub), le titre, les news en une ligne chacune, tout doute sur un fait, et : « Pour annuler avant 12 h : Buffer → Publishing/Queue → supprimer le post. »
 
+## 8 bis. Missions du jour pour Kevin (dans le même message du matin, à la fin)
+- Lis la section « Missions de Kevin » de STRATEGIE.md (à la racine du dépôt).
+- Termine le message du matin par « 🎯 Tes missions du jour » : 1 à 3 missions concrètes, 15 min maximum en tout, avec le temps estimé pour chacune. Choisis d'abord les missions ponctuelles de la semaine pas encore marquées comme faites, puis complète avec les missions quotidiennes. Adapte-les au contenu du jour (ex. : quelle question poser en réponse aux commentaires, quel compte cible commenter sur le sujet du jour).
+- Si Kevin répond qu'une mission ponctuelle est faite, coche-la dans STRATEGIE.md (« [x] »), commit et push.
+
 ## 9. Rappel de 12 h 05 avec le commentaire (si au moins un post est programmé)
 - Charge mcp__claude-code-remote__send_later (ToolSearch) et programme un message dans CETTE session : at = "AAAA-MM-JJT12:05:00[Europe/Brussels]", name = "Rappel commentaire Cyber Flash", initiation = "own_followup".
 - Contenu (commentaire du jour mot pour mot) : « RAPPEL 12 h 05 — Vérifie dans Buffer que les posts du jour sont au statut sent, puis envoie à Kevin avec SendUserMessage : 🔔 Ton Cyber Flash est en ligne ! Copie ce commentaire, colle-le sous le Short YouTube, la vidéo TikTok et le Reel Instagram, puis épingle-le : <COMMENTAIRE> (commentaire seul dans un bloc de code). Puis une notification push (outil PushNotification si disponible). Si un post est en erreur ou supprimé, dis-le en une phrase. »

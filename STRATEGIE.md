@@ -24,6 +24,20 @@ Kevin a confié toutes les décisions de contenu et de stratégie à Claude (1er
 - Semaine 2 (test A/B prévu) : 1 seule news développée (≈ 15–20 s) contre le format 3 news. Sujets « arnaques du quotidien » (faux SMS bpost, itsme, banques, Vinted…) contre actu cyber mondiale.
 - Plus tard, selon les résultats : voix off de Kevin, série récurrente (« L'arnaque de la semaine »), heure de publication.
 
+## Missions de Kevin
+La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La revue du lundi met à jour cette liste.
+
+### Quotidiennes
+- Entre 12 h et 13 h : répondre à chaque commentaire sur les 3 plateformes et épingler le commentaire du jour (5 min).
+- Laisser 3 vrais commentaires (pas « super vidéo ») sous des vidéos récentes de comptes cyber ou tech plus gros, de préférence sur le sujet du jour (10 min).
+
+### Ponctuelles, semaine du 1er déc. 2026
+- [ ] YouTube : changer le handle @octetflash en @octetcyberflash (comme TikTok et Instagram) (5 min).
+- [ ] Même nom « OCTET · Cyber Flash » et même photo de profil (logo 8 bits OCTET) sur les 3 plateformes (5 min).
+- [ ] Même bio sur les 3 : « 🚨 L'actu cyber qui te concerne, chaque jour à 12 h · 🇧🇪🇫🇷 · Sources vérifiées » (5 min).
+- [ ] S'abonner, avec les comptes OCTET, à ≈ 20 comptes cyber : YouTube Micode, Korben, IT-Connect, Waked XY, Les Tutos de Processus, Seytonic, John Hammond, NetworkChuck, David Bombal ; TikTok @cybersecuritygirl, @cybersecuritystories, @rossbrouse, Micode ; Instagram Caitlin Sarian, @thecybersecurityhub, Safeonweb, Cybermalveillance.gouv.fr, ANSSI. Vérifier chaque compte avant (pas de faux) (15 min).
+- [ ] Envoyer à Claude 3 ou 4 captures du Reel Facebook dont la DA plaît à Kevin (5 min).
+
 ## Journal
 ### 1er déc. 2026 — épisode 1 (format 3 news, intro « 72 heures », 34,5 s)
 - TikTok : ≈ 240 vues, 2 likes (≈ 0,8 % de likes par vue ; moyenne TikTok ≈ 3,4 %). Beaucoup de swipes.
