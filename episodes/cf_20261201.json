@@ -1,0 +1,33 @@
+{
+  "id": "cyberflash01",
+  "series": "OCTET",
+  "fps": 30,
+  "mood": "dark",
+  "scenes": [
+    {"type": "intro", "dur": 3.0,
+     "text": {
+       "fr": {"tag": "CYBER FLASH · 1ER DÉC. 2026", "big": "72 heures", "sub": "3 cyberattaques qui **viennent de tomber**"},
+       "nl": {"tag": "CYBER FLASH · 1 DEC. 2026", "big": "72 uur", "sub": "3 cyberaanvallen die **net bekend zijn**"},
+       "en": {"tag": "CYBER FLASH · DEC 1, 2026", "big": "72 hours", "sub": "3 cyberattacks that **just broke**"}}},
+    {"type": "news", "dur": 9.0, "icon": "cloud", "n": 1,
+     "text": {
+       "fr": {"chip": "ÉTATS-UNIS · 30 NOV.", "stamp": "PIRATÉ", "label": "le cloud de l'US Air Force", "line": "Il héberge le suivi des bombes et missiles sur **plus de 200 sites**. Mises à jour gelées, Cyber Command mobilisé.", "src": "Source : Reuters, 30 nov. 2026"},
+       "nl": {"chip": "VERENIGDE STATEN · 30 NOV.", "stamp": "GEHACKT", "label": "de cloud van de US Air Force", "line": "Er draait de opvolging van bommen en raketten op **meer dan 200 locaties**. Updates bevroren, Cyber Command ingeschakeld.", "src": "Bron: Reuters, 30 nov. 2026"},
+       "en": {"chip": "UNITED STATES · NOV 30", "stamp": "HACKED", "label": "the US Air Force cloud", "line": "It hosts bomb and missile tracking at **200+ sites**. Updates frozen, Cyber Command called in.", "src": "Source: Reuters, Nov 30, 2026"}}},
+    {"type": "news", "dur": 9.0, "icon": "ai", "n": 2,
+     "text": {
+       "fr": {"chip": "CANADA · 30 NOV.", "stamp": "INFILTRÉ", "label": "les réseaux du gouvernement", "line": "Des pirates armés **d'outils d'IA** y sont restés pendant des semaines. Des sites publics pourraient être coupés.", "src": "Sources : AP, NPR, Euronews, 1er déc. 2026"},
+       "nl": {"chip": "CANADA · 30 NOV.", "stamp": "BINNENGEDRONGEN", "label": "de netwerken van de overheid", "line": "Hackers met **AI-tools** zaten er wekenlang in. Openbare websites kunnen offline gaan.", "src": "Bronnen: AP, NPR, Euronews, 1 dec. 2026"},
+       "en": {"chip": "CANADA · NOV 30", "stamp": "BREACHED", "label": "the government's networks", "line": "Hackers armed with **AI tools** were inside for weeks. Public websites may go offline.", "src": "Sources: AP, NPR, Euronews, Dec 1, 2026"}}},
+    {"type": "news", "dur": 9.0, "icon": "gift", "n": 3,
+     "text": {
+       "fr": {"chip": "FRANCE · DEPUIS DIMANCHE", "stamp": "BLOQUÉES", "label": "cartes cadeaux H&M, Adidas, Primark, Aldi…", "line": "Leurs gestionnaires ont **suspendu des services** en pleine vague de cyberattaques. À 3 semaines de Noël.", "src": "Source : Cyberattaque.org, 30 nov. 2026"},
+       "nl": {"chip": "FRANKRIJK · SINDS ZONDAG", "stamp": "GEBLOKKEERD", "label": "cadeaukaarten H&M, Adidas, Primark, Aldi…", "line": "Hun beheerders **schortten diensten op** midden in een golf van cyberaanvallen. 3 weken voor Kerstmis.", "src": "Bron: Cyberattaque.org, 30 nov. 2026"},
+       "en": {"chip": "FRANCE · SINCE SUNDAY", "stamp": "BLOCKED", "label": "H&M, Adidas, Primark, Aldi gift cards…", "line": "Their operators **suspended services** amid a wave of cyberattacks. 3 weeks before Christmas.", "src": "Source: Cyberattaque.org, Nov 30, 2026"}}},
+    {"type": "outro", "dur": 4.5,
+     "text": {
+       "fr": {"line": "Tu veux ce flash **chaque semaine ?**", "cta": "Abonne-toi, c'est gratuit"},
+       "nl": {"line": "Wil je deze flash **elke week?**", "cta": "Abonneer, het is gratis"},
+       "en": {"line": "Want this flash **every week?**", "cta": "Subscribe, it's free"}}}
+  ]
+}
