@@ -3,9 +3,9 @@
 
 Usage : python3 -I engine/flash.py <episode.json> <out_dir> [--preview t1,t2,...]
 Réutilise les briques de cyberflash.py (polices, texte riche, musique) sans le modifier.
-Épisode : {"id", "time": "17:05", "ticker": "...", "scenes": [intro, news, outro]} (texte en français, sans clé de langue)
+Épisode : {"id", "date": "MER. 2 DÉC.", "time": "17 H 15", "ticker": "...", "scenes": [intro, news, outro]} (texte en français, sans clé de langue)
   intro : {"type":"intro","dur":1.5,"big":"...","sub":"..."}
-  news  : {"type":"news","dur":9.0,"chip":"PAYS · DATE","stamp":"PIRATÉ" | "count_from"/"count_to"/"fmt"/"sep",
+  news  : {"type":"news","dur":9.0,"chip":"PAYS · ATTAQUE 03 H 10" (ou « RÉVÉLÉ 14 H 30 »),"stamp":"PIRATÉ" | "count_from"/"count_to"/"fmt"/"sep",
            "label":"...","line":"... **accent** ...","src":"Sources : ..."}
   outro : {"type":"outro","dur":3.0,"line":"... **?**","cta":"..."}
 """
@@ -47,8 +47,10 @@ def top_bar(d, t, ep, a=1.0):
     text(d, (x, y0 + 30), lbl, fx, WHITE, 255 * a * k)
     # heure, sous le bandeau
     ft = F("Inter-Bold.otf", 36)
-    d.rectangle([0, y0 + h, 230, y0 + h + 60], fill=DARK + (int(235 * a * k),))
-    text(d, (60, y0 + h + 8), ep.get("time", ""), ft, WHITE, 255 * a * k)
+    stamp = " · ".join(v for v in (ep.get("date", ""), ep.get("time", "")) if v)
+    bw = 60 + d.textlength(stamp, font=ft) + 40
+    d.rectangle([0, y0 + h, bw, y0 + h + 60], fill=DARK + (int(235 * a * k),))
+    text(d, (60, y0 + h + 8), stamp, ft, WHITE, 255 * a * k)
     # balayage lumineux
     sx = ((t * 700) % (W + 600)) - 300
     d.polygon([(sx, y0), (sx + 60, y0), (sx + 20, y0 + h), (sx - 40, y0 + h)], fill=(255, 255, 255, int(45 * a * k)))
@@ -74,8 +76,8 @@ def lower_third(d, t, sc, a):
     """Boîte rouge (pays · date) + boîte blanche (titre) + phrase."""
     k = ease(prog(t, .9, .45)) * a
     if k <= 0: return
-    f1 = F("Inter-Black.otf", 40)
     s1 = sc["chip"]
+    f1 = cf.fit(d, s1, "Inter-Black.otf", 40, 900)
     w1 = d.textlength(s1, font=f1) + 60
     y = 890
     d.rectangle([60, y, 60 + w1 * k, y + 70], fill=RED + (int(255 * k),))

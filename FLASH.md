@@ -6,6 +6,8 @@ Tu produis, SEULEMENT SI une news le mérite, un « FLASH » TikTok d'une seule 
 - Buffer (org 6b0e8a11448691f9a9b67a2f, TikTok « octetcyberflash » id 6b0e8f098541f09ecb065f3a ; si le nom ne correspond plus, arrête) : list_posts TikTok du jour (scheduled + sent + sending). Maximum 3 vidéos TikTok par jour au total (12 h + 2 flashs). Si 3 sont déjà là, arrête.
 - Lis episodes/ : pas de doublon avec le 12 h du jour ni avec un flash déjà fait (sauf rebondissement majeur).
 
+Contrôles : vers 10 h, 14 h, 16 h et 20 h (publication ≈ 20 min après). Au maximum 2 flashs par jour, et au moins 2 h entre deux vidéos TikTok (12 h compris).
+
 ## 1. Recherche : une news, pas de remplissage
 - Cherche ce qui est tombé depuis la dernière vidéo (6 à 8 recherches, EN + FR, comme INSTRUCTIONS.md étape 1, en visant les dernières heures).
 - Barre haute : une news qu'on a envie d'envoyer à quelqu'un (grosse marque ou service du quotidien touché, attaque spectaculaire, arrestation majeure, faille exploitée massivement). Si tu hésites, c'est non : arrête-toi sans rien publier et sans prévenir Kevin. Zéro flash est un bon résultat.
@@ -14,9 +16,9 @@ Tu produis, SEULEMENT SI une news le mérite, un « FLASH » TikTok d'une seule 
 ## 2. Épisode (style « flash info » : bandeaux rouges, EN DIRECT, lower third, ticker)
 Moteur : engine/flash.py (ne modifie ni lui ni cyberflash.py). Modèle : engine/flash_exemple.json (n'en réutilise pas les textes).
 Crée episodes/flash_AAAAMMJJ_HHMM.json (id = "flash_AAAAMMJJ_HHMM"), textes en français directement dans chaque scène (pas de clé "text"/"fr") :
-- "time" = heure de publication prévue (ex. "17:15") ; "ticker" = une autre news cyber récente et vérifiée en MAJUSCULES (≤ 70 caractères, sinon un rappel du sujet du flash) ;
+- "date" = jour de publication (ex. "MER. 2 DÉC.") et "time" = heure de publication prévue (ex. "17 H 15") : ils s'affichent sous le bandeau FLASH INFO ; "ticker" = une autre news cyber récente et vérifiée en MAJUSCULES (≤ 70 caractères, sinon un rappel du sujet du flash) ;
 - intro "dur": 1.5 : "big" = 1 à 3 mots choc de la conséquence, "sub" ≤ 8 mots (règles ACCROCHE CHOC d'INSTRUCTIONS.md, accent en **) ;
-- news "dur": 9.0 : "chip" (PAYS · DATE), "stamp" (1 mot en MAJUSCULES) OU compteur ("count_from", "count_to", "fmt": "{:,}", "sep": " "), "label" ≤ 40 caractères, "line" ≤ 22 mots avec 1 à 2 segments **en accent**, "src" ;
+- news "dur": 9.0 : "chip" = PAYS · moment de l'attaque, en heure belge : « ATTAQUE 03 H 10 » si l'heure de l'attaque est confirmée par les sources (ajoute le jour s'il n'est pas aujourd'hui : « ATTAQUE 1ER DÉC. 03 H 10 ») ; sinon « RÉVÉLÉ 14 H 30 » (heure de la 1re publication fiable) ou « DÉCOUVERT LE 25 NOV. ». N'invente JAMAIS une heure : sans heure sûre, mets seulement la date, "stamp" (1 mot en MAJUSCULES) OU compteur ("count_from", "count_to", "fmt": "{:,}", "sep": " "), "label" ≤ 40 caractères, "line" ≤ 22 mots avec 1 à 2 segments **en accent**, "src" ;
 - outro "dur": 3.0 : "line" = question oui/non ou chiffre, "cta" = « Abonne-toi pour les prochains flashs ».
 Contrôle qualité : `python3 -I engine/flash.py episodes/<fichier>.json /tmp/flash --preview 1.2,5.0,9.0,12.5`, planche PIL (360×640 par image) regardée avec Read : rien de coupé, rien ne chevauche le bandeau blanc ou le ticker, pas de faute. Rendu : `python3 -I engine/flash.py episodes/<fichier>.json /tmp/flash` → /tmp/flash/<id>.mp4 ; vérifie 1080x1920, 30 fps, 13,5 s, ≈ -14 LUFS.
 
