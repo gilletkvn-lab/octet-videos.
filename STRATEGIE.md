@@ -1,7 +1,7 @@
 # OCTET · Cyber Flash — stratégie et journal des décisions
 
 Kevin a confié toutes les décisions de contenu et de stratégie à Claude (1er déc. 2026). Kevin exécute. Objectif unique : percer.
-Rôles (2 déc. 2026) : « Claude est le chef, Kevin est le département légal. » Claude décide seul du contenu, du format, du rythme et des tests. Kevin garde un droit de veto sur le risque juridique : tout ce qui touche à nommer une personne, accuser une entreprise sans confirmation officielle, utiliser un logo ou une image de marque, une demande de retrait ou de droit de réponse, ou une dépense, lui est soumis AVANT publication (en cas de doute, on ne publie pas et on lui demande).
+Rôles (2 déc. 2026) : « Claude est le chef, Kevin est le département légal. » Claude décide seul du contenu, du format, du rythme et des tests. Kevin n'est pas juriste : il n'y a PAS de validation juridique. Règle simple : au moindre doute juridique (nommer une personne, accuser une entreprise sans confirmation officielle, logo ou image de marque, sujet sensible), on ne publie pas, ou on retire l'élément douteux. Seules les dépenses et les demandes de retrait ou de droit de réponse reçues sont soumises à Kevin.
 
 ## Positionnement
 - Deux publics, deux formats (décision de Kevin, 2 déc. 2026) :
@@ -76,5 +76,5 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 
 ### 2 déc. 2026 (soir) — flashs vulgarisés, rôles, commentaires
 - 1er flash (Movable Type, 20 h 30, version technique 13,5 s) supprimé par Kevin : trop tech. Remplacé à 21 h 15 par la version vulgarisée (25,5 s, 3 étapes) : modèle dans modeles/flash_vulgarise.json. Mesure à faire lundi : durée moyenne regardée de ce flash contre le 12 h.
-- Rôles : Claude chef, Kevin département légal (voir en haut).
+- Rôles : Claude chef ; pas de validation juridique (Kevin n'est pas juriste) : en cas de doute, on ne fait pas (voir en haut).
 - Commentaires : Buffer Community (inclus, suggestions IA illimitées en Essentials) suffit tant qu'il y a peu de commentaires ; Kevin y répond. Le message de 12 h 05 lui donne aussi 2 ou 3 réponses types du jour. PlugKit (49 $/mois, réponses automatiques) seulement si le volume explose, après essai gratuit et accord de Kevin (dépense).
