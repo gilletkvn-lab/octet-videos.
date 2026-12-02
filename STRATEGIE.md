@@ -39,7 +39,7 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 - Laisser 3 vrais commentaires (pas « super vidéo ») sous des vidéos récentes de comptes cyber ou tech plus gros, de préférence sur le sujet du jour (10 min).
 
 ### Ponctuelles, semaine du 1er déc. 2026
-- [ ] Autoriser les installations de paquets dans les réglages réseau du compte Claude (pour la voix synthétique) (2 min).
+- [x] Autoriser les installations de paquets dans les réglages réseau du compte Claude (pour la voix synthétique) (2 min).
 - [ ] YouTube : changer le handle @octetflash en @octetcyberflash (comme TikTok et Instagram) (5 min).
 - [ ] Même nom « OCTET · Cyber Flash » et même photo de profil (logo 8 bits OCTET) sur les 3 plateformes (5 min).
 - [ ] Même bio sur les 3 : « 🚨 L'actu cyber qui te concerne, chaque jour à 12 h · 🇧🇪🇫🇷 · Sources vérifiées » (5 min).

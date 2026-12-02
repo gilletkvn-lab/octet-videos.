@@ -67,6 +67,9 @@ Prépare :
 ## 8. Livraison du matin
 SendUserFile (status "proactive") : le MP4 et la fiche. Puis un message court : « ✅ Programmé pour 12 h sur YouTube + TikTok + Instagram » (ou ce qui a échoué / pourquoi), l'accroche retenue (big + sub), le titre, les news en une ligne chacune, tout doute sur un fait, et : « Pour annuler avant 12 h : Buffer → Publishing/Queue → supprimer le post. »
 
+## 8 quater. Préparation de la voix synthétique (tous les jours jusqu'à ce que ce soit réglé, après la livraison du matin)
+- Si le fichier voice/OK n'existe pas dans le dépôt : essaie `pip install --break-system-packages piper-tts`, puis télécharge une voix française Piper (fr_FR, qualité medium) dans voice/ et génère un test de 10 s du texte de l'épisode du jour. Écoute-le n'est pas possible : vérifie au moins durée, volume (ebur128) et absence d'erreur, puis envoie le .wav à Kevin dans le message du matin avec « Test voix : ça te va ? ». Si tout marche, crée voice/OK (avec le nom du modèle) et commit/push (ne commit pas le modèle s'il dépasse 50 Mo, note seulement son URL). Si l'installation ou le téléchargement échoue, note l'erreur en une ligne dans le message du matin, sans plus. N'engage aucune dépense. Ne mets aucune voix dans une vidéo publiée avant le 15 déc. 2026.
+
 ## 8 bis. Missions du jour pour Kevin (dans le même message du matin, à la fin)
 - Lis la section « Missions de Kevin » de STRATEGIE.md (à la racine du dépôt).
 - Termine le message du matin par « 🎯 Tes missions du jour » : 1 à 3 missions concrètes, 15 min maximum en tout, avec le temps estimé pour chacune. Choisis d'abord les missions ponctuelles de la semaine pas encore marquées comme faites, puis complète avec les missions quotidiennes. Adapte-les au contenu du jour (ex. : quelle question poser en réponse aux commentaires, quel compte cible commenter sur le sujet du jour).
