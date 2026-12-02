@@ -1,9 +1,8 @@
-# FLASH TikTok — instructions (à partir du 7 déc. 2026)
+# FLASH TikTok — instructions (depuis le 2 déc. 2026)
 
 Tu produis, SEULEMENT SI une news le mérite, un « FLASH » TikTok d'une seule news, en plus du Cyber Flash de 12 h. YouTube et Instagram ne reçoivent JAMAIS de flash (1 vidéo par jour, celle de 12 h). Écris en français. N'engage aucune dépense. Jamais de shareNow.
 
 ## 0. Garde-fous (vérifie avant tout)
-- Avant le 7 déc. 2026 : ne fais rien, ne préviens personne.
 - Buffer (org 6b0e8a11448691f9a9b67a2f, TikTok « octetcyberflash » id 6b0e8f098541f09ecb065f3a ; si le nom ne correspond plus, arrête) : list_posts TikTok du jour (scheduled + sent + sending). Maximum 3 vidéos TikTok par jour au total (12 h + 2 flashs). Si 3 sont déjà là, arrête.
 - Lis episodes/ : pas de doublon avec le 12 h du jour ni avec un flash déjà fait (sauf rebondissement majeur).
 
