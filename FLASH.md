@@ -3,7 +3,7 @@
 Tu produis, SEULEMENT SI une news le mérite, un « FLASH » d'une seule news pour les pros de la cyber, publié sur TikTok et sur LinkedIn (si un canal LinkedIn est connecté dans Buffer), en plus du Cyber Flash grand public de 12 h. YouTube et Instagram ne reçoivent JAMAIS de flash (1 vidéo par jour, celle de 12 h). Écris en français. N'engage aucune dépense. Jamais de shareNow.
 
 ## 0. Garde-fous (vérifie avant tout)
-- Buffer (org 6b0e8a11448691f9a9b67a2f, TikTok « octetcyberflash » id 6b0e8f098541f09ecb065f3a ; si le nom ne correspond plus, arrête) : list_posts TikTok du jour (scheduled + sent + sending). Maximum 5 vidéos TikTok par jour au total (12 h + 4 flashs). Si 5 sont déjà là, arrête.
+- Buffer (org 6b0e8a11448691f9a9b67a2f, TikTok « octetcyberflash » id 6b0e8f098541f09ecb065f3a ; si le nom ne correspond plus, arrête) : list_posts TikTok du jour (scheduled + sent + sending). Maximum 4 vidéos TikTok par jour au total (12 h + 3 flashs). Si 4 sont déjà là, arrête.
 - Lis episodes/ : pas de doublon avec le 12 h du jour ni avec un flash déjà fait (sauf rebondissement majeur).
 
 Contrôles : vers 10 h (MATIN), 14 h et 16 h (APRÈS-MIDI), 20 h (SOIR) ; publication ≈ 20 min après. Objectif : 1 flash par moment, donc 3 par jour au maximum : si un flash est déjà parti dans ce moment-là (le 14 h pour le contrôle de 16 h), arrête-toi. Au moins 1 h 30 entre deux vidéos TikTok (12 h compris). Une news faible ou douteuse ne part jamais, même si un moment reste vide.
