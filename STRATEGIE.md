@@ -62,3 +62,4 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 ### 2 déc. 2026 — nouvelle cible
 - Kevin vise les spécialistes qui veulent la news en premier (flashs, TikTok + LinkedIn), et garde le grand public à 12 h (YouTube, Instagram, TikTok). Flashs jugés sur les abonnés gagnés et les commentaires de pros ; 12 h sur la rétention et les vues.
 - Flashs : 3 par jour, un par moment (matin, après-midi, soir), ≥ 1 h 30 entre deux TikTok. Kevin a pris Buffer Essentials (5 000 posts programmables, 1er commentaire auto sur Instagram).
+- LinkedIn : reporté à 2027 (décision de Kevin, 2 déc.). Les flashs partent sur TikTok seul ; ils iront aussi sur LinkedIn automatiquement le jour où un canal LinkedIn sera connecté dans Buffer.
