@@ -28,6 +28,7 @@ Kevin a confié toutes les décisions de contenu et de stratégie à Claude (1er
   2. Voix off de Kevin (20 s, enregistrée au téléphone) sur 1 vidéo par semaine, pour comparer avec et sans voix.
   3. Angle belge assumé : alertes Safeonweb/CCB, entreprises belges touchées. Très peu de concurrence.
   4. « Vrai ou faux ? » : une affirmation cyber, la réponse à la fin. Objectif : rétention jusqu'au bout et commentaires.
+- Semaine 3 (14–20 déc.) : 1re vidéo avec voix off de Kevin le mardi 15 déc. (puis 1 par semaine), comparée aux vidéos sans voix sur ≥ 5 vidéos. Process : le message du matin donne le texte (≈ 20 s) ; Kevin enregistre au téléphone et envoie l'audio en réponse dans la session du jour avant 10 h 30 ; Claude mixe la voix sur la vidéo (ffmpeg, musique baissée) et remplace la vidéo dans Buffer avant 11 h 30. Sans audio à 10 h 30, la version sans voix part.
 - Plus tard, selon les résultats : voix off de Kevin, série récurrente (« L'arnaque de la semaine »), heure de publication.
 
 ## Missions de Kevin
@@ -38,6 +39,7 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 - Laisser 3 vrais commentaires (pas « super vidéo ») sous des vidéos récentes de comptes cyber ou tech plus gros, de préférence sur le sujet du jour (10 min).
 
 ### Ponctuelles, semaine du 1er déc. 2026
+- [ ] Envoyer à Claude un enregistrement test de 20 s (téléphone, pièce calme, le texte de l'épisode du jour à voix haute) pour régler le son avant le 15 déc. (5 min).
 - [ ] YouTube : changer le handle @octetflash en @octetcyberflash (comme TikTok et Instagram) (5 min).
 - [ ] Même nom « OCTET · Cyber Flash » et même photo de profil (logo 8 bits OCTET) sur les 3 plateformes (5 min).
 - [ ] Même bio sur les 3 : « 🚨 L'actu cyber qui te concerne, chaque jour à 12 h · 🇧🇪🇫🇷 · Sources vérifiées » (5 min).
@@ -50,3 +52,4 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 
 ### 2 déc. 2026 — process
 - Ajout d'une vérification à 10 h 30 : si une news forte tombe après la production du matin, la vidéo du jour est mise à jour avant 11 h 30 (remplacement, jamais de 2e post). Raison : la fraîcheur est notre promesse (« l'actu qui vient de tomber »).
+- Voix off : programmée au 15 déc. (semaine 3), pas avant, car la semaine 2 a déjà ses 2 changements (1 news vs 3 news, arnaques vs actu mondiale).
