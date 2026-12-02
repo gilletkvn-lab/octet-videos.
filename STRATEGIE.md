@@ -63,3 +63,4 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 
 ### 2 déc. 2026 — nouvelle cible
 - Kevin vise les spécialistes qui veulent la news en premier, pas le grand public. Positionnement, choix des news et ton réécrits (voir plus haut). Les flashs TikTok deviennent des alertes pros ; le 12 h choisit ses news avec les mêmes critères. L'accroche reste choc mais précise. On juge sur les abonnés gagnés et les commentaires de pros, plus que sur les vues brutes.
+- Flashs : objectif 3 par jour (demande de Kevin), 4 max, ≥ 1 h 30 entre deux TikTok. Kevin a pris Buffer Essentials (5 000 posts programmables, 1er commentaire auto sur Instagram).

@@ -3,14 +3,14 @@
 Tu produis, SEULEMENT SI une news le mérite, un « FLASH » TikTok d'une seule news, en plus du Cyber Flash de 12 h. YouTube et Instagram ne reçoivent JAMAIS de flash (1 vidéo par jour, celle de 12 h). Écris en français. N'engage aucune dépense. Jamais de shareNow.
 
 ## 0. Garde-fous (vérifie avant tout)
-- Buffer (org 6b0e8a11448691f9a9b67a2f, TikTok « octetcyberflash » id 6b0e8f098541f09ecb065f3a ; si le nom ne correspond plus, arrête) : list_posts TikTok du jour (scheduled + sent + sending). Maximum 3 vidéos TikTok par jour au total (12 h + 2 flashs). Si 3 sont déjà là, arrête.
+- Buffer (org 6b0e8a11448691f9a9b67a2f, TikTok « octetcyberflash » id 6b0e8f098541f09ecb065f3a ; si le nom ne correspond plus, arrête) : list_posts TikTok du jour (scheduled + sent + sending). Maximum 5 vidéos TikTok par jour au total (12 h + 4 flashs). Si 5 sont déjà là, arrête.
 - Lis episodes/ : pas de doublon avec le 12 h du jour ni avec un flash déjà fait (sauf rebondissement majeur).
 
-Contrôles : vers 10 h, 14 h, 16 h et 20 h (publication ≈ 20 min après). Au maximum 2 flashs par jour, et au moins 2 h entre deux vidéos TikTok (12 h compris).
+Contrôles : vers 10 h, 14 h, 16 h et 20 h (publication ≈ 20 min après). Objectif : 3 flashs par jour (demande de Kevin), 4 au maximum, au moins 1 h 30 entre deux vidéos TikTok (12 h compris). Pour tenir l'objectif, prends à chaque contrôle la meilleure news pro des dernières heures qui passe la barre ; mais une news faible ou douteuse ne part jamais, même si l'objectif n'est pas atteint.
 
 ## 1. Recherche : une news, pas de remplissage
 - Cherche ce qui est tombé depuis la dernière vidéo (6 à 8 recherches, EN + FR, comme INSTRUCTIONS.md étape 1, en visant les dernières heures).
-- Public : les pros de la cyber qui veulent savoir EN PREMIER (voir STRATEGIE.md). Barre haute : faille critique activement exploitée (CVE, CISA KEV, alerte CERT-FR / CCB), zero-day, ransomware ou fuite massive sur une organisation connue, démantèlement ou arrestation majeure, IA offensive concrète. Si tu hésites, c'est non : arrête-toi sans rien publier et sans prévenir Kevin. Zéro flash est un bon résultat.
+- Public : les pros de la cyber qui veulent savoir EN PREMIER (voir STRATEGIE.md). Barre haute : faille critique activement exploitée (CVE, CISA KEV, alerte CERT-FR / CCB), zero-day, ransomware ou fuite massive sur une organisation connue, démantèlement ou arrestation majeure, IA offensive concrète. Si tu hésites, c'est non : arrête-toi sans rien publier et sans prévenir Kevin. Un contrôle sans flash est un résultat normal.
 - Vitesse : une seule source de premier rang suffit (avis officiel de l'éditeur, CERT-FR, CCB/Safeonweb, CISA, NCSC, communiqué de la victime, Reuters/AP/AFP). Sinon 2 sources indépendantes.
 - Vérification : articles ouverts, « revendique » reste « revendique ». En breaking news, une seule source moyenne ne suffit pas : attends.
 - Précision pro dans le texte : produit et versions touchés, CVE et score CVSS si connus, « exploitée » seulement si confirmé, « patch dispo » oui/non. Pas de sensationnalisme creux.
