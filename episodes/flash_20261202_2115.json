@@ -1,0 +1,49 @@
+{
+  "id": "flash_20261202_2115",
+  "date": "MER. 2 DÉC.",
+  "time": "21 H 15",
+  "ticker": "TON SITE TOURNE SOUS MOVABLE TYPE ? MISE À JOUR DISPONIBLE",
+  "scenes": [
+    {
+      "type": "intro",
+      "dur": 1.5,
+      "big": "Sites piratables",
+      "sub": "Même **sans mot de passe**"
+    },
+    {
+      "type": "news",
+      "dur": 7.0,
+      "chip": "JAPON · RÉVÉLÉ LE 1ER DÉC.",
+      "stamp": "OUVERTE",
+      "label": "Une porte oubliée sur les sites",
+      "line": "Movable Type sert à créer des sites. Un **fichier d'installation** resté en ligne laisse entrer un pirate **sans mot de passe**.",
+      "src": "Sources : Six Apart, JPCERT/CC, 1er déc. 2026"
+    },
+    {
+      "type": "news",
+      "dur": 7.0,
+      "chip": "ATTAQUES DÉJÀ EN COURS",
+      "stamp": "AUX COMMANDES",
+      "label": "Ce que le pirate peut faire",
+      "line": "Il peut **prendre les commandes** du serveur et piéger les visiteurs. **Des attaques ont déjà eu lieu.**",
+      "src": "Source : Six Apart (éditeur), 1er déc. 2026"
+    },
+    {
+      "type": "news",
+      "dur": 7.0,
+      "chip": "TOUTES VERSIONS DEPUIS 2006",
+      "count_from": 0,
+      "count_to": 20,
+      "fmt": "{} ANS",
+      "label": "de versions concernées",
+      "line": "Même les **vieux sites oubliés** sont touchés. Le remède : **mettre à jour**, ou supprimer ce fichier.",
+      "src": "Sources : Six Apart, JVN, Impress Watch, 1er déc. 2026"
+    },
+    {
+      "type": "outro",
+      "dur": 3.0,
+      "line": "Et ton site à toi, **il est à jour ?**",
+      "cta": "Abonne-toi : sois alerté en premier"
+    }
+  ]
+}
