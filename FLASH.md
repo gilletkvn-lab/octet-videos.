@@ -1,34 +1,46 @@
-# FLASHS pros (TikTok + LinkedIn) — instructions (depuis le 2 déc. 2026)
+# FLASHS TikTok — instructions (version du 2 déc. 2026 au soir, décision de Kevin)
 
-Tu produis, SEULEMENT SI une news le mérite, un « FLASH » d'une seule news pour les pros de la cyber, publié sur TikTok et sur LinkedIn (si un canal LinkedIn est connecté dans Buffer), en plus du Cyber Flash grand public de 12 h. YouTube et Instagram ne reçoivent JAMAIS de flash (1 vidéo par jour, celle de 12 h). Écris en français. N'engage aucune dépense. Jamais de shareNow.
+Tu produis, SEULEMENT SI une news le mérite, un « FLASH » d'une seule news, publié sur TikTok UNIQUEMENT, en plus du Cyber Flash de 12 h. Public : le GRAND PUBLIC TikTok, pas les experts. Le flash doit pouvoir être compris par ta grand-mère : de la news chaude, expliquée simplement, avec son impact concret. YouTube, Instagram et LinkedIn ne reçoivent JAMAIS de flash. Écris en français. N'engage aucune dépense. Jamais de shareNow.
 
 ## 0. Garde-fous (vérifie avant tout)
-- Buffer (org 6b0e8a11448691f9a9b67a2f, TikTok « octetcyberflash » id 6b0e8f098541f09ecb065f3a ; si le nom ne correspond plus, arrête) : list_posts TikTok du jour (scheduled + sent + sending). Maximum 4 vidéos TikTok par jour au total (12 h + 3 flashs). Si 4 sont déjà là, arrête.
+- Buffer (org 6b0e8a11448691f9a9b67a2f, TikTok « octetcyberflash » id 6b0e8f098541f09ecb065f3a ; si le nom ne correspond plus, arrête) : list_posts TikTok du jour (scheduled + sent + sending). Maximum 8 vidéos TikTok par jour (heure de Bruxelles) au total, 12 h comprise. Si 8 sont déjà là, arrête.
+- Au moins 1 h 30 entre deux vidéos TikTok, 12 h comprise : aucun flash entre 10 h 30 et 13 h 30. Créneau = maintenant + 20 min, quart d'heure suivant ; s'il tombe à moins de 1 h 30 d'une autre vidéo TikTok, décale-le juste après ; au-delà de 23 h, ne programme rien.
 - Lis episodes/ : pas de doublon avec le 12 h du jour ni avec un flash déjà fait (sauf rebondissement majeur).
+- Pas de LinkedIn (reporté à 2027).
 
-Contrôles : vers 10 h (MATIN), 14 h et 16 h (APRÈS-MIDI), 20 h (SOIR) ; publication ≈ 20 min après. Objectif : 1 flash par moment, donc 3 par jour au maximum : si un flash est déjà parti dans ce moment-là (le 14 h pour le contrôle de 16 h), arrête-toi. Au moins 1 h 30 entre deux vidéos TikTok (12 h compris). Une news faible ou douteuse ne part jamais, même si un moment reste vide.
-
-## 1. Recherche : une news, pas de remplissage
+## 1. Recherche : de la news chaude, pas de remplissage
 - Cherche ce qui est tombé depuis la dernière vidéo (6 à 8 recherches, EN + FR, comme INSTRUCTIONS.md étape 1, en visant les dernières heures).
-- Public : les pros de la cyber qui veulent savoir EN PREMIER (voir STRATEGIE.md). Barre haute : faille critique activement exploitée (CVE, CISA KEV, alerte CERT-FR / CCB), zero-day, ransomware ou fuite massive sur une organisation connue, démantèlement ou arrestation majeure, IA offensive concrète. Si tu hésites, c'est non : arrête-toi sans rien publier et sans prévenir Kevin. Un contrôle sans flash est un résultat normal.
-- Vitesse : une seule source de premier rang suffit (avis officiel de l'éditeur, CERT-FR, CCB/Safeonweb, CISA, NCSC, communiqué de la victime, Reuters/AP/AFP). Sinon 2 sources indépendantes.
-- Vérification : articles ouverts, « revendique » reste « revendique ». En breaking news, une seule source moyenne ne suffit pas : attends.
-- Précision pro dans le texte : produit et versions touchés, CVE et score CVSS si connus, « exploitée » seulement si confirmé, « patch dispo » oui/non. Pas de sensationnalisme creux.
+- Bonnes news de flash : faille exploitée, zero-day, ransomware ou fuite sur une organisation, arrestation, arnaque en cours, IA offensive… à condition que l'impact se dise en une phrase à n'importe qui (« des milliers de sites peuvent être pris en main », « tes données de santé sont en vente »). Si tu ne sais pas expliquer pourquoi ça concerne un non-expert, ce n'est pas un flash.
+- Ne pas manger le 12 h du lendemain : le 12 h ne reprend jamais une news déjà dans episodes/. Si la news ferait partie des 2 ou 3 news du 12 h de demain (marque très connue, effet « wow », impact direct sur le public belge ou francophone), garde-la pour le 12 h, SAUF si elle ne peut pas attendre demain midi (attaque en cours, faille exploitée à corriger maintenant, alerte CERT-FR / CCB / CISA). Après 18 h, sois plus strict : l'actu du soir est en général celle de demain midi.
+- Si tu hésites, c'est non : arrête-toi sans rien publier et sans prévenir Kevin. Un contrôle sans flash est un résultat normal.
+- Vitesse : une seule source de premier rang suffit (avis officiel de l'éditeur, CERT-FR, CCB/Safeonweb, CISA, NCSC, JPCERT, communiqué de la victime, Reuters/AP/AFP). Sinon 2 sources indépendantes. Articles ouverts, « revendique » reste « revendique ».
 
-## 2. Épisode (style « flash info » : bandeaux rouges, EN DIRECT, lower third, ticker)
-Moteur : engine/flash.py (ne modifie ni lui ni cyberflash.py). Modèle : engine/flash_exemple.json (n'en réutilise pas les textes).
-Crée episodes/flash_AAAAMMJJ_HHMM.json (id = "flash_AAAAMMJJ_HHMM"), textes en français directement dans chaque scène (pas de clé "text"/"fr") :
-- "date" = jour de publication (ex. "MER. 2 DÉC.") et "time" = heure de publication prévue (ex. "17 H 15") : ils s'affichent sous le bandeau FLASH INFO ; "ticker" = une autre news cyber récente et vérifiée en MAJUSCULES (≤ 70 caractères, sinon un rappel du sujet du flash) ;
-- intro "dur": 1.5 : "big" = 1 à 3 mots choc de la conséquence, "sub" ≤ 8 mots (règles ACCROCHE CHOC d'INSTRUCTIONS.md, accent en **) ;
-- news "dur": 9.0 : "chip" = PAYS · moment de l'attaque, en heure belge : « ATTAQUE 03 H 10 » si l'heure de l'attaque est confirmée par les sources (ajoute le jour s'il n'est pas aujourd'hui : « ATTAQUE 1ER DÉC. 03 H 10 ») ; sinon « RÉVÉLÉ 14 H 30 » (heure de la 1re publication fiable) ou « DÉCOUVERT LE 25 NOV. ». N'invente JAMAIS une heure : sans heure sûre, mets seulement la date, "stamp" (1 mot en MAJUSCULES) OU compteur ("count_from", "count_to", "fmt": "{:,}", "sep": " "), "label" ≤ 40 caractères, "line" ≤ 22 mots avec 1 à 2 segments **en accent**, "src" ;
-- outro "dur": 3.0 : "line" = question oui/non ou chiffre, "cta" = « Abonne-toi : sois alerté en premier ».
-Contrôle qualité : `python3 -I engine/flash.py episodes/<fichier>.json /tmp/flash --preview 1.2,5.0,9.0,12.5`, planche PIL (360×640 par image) regardée avec Read : rien de coupé, rien ne chevauche le bandeau blanc ou le ticker, pas de faute. Rendu : `python3 -I engine/flash.py episodes/<fichier>.json /tmp/flash` → /tmp/flash/<id>.mp4 ; vérifie 1080x1920, 30 fps, 13,5 s, ≈ -14 LUFS.
+## 2. Épisode : 3 étapes vulgarisées (≈ 25 s)
+Moteur : engine/flash.py (ne le modifie pas). Modèle à suivre : modeles/flash_vulgarise.json (n'en réutilise pas les textes).
+Crée episodes/flash_AAAAMMJJ_HHMM.json (id = "flash_AAAAMMJJ_HHMM"), textes en français directement dans chaque scène :
+- "date" (ex. « MER. 2 DÉC. »), "time" = heure de publication prévue (ex. « 20 H 30 »), "ticker" = rappel simple du sujet ou conseil pratique en MAJUSCULES (≤ 70 caractères).
+- intro "dur": 1.5 : "big" = 1 à 3 mots choc compréhensibles par tous (ex. « Sites piratables »), "sub" ≤ 8 mots (accent en **).
+- 3 scènes news de "dur": 7.0 chacune, toujours dans cet ordre :
+  1. CE QUI SE PASSE : qu'est-ce que c'est, avec une image simple (« une porte oubliée sur les sites »). "chip" = PAYS · RÉVÉLÉ LE … / ATTAQUE … (jamais d'heure inventée).
+  2. CE QUE ÇA CHANGE / CE QUE RISQUE LA VICTIME : l'impact concret (« le pirate peut prendre les commandes et piéger les visiteurs »), et si c'est déjà exploité, le dire simplement.
+  3. QUOI FAIRE / L'AMPLEUR : un chiffre parlant en compteur, ou le geste à faire (« mettre à jour »).
+  Chaque scène : "stamp" (1 à 2 mots en MAJUSCULES) OU compteur ("count_from", "count_to", "fmt", "sep"), "label" ≤ 32 caractères, "line" ≤ 20 mots avec 1 à 2 segments **en accent**, "src".
+- AUCUN jargon à l'écran : pas de numéro de CVE, pas de score CVSS, pas de numéro de version, pas de nom de fichier technique, pas de sigle non expliqué (RCE, APT, zero-day → « faille encore inconnue »…). Ces détails vont dans la légende (étape 3).
+- outro "dur": 3.0 : "line" = question oui/non simple qui fait réagir (ex. « Et ton site à toi, **il est à jour ?** »), "cta" = « Abonne-toi : sois alerté en premier ».
+- Espace fine insécable ( ) avant « ? » et « : ».
+Contrôle qualité : `python3 -I engine/flash.py episodes/<fichier>.json /tmp/flash --preview 1.2,6.0,13.0,20.0,24.0`, planche PIL (360×640 par image) regardée avec Read : rien de coupé, rien ne chevauche le bandeau blanc, les sources ou le ticker, pas de faute, et une personne qui n'y connaît rien comprend chaque écran. Rendu : `python3 -I engine/flash.py episodes/<fichier>.json /tmp/flash` → /tmp/flash/<id>.mp4 ; vérifie 1080x1920, 30 fps, 25,5 s, ≈ -14 LUFS.
 
 ## 3. Publication
 - videos/AAAA-MM-DD_flash_HHMM.mp4 dans le dépôt, commit et push (comme INSTRUCTIONS.md étape 6).
-- create_post TikTok uniquement, schedulingType "automatic", mode "customScheduled", dueAt = maintenant + 20 min arrondi au quart d'heure suivant (get_account pour l'heure et le décalage), text = titre choc (règle des 5 premiers mots) + 1 phrase + « Sources dans la vidéo » + 5 hashtags (#cybersécurité #hacker #cyberattaque #actu #tech), assets = [{"video": {"url": <URL raw GitHub>, "metadata": {"thumbnailOffset": 3000}}}], metadata.tiktok = {"isAiGenerated": false}. Vérifie status "scheduled" et la durée.
-- LinkedIn : list_channels ; s'il existe un canal de service « linkedin », crée aussi un post LinkedIn à la même heure, même vidéo (assets = [{"video": {"url": <URL raw GitHub>}}]), text = 3 à 5 lignes sobres pour des pros (ce qui s'est passé, qui est touché, CVE/CVSS si connus, exploitée oui/non, patch oui/non, que faire), puis « Sources : » avec les URL des sources, puis 3 hashtags (#cybersécurité #infosec #veille). Pas de tutoiement sur LinkedIn (vouvoiement ou tournures neutres). Si aucun canal LinkedIn n'existe, ignore cette étape.
+- create_post TikTok uniquement, schedulingType "automatic", mode "customScheduled", dueAt = créneau de l'étape 0 (get_account pour l'heure et le décalage), assets = [{"video": {"url": <URL raw GitHub>, "metadata": {"thumbnailOffset": 3000}}}], metadata.tiktok = {"isAiGenerated": false}.
+- text (légende), dans cet ordre :
+  1. titre choc compréhensible par tous (règle des 5 premiers mots, emoji ⚡) ;
+  2. 1 à 2 phrases simples : ce qui se passe et ce que ça change ;
+  3. une ligne vide puis « 🔎 Pour les curieux : » suivi des détails techniques vérifiés : produit et versions touchées, CVE et score CVSS si connus, exploitée oui/non (et qui le confirme), patch dispo oui/non avec versions corrigées, contournement éventuel ;
+  4. « Sources dans la vidéo » ;
+  5. 5 hashtags (#cybersécurité #hacker #cyberattaque #actu #tech).
+- Vérifie status "scheduled" et la durée (≈ 25 500 ms).
 - Si un fait est douteux, si le contrôle qualité échoue ou si GitHub échoue : ne programme rien.
 
 ## 4. Prévenir Kevin (seulement si un flash est programmé)
-PushNotification + SendUserMessage : « ⚡ Flash programmé à HH h MM (TikTok + LinkedIn ou TikTok seul) : <titre> », la news en une ligne avec ses sources, le commentaire à épingler (question oui/non, dans un bloc de code), et « Pour annuler : Buffer → Queue → supprimer le post. »
+PushNotification + SendUserMessage : « ⚡ Flash programmé à HH h MM (TikTok) : <titre> », la news en une ligne avec ses sources, le commentaire à épingler (question oui/non, dans un bloc de code), et « Pour annuler : Buffer → Queue → supprimer le post. »
