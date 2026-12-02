@@ -1,12 +1,12 @@
-# FLASH TikTok — instructions (depuis le 2 déc. 2026)
+# FLASHS pros (TikTok + LinkedIn) — instructions (depuis le 2 déc. 2026)
 
-Tu produis, SEULEMENT SI une news le mérite, un « FLASH » TikTok d'une seule news, en plus du Cyber Flash de 12 h. YouTube et Instagram ne reçoivent JAMAIS de flash (1 vidéo par jour, celle de 12 h). Écris en français. N'engage aucune dépense. Jamais de shareNow.
+Tu produis, SEULEMENT SI une news le mérite, un « FLASH » d'une seule news pour les pros de la cyber, publié sur TikTok et sur LinkedIn (si un canal LinkedIn est connecté dans Buffer), en plus du Cyber Flash grand public de 12 h. YouTube et Instagram ne reçoivent JAMAIS de flash (1 vidéo par jour, celle de 12 h). Écris en français. N'engage aucune dépense. Jamais de shareNow.
 
 ## 0. Garde-fous (vérifie avant tout)
 - Buffer (org 6b0e8a11448691f9a9b67a2f, TikTok « octetcyberflash » id 6b0e8f098541f09ecb065f3a ; si le nom ne correspond plus, arrête) : list_posts TikTok du jour (scheduled + sent + sending). Maximum 5 vidéos TikTok par jour au total (12 h + 4 flashs). Si 5 sont déjà là, arrête.
 - Lis episodes/ : pas de doublon avec le 12 h du jour ni avec un flash déjà fait (sauf rebondissement majeur).
 
-Contrôles : vers 10 h, 14 h, 16 h et 20 h (publication ≈ 20 min après). Objectif : 3 flashs par jour (demande de Kevin), 4 au maximum, au moins 1 h 30 entre deux vidéos TikTok (12 h compris). Pour tenir l'objectif, prends à chaque contrôle la meilleure news pro des dernières heures qui passe la barre ; mais une news faible ou douteuse ne part jamais, même si l'objectif n'est pas atteint.
+Contrôles : vers 10 h (MATIN), 14 h et 16 h (APRÈS-MIDI), 20 h (SOIR) ; publication ≈ 20 min après. Objectif : 1 flash par moment, donc 3 par jour au maximum : si un flash est déjà parti dans ce moment-là (le 14 h pour le contrôle de 16 h), arrête-toi. Au moins 1 h 30 entre deux vidéos TikTok (12 h compris). Une news faible ou douteuse ne part jamais, même si un moment reste vide.
 
 ## 1. Recherche : une news, pas de remplissage
 - Cherche ce qui est tombé depuis la dernière vidéo (6 à 8 recherches, EN + FR, comme INSTRUCTIONS.md étape 1, en visant les dernières heures).
@@ -27,7 +27,8 @@ Contrôle qualité : `python3 -I engine/flash.py episodes/<fichier>.json /tmp/fl
 ## 3. Publication
 - videos/AAAA-MM-DD_flash_HHMM.mp4 dans le dépôt, commit et push (comme INSTRUCTIONS.md étape 6).
 - create_post TikTok uniquement, schedulingType "automatic", mode "customScheduled", dueAt = maintenant + 20 min arrondi au quart d'heure suivant (get_account pour l'heure et le décalage), text = titre choc (règle des 5 premiers mots) + 1 phrase + « Sources dans la vidéo » + 5 hashtags (#cybersécurité #hacker #cyberattaque #actu #tech), assets = [{"video": {"url": <URL raw GitHub>, "metadata": {"thumbnailOffset": 3000}}}], metadata.tiktok = {"isAiGenerated": false}. Vérifie status "scheduled" et la durée.
+- LinkedIn : list_channels ; s'il existe un canal de service « linkedin », crée aussi un post LinkedIn à la même heure, même vidéo (assets = [{"video": {"url": <URL raw GitHub>}}]), text = 3 à 5 lignes sobres pour des pros (ce qui s'est passé, qui est touché, CVE/CVSS si connus, exploitée oui/non, patch oui/non, que faire), puis « Sources : » avec les URL des sources, puis 3 hashtags (#cybersécurité #infosec #veille). Pas de tutoiement sur LinkedIn (vouvoiement ou tournures neutres). Si aucun canal LinkedIn n'existe, ignore cette étape.
 - Si un fait est douteux, si le contrôle qualité échoue ou si GitHub échoue : ne programme rien.
 
 ## 4. Prévenir Kevin (seulement si un flash est programmé)
-PushNotification + SendUserMessage : « ⚡ Flash TikTok programmé à HH h MM : <titre> », la news en une ligne avec ses sources, le commentaire à épingler (question oui/non, dans un bloc de code), et « Pour annuler : Buffer → Queue → supprimer le post. »
+PushNotification + SendUserMessage : « ⚡ Flash programmé à HH h MM (TikTok + LinkedIn ou TikTok seul) : <titre> », la news en une ligne avec ses sources, le commentaire à épingler (question oui/non, dans un bloc de code), et « Pour annuler : Buffer → Queue → supprimer le post. »

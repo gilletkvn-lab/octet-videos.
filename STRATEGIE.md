@@ -3,12 +3,10 @@
 Kevin a confié toutes les décisions de contenu et de stratégie à Claude (1er déc. 2026). Kevin exécute. Objectif unique : percer.
 
 ## Positionnement
-- Public cible (décision de Kevin, 2 déc. 2026) : les pros et passionnés de cyber francophones (Belgique, France) : admins sys/réseau, SOC, RSSI, pentesteurs, devs, étudiants en cyber. Ils veulent connaître la news AVANT les autres et activer la cloche. Le grand public n'est plus la cible (il reste bienvenu).
-- Promesse : « La news cyber en premier, en français, vérifiée, en 15 secondes. » Flashs TikTok = alerte rapide ; 12 h = le récap des news qui comptent.
-- Choix des news : ce qui compte pour un pro : faille critique exploitée (CVE, CISA KEV, alerte CERT-FR / CCB), zero-day, ransomware sur une grosse organisation, fuite massive, démantèlement ou arrestation majeure, IA offensive. L'effet « wow grand public » ne suffit plus.
-- Ton : direct et percutant, tutoiement, mais PRÉCIS : nom du produit, versions, CVE, score CVSS, « exploitée : oui/non », « patch : oui/non ». Jamais de sensationnalisme creux : un pro décroche à la première approximation. Faits toujours vérifiés.
-- Vitesse : une source de premier rang suffit pour un flash (avis officiel de l'éditeur, CERT-FR, CCB/Safeonweb, CISA, NCSC, communiqué de la victime, Reuters/AP/AFP).
-- Plateformes : les pros sont surtout sur LinkedIn et YouTube. Piste à étudier à la revue du lundi (sans dépense : Buffer gratuit = 3 canaux) : LinkedIn à la place d'Instagram si Instagram reste le plus faible.
+- Deux publics, deux formats (décision de Kevin, 2 déc. 2026) :
+  - 12 h = GRAND PUBLIC, sur YouTube, Instagram et TikTok : « L'actu cyber qui te concerne, en 20–25 secondes ». Ton choc, tutoiement, zéro jargon, faits vérifiés.
+  - FLASHS = PROS et passionnés de cyber (admins, SOC, RSSI, pentesteurs, devs, étudiants) qui veulent la news EN PREMIER : 1 flash le matin, 1 l'après-midi, 1 le soir, sur TikTok, et sur LinkedIn dès qu'un canal LinkedIn est connecté dans Buffer. Jamais sur YouTube ni Instagram.
+- Choix des news des flashs : faille critique exploitée (CVE, CISA KEV, alerte CERT-FR / CCB), zero-day, ransomware ou fuite sur une grosse organisation, démantèlement ou arrestation majeure, IA offensive concrète. Ton direct mais PRÉCIS : produit, versions, CVE, CVSS, « exploitée : oui/non », « patch : oui/non ». Une source de premier rang suffit (éditeur, CERT-FR, CCB/Safeonweb, CISA, NCSC, communiqué de la victime, Reuters/AP/AFP).
 - Direction artistique : décidée par Claude seul (Kevin ne fournit pas de références). Toute évolution de DA se teste comme un changement de la semaine, avec un aperçu vérifié avant de pousser.
 - Identité : même nom (« OCTET · Cyber Flash »), même @, même logo et même bio sur les 3 plateformes.
 
@@ -62,5 +60,5 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 - Visuel « flash info » (engine/flash.py) validé par Kevin le 2 déc. : on le garde pour les flashs TikTok.
 
 ### 2 déc. 2026 — nouvelle cible
-- Kevin vise les spécialistes qui veulent la news en premier, pas le grand public. Positionnement, choix des news et ton réécrits (voir plus haut). Les flashs TikTok deviennent des alertes pros ; le 12 h choisit ses news avec les mêmes critères. L'accroche reste choc mais précise. On juge sur les abonnés gagnés et les commentaires de pros, plus que sur les vues brutes.
-- Flashs : objectif 3 par jour (demande de Kevin), 4 max, ≥ 1 h 30 entre deux TikTok. Kevin a pris Buffer Essentials (5 000 posts programmables, 1er commentaire auto sur Instagram).
+- Kevin vise les spécialistes qui veulent la news en premier (flashs, TikTok + LinkedIn), et garde le grand public à 12 h (YouTube, Instagram, TikTok). Flashs jugés sur les abonnés gagnés et les commentaires de pros ; 12 h sur la rétention et les vues.
+- Flashs : 3 par jour, un par moment (matin, après-midi, soir), ≥ 1 h 30 entre deux TikTok. Kevin a pris Buffer Essentials (5 000 posts programmables, 1er commentaire auto sur Instagram).
