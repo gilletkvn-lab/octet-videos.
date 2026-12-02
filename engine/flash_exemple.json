@@ -1,0 +1,13 @@
+{
+  "id": "flash_demo",
+  "time": "17:05",
+  "ticker": "HEMA : ≈ 500 000 CLIENTS EXPOSÉS VIA UN SOUS-TRAITANT PIRATÉ",
+  "scenes": [
+    {"type": "intro", "dur": 1.5, "big": "125 000 fichiers", "sub": "Volés. **L'IA** est soupçonnée"},
+    {"type": "news", "dur": 9.0, "chip": "CANADA · 1ER DÉC.", "count_from": 0, "count_to": 125000, "fmt": "{:,}", "sep": " ",
+     "label": "fichiers volés au gouvernement",
+     "line": "Dans le système des **permis d'exportation militaire**. Ottawa soupçonne des pirates équipés **d'outils d'IA**.",
+     "src": "Sources : CBC, CTV, Engadget, 1er déc. 2026"},
+    {"type": "outro", "dur": 3.0, "line": "Tu veux les flashs **en direct ?**", "cta": "Abonne-toi pour les prochains flashs"}
+  ]
+}

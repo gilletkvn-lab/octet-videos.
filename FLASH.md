@@ -12,12 +12,14 @@ Tu produis, SEULEMENT SI une news le mérite, un « FLASH » TikTok d'une seule 
 - Barre haute : une news qu'on a envie d'envoyer à quelqu'un (grosse marque ou service du quotidien touché, attaque spectaculaire, arrestation majeure, faille exploitée massivement). Si tu hésites, c'est non : arrête-toi sans rien publier et sans prévenir Kevin. Zéro flash est un bon résultat.
 - Vérification identique à INSTRUCTIONS.md (2 sources indépendantes ou 1 de premier rang, articles ouverts, « revendique » reste « revendique »). En breaking news, une seule source moyenne ne suffit pas : attends.
 
-## 2. Épisode
-episodes/flash_AAAAMMJJ_HHMM.json (id = "flash_AAAAMMJJ_HHMM"), même structure que les épisodes du jour :
-- intro "dur": 1.5 : "tag" = « FLASH · » + heure + date (ex. « FLASH · 17 H · 7 DÉC. »), "big" = 1 à 3 mots choc de la conséquence, "sub" ≤ 8 mots (règles ACCROCHE CHOC d'INSTRUCTIONS.md) ;
-- une news "dur": 9.0, "n": 1, "of": 1 (stamp ou compteur, mêmes règles) ;
-- outro "dur": 3.0 : question oui/non ou chiffre + "cta" = « Abonne-toi pour les prochains flashs ».
-Contrôle qualité comme INSTRUCTIONS.md étape 3 (aperçus 1.0,6.0,12.0), rendu et vérifs comme l'étape 4 (durée 13,5 s).
+## 2. Épisode (style « flash info » : bandeaux rouges, EN DIRECT, lower third, ticker)
+Moteur : engine/flash.py (ne modifie ni lui ni cyberflash.py). Modèle : engine/flash_exemple.json (n'en réutilise pas les textes).
+Crée episodes/flash_AAAAMMJJ_HHMM.json (id = "flash_AAAAMMJJ_HHMM"), textes en français directement dans chaque scène (pas de clé "text"/"fr") :
+- "time" = heure de publication prévue (ex. "17:15") ; "ticker" = une autre news cyber récente et vérifiée en MAJUSCULES (≤ 70 caractères, sinon un rappel du sujet du flash) ;
+- intro "dur": 1.5 : "big" = 1 à 3 mots choc de la conséquence, "sub" ≤ 8 mots (règles ACCROCHE CHOC d'INSTRUCTIONS.md, accent en **) ;
+- news "dur": 9.0 : "chip" (PAYS · DATE), "stamp" (1 mot en MAJUSCULES) OU compteur ("count_from", "count_to", "fmt": "{:,}", "sep": " "), "label" ≤ 40 caractères, "line" ≤ 22 mots avec 1 à 2 segments **en accent**, "src" ;
+- outro "dur": 3.0 : "line" = question oui/non ou chiffre, "cta" = « Abonne-toi pour les prochains flashs ».
+Contrôle qualité : `python3 -I engine/flash.py episodes/<fichier>.json /tmp/flash --preview 1.2,5.0,9.0,12.5`, planche PIL (360×640 par image) regardée avec Read : rien de coupé, rien ne chevauche le bandeau blanc ou le ticker, pas de faute. Rendu : `python3 -I engine/flash.py episodes/<fichier>.json /tmp/flash` → /tmp/flash/<id>.mp4 ; vérifie 1080x1920, 30 fps, 13,5 s, ≈ -14 LUFS.
 
 ## 3. Publication
 - videos/AAAA-MM-DD_flash_HHMM.mp4 dans le dépôt, commit et push (comme INSTRUCTIONS.md étape 6).
