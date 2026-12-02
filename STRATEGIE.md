@@ -22,7 +22,7 @@ Kevin a confié toutes les décisions de contenu et de stratégie à Claude (1er
 
 ## Feuille de route
 - Semaine 1 (2–7 déc.) : nouvelle accroche choc (intro 1,5 s, news 7,5 s, vidéo ≈ 27 s). Mesurer la rétention et les likes/vues par rapport à l'épisode du 1er déc.
-- Semaine 2 (test A/B prévu) : 1 seule news développée (≈ 15–20 s) contre le format 3 news. Sujets « arnaques du quotidien » (faux SMS bpost, itsme, banques, Vinted…) contre actu cyber mondiale.
+- Semaine 2 (à partir du 7 déc.) : FLASHS TikTok (idée de Kevin, décidée le 2 déc.) : en plus du 12 h, jusqu'à 2 flashs d'une seule news par jour sur TikTok (contrôles à ≈ 16 h 40 et 19 h 40, publication ≈ 20 min après), seulement si une news forte et vérifiée vient de tomber (voir FLASH.md). YouTube et Instagram restent à 1 vidéo par jour. Ce test remplace le test « 1 news contre 3 news » : le flash EST le format 1 news. On compare vues, rétention et abonnés gagnés des flashs contre le 12 h, et on vérifie que le 12 h TikTok ne baisse pas. Sujets « arnaques du quotidien » (faux SMS bpost, itsme, banques, Vinted…) contre actu cyber mondiale.
 - Idées en réserve, par ordre de priorité (une à la fois, via la revue du lundi) :
   1. « L'arnaque de la semaine » : une arnaque réelle et récente qui circule en Belgique ou en France (faux SMS bpost, itsme, banques, Vinted…), comment la reconnaître en 3 secondes. Objectif : les partages (« envoie ça à ta mère »).
   2. Voix off synthétique (TTS gratuit) sur 1 vidéo par semaine, pour comparer avec et sans voix.
@@ -53,3 +53,6 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 ### 2 déc. 2026 — process
 - Ajout d'une vérification à 10 h 30 : si une news forte tombe après la production du matin, la vidéo du jour est mise à jour avant 11 h 30 (remplacement, jamais de 2e post). Raison : la fraîcheur est notre promesse (« l'actu qui vient de tomber »).
 - Voix off : programmée au 15 déc. (semaine 3), pas avant, car la semaine 2 a déjà ses 2 changements (1 news vs 3 news, arnaques vs actu mondiale). Voix synthétique, pas celle de Kevin.
+
+### 2 déc. 2026 — flashs TikTok
+- Décision : TikTok passe à « 12 h + jusqu'à 2 flashs par jour » dès le 7 déc. Raisons : TikTok récompense le volume et la fraîcheur, chaque vidéo est un ticket de plus pour percer, et notre promesse est « l'actu qui vient de tomber ». Garde-fous : barre très haute (zéro flash est un bon résultat), même vérification des faits, max 3 vidéos TikTok/jour. YouTube et Instagram : 1 vidéo par jour (le flash n'y apporterait que de la dilution).
