@@ -29,7 +29,7 @@ Kevin a confié toutes les décisions de contenu et de stratégie à Claude (1er
   3. Angle belge assumé : alertes Safeonweb/CCB, entreprises belges touchées. Très peu de concurrence.
   4. « Vrai ou faux ? » : une affirmation cyber, la réponse à la fin. Objectif : rétention jusqu'au bout et commentaires.
 - Semaine 3 (14–20 déc.) : test d'une voix off SYNTHÉTIQUE (Kevin n'enregistre pas : décision du 2 déc.), 1re vidéo le mardi 15 déc. puis 1 par semaine, comparée aux vidéos sans voix sur ≥ 5 vidéos. Outil : TTS gratuit et local (Piper, voix française), aucune dépense. Prérequis : installations de paquets autorisées dans les réglages réseau du compte (bloquées au 2 déc.). Si la voix sonne trop robotique à l'écoute, on n'en publie pas. Vidéos avec voix synthétique : isAiGenerated = true sur les 3 plateformes.
-- Plus tard, selon les résultats : voix off de Kevin, série récurrente (« L'arnaque de la semaine »), heure de publication.
+- Plus tard, selon les résultats : série récurrente (« L'arnaque de la semaine »), heure de publication.
 
 ## Missions de Kevin
 La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La revue du lundi met à jour cette liste.
