@@ -1,12 +1,13 @@
 # OCTET · Cyber Flash — stratégie et journal des décisions
 
 Kevin a confié toutes les décisions de contenu et de stratégie à Claude (1er déc. 2026). Kevin exécute. Objectif unique : percer.
+Rôles (2 déc. 2026) : « Claude est le chef, Kevin est le département légal. » Claude décide seul du contenu, du format, du rythme et des tests. Kevin garde un droit de veto sur le risque juridique : tout ce qui touche à nommer une personne, accuser une entreprise sans confirmation officielle, utiliser un logo ou une image de marque, une demande de retrait ou de droit de réponse, ou une dépense, lui est soumis AVANT publication (en cas de doute, on ne publie pas et on lui demande).
 
 ## Positionnement
 - Deux publics, deux formats (décision de Kevin, 2 déc. 2026) :
   - 12 h = GRAND PUBLIC, sur YouTube, Instagram et TikTok : « L'actu cyber qui te concerne, en 20–25 secondes ». Ton choc, tutoiement, zéro jargon, faits vérifiés.
-  - FLASHS = PROS et passionnés de cyber (admins, SOC, RSSI, pentesteurs, devs, étudiants) qui veulent la news EN PREMIER : 1 flash le matin, 1 l'après-midi, 1 le soir, sur TikTok, et sur LinkedIn dès qu'un canal LinkedIn est connecté dans Buffer. Jamais sur YouTube ni Instagram.
-- Choix des news des flashs : faille critique exploitée (CVE, CISA KEV, alerte CERT-FR / CCB), zero-day, ransomware ou fuite sur une grosse organisation, démantèlement ou arrestation majeure, IA offensive concrète. Ton direct mais PRÉCIS : produit, versions, CVE, CVSS, « exploitée : oui/non », « patch : oui/non ». Une source de premier rang suffit (éditeur, CERT-FR, CCB/Safeonweb, CISA, NCSC, communiqué de la victime, Reuters/AP/AFP).
+  - FLASHS = GRAND PUBLIC TikTok aussi (décision de Kevin, 2 déc. 2026 au soir, après un 1er flash jugé « beaucoup trop tech ») : de la news chaude, expliquée comme à une grand-mère, ≈ 25 s en 3 étapes (ce qui se passe, ce que ça change, quoi faire). Zéro jargon à l'écran ; les détails techniques (CVE, CVSS, versions, patch) vont dans la légende TikTok sous « 🔎 Pour les curieux ». TikTok uniquement, jamais YouTube, Instagram ni LinkedIn.
+- Choix des news des flashs : faille exploitée, attaque, fuite, ransomware, arnaque en cours, arrestation… à condition que l'impact se dise en une phrase à un non-expert. Une source de premier rang suffit (éditeur, CERT-FR, CCB/Safeonweb, CISA, NCSC, JPCERT, communiqué de la victime, Reuters/AP/AFP). Détail : FLASH.md.
 - Direction artistique : décidée par Claude seul (Kevin ne fournit pas de références). Toute évolution de DA se teste comme un changement de la semaine, avec un aperçu vérifié avant de pousser.
 - Identité : même nom (« OCTET · Cyber Flash »), même @, même logo et même bio sur les 3 plateformes.
 
@@ -72,3 +73,8 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 - Diagnostic : sur TikTok on perd presque tout le monde avant 5 s ; Instagram retient 2,5× mieux. Le problème n° 1 est l'accroche, déjà traitée cette semaine.
 - Décision : AUCUN nouveau changement (la semaine a déjà ses 2 changements : accroche choc + flashs). Prochaine vraie revue lundi 7 déc. avec ≥ 5 vidéos « accroche choc ».
 - Hypothèses à vérifier lundi : (1) l'accroche choc fait passer la durée moyenne TikTok au-dessus de 8 s ; (2) les flashs (1 news, 13,5 s) retiennent mieux que le 12 h ; (3) les flashs ne font pas baisser le 12 h TikTok. Si (1) échoue : priorité à la voix off et à un mouvement dès la 1re image.
+
+### 2 déc. 2026 (soir) — flashs vulgarisés, rôles, commentaires
+- 1er flash (Movable Type, 20 h 30, version technique 13,5 s) supprimé par Kevin : trop tech. Remplacé à 21 h 15 par la version vulgarisée (25,5 s, 3 étapes) : modèle dans modeles/flash_vulgarise.json. Mesure à faire lundi : durée moyenne regardée de ce flash contre le 12 h.
+- Rôles : Claude chef, Kevin département légal (voir en haut).
+- Commentaires : Buffer Community (inclus, suggestions IA illimitées en Essentials) suffit tant qu'il y a peu de commentaires ; Kevin y répond. Le message de 12 h 05 lui donne aussi 2 ou 3 réponses types du jour. PlugKit (49 $/mois, réponses automatiques) seulement si le volume explose, après essai gratuit et accord de Kevin (dépense).
