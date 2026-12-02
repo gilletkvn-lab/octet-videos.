@@ -10,8 +10,10 @@ Contrôles : vers 10 h, 14 h, 16 h et 20 h (publication ≈ 20 min après). Au m
 
 ## 1. Recherche : une news, pas de remplissage
 - Cherche ce qui est tombé depuis la dernière vidéo (6 à 8 recherches, EN + FR, comme INSTRUCTIONS.md étape 1, en visant les dernières heures).
-- Barre haute : une news qu'on a envie d'envoyer à quelqu'un (grosse marque ou service du quotidien touché, attaque spectaculaire, arrestation majeure, faille exploitée massivement). Si tu hésites, c'est non : arrête-toi sans rien publier et sans prévenir Kevin. Zéro flash est un bon résultat.
-- Vérification identique à INSTRUCTIONS.md (2 sources indépendantes ou 1 de premier rang, articles ouverts, « revendique » reste « revendique »). En breaking news, une seule source moyenne ne suffit pas : attends.
+- Public : les pros de la cyber qui veulent savoir EN PREMIER (voir STRATEGIE.md). Barre haute : faille critique activement exploitée (CVE, CISA KEV, alerte CERT-FR / CCB), zero-day, ransomware ou fuite massive sur une organisation connue, démantèlement ou arrestation majeure, IA offensive concrète. Si tu hésites, c'est non : arrête-toi sans rien publier et sans prévenir Kevin. Zéro flash est un bon résultat.
+- Vitesse : une seule source de premier rang suffit (avis officiel de l'éditeur, CERT-FR, CCB/Safeonweb, CISA, NCSC, communiqué de la victime, Reuters/AP/AFP). Sinon 2 sources indépendantes.
+- Vérification : articles ouverts, « revendique » reste « revendique ». En breaking news, une seule source moyenne ne suffit pas : attends.
+- Précision pro dans le texte : produit et versions touchés, CVE et score CVSS si connus, « exploitée » seulement si confirmé, « patch dispo » oui/non. Pas de sensationnalisme creux.
 
 ## 2. Épisode (style « flash info » : bandeaux rouges, EN DIRECT, lower third, ticker)
 Moteur : engine/flash.py (ne modifie ni lui ni cyberflash.py). Modèle : engine/flash_exemple.json (n'en réutilise pas les textes).
@@ -19,7 +21,7 @@ Crée episodes/flash_AAAAMMJJ_HHMM.json (id = "flash_AAAAMMJJ_HHMM"), textes en 
 - "date" = jour de publication (ex. "MER. 2 DÉC.") et "time" = heure de publication prévue (ex. "17 H 15") : ils s'affichent sous le bandeau FLASH INFO ; "ticker" = une autre news cyber récente et vérifiée en MAJUSCULES (≤ 70 caractères, sinon un rappel du sujet du flash) ;
 - intro "dur": 1.5 : "big" = 1 à 3 mots choc de la conséquence, "sub" ≤ 8 mots (règles ACCROCHE CHOC d'INSTRUCTIONS.md, accent en **) ;
 - news "dur": 9.0 : "chip" = PAYS · moment de l'attaque, en heure belge : « ATTAQUE 03 H 10 » si l'heure de l'attaque est confirmée par les sources (ajoute le jour s'il n'est pas aujourd'hui : « ATTAQUE 1ER DÉC. 03 H 10 ») ; sinon « RÉVÉLÉ 14 H 30 » (heure de la 1re publication fiable) ou « DÉCOUVERT LE 25 NOV. ». N'invente JAMAIS une heure : sans heure sûre, mets seulement la date, "stamp" (1 mot en MAJUSCULES) OU compteur ("count_from", "count_to", "fmt": "{:,}", "sep": " "), "label" ≤ 40 caractères, "line" ≤ 22 mots avec 1 à 2 segments **en accent**, "src" ;
-- outro "dur": 3.0 : "line" = question oui/non ou chiffre, "cta" = « Abonne-toi pour les prochains flashs ».
+- outro "dur": 3.0 : "line" = question oui/non ou chiffre, "cta" = « Abonne-toi : sois alerté en premier ».
 Contrôle qualité : `python3 -I engine/flash.py episodes/<fichier>.json /tmp/flash --preview 1.2,5.0,9.0,12.5`, planche PIL (360×640 par image) regardée avec Read : rien de coupé, rien ne chevauche le bandeau blanc ou le ticker, pas de faute. Rendu : `python3 -I engine/flash.py episodes/<fichier>.json /tmp/flash` → /tmp/flash/<id>.mp4 ; vérifie 1080x1920, 30 fps, 13,5 s, ≈ -14 LUFS.
 
 ## 3. Publication

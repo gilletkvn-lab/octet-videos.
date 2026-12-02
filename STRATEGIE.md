@@ -3,9 +3,12 @@
 Kevin a confié toutes les décisions de contenu et de stratégie à Claude (1er déc. 2026). Kevin exécute. Objectif unique : percer.
 
 ## Positionnement
-- Promesse : « L'actu cyber qui TE concerne, en 25 secondes, chaque jour à 12 h. »
-- Public : grand public francophone (Belgique, France). Pas les experts.
-- Ton : choc, direct, tutoiement. Faits toujours vérifiés : le choc est dans la formulation, jamais dans les faits.
+- Public cible (décision de Kevin, 2 déc. 2026) : les pros et passionnés de cyber francophones (Belgique, France) : admins sys/réseau, SOC, RSSI, pentesteurs, devs, étudiants en cyber. Ils veulent connaître la news AVANT les autres et activer la cloche. Le grand public n'est plus la cible (il reste bienvenu).
+- Promesse : « La news cyber en premier, en français, vérifiée, en 15 secondes. » Flashs TikTok = alerte rapide ; 12 h = le récap des news qui comptent.
+- Choix des news : ce qui compte pour un pro : faille critique exploitée (CVE, CISA KEV, alerte CERT-FR / CCB), zero-day, ransomware sur une grosse organisation, fuite massive, démantèlement ou arrestation majeure, IA offensive. L'effet « wow grand public » ne suffit plus.
+- Ton : direct et percutant, tutoiement, mais PRÉCIS : nom du produit, versions, CVE, score CVSS, « exploitée : oui/non », « patch : oui/non ». Jamais de sensationnalisme creux : un pro décroche à la première approximation. Faits toujours vérifiés.
+- Vitesse : une source de premier rang suffit pour un flash (avis officiel de l'éditeur, CERT-FR, CCB/Safeonweb, CISA, NCSC, communiqué de la victime, Reuters/AP/AFP).
+- Plateformes : les pros sont surtout sur LinkedIn et YouTube. Piste à étudier à la revue du lundi (sans dépense : Buffer gratuit = 3 canaux) : LinkedIn à la place d'Instagram si Instagram reste le plus faible.
 - Direction artistique : décidée par Claude seul (Kevin ne fournit pas de références). Toute évolution de DA se teste comme un changement de la semaine, avec un aperçu vérifié avant de pousser.
 - Identité : même nom (« OCTET · Cyber Flash »), même @, même logo et même bio sur les 3 plateformes.
 
@@ -57,3 +60,6 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 ### 2 déc. 2026 — flashs TikTok
 - Décision : TikTok passe à « 12 h + jusqu'à 2 flashs par jour » dès le 2 déc. (avancé du 7 au 2 déc. sur proposition de Kevin : les flashs sont exclus de la mesure de l'accroche de 12 h de la semaine 1) Raisons : TikTok récompense le volume et la fraîcheur, chaque vidéo est un ticket de plus pour percer, et notre promesse est « l'actu qui vient de tomber ». Garde-fous : barre très haute (zéro flash est un bon résultat), même vérification des faits, max 3 vidéos TikTok/jour. YouTube et Instagram : 1 vidéo par jour (le flash n'y apporterait que de la dilution).
 - Visuel « flash info » (engine/flash.py) validé par Kevin le 2 déc. : on le garde pour les flashs TikTok.
+
+### 2 déc. 2026 — nouvelle cible
+- Kevin vise les spécialistes qui veulent la news en premier, pas le grand public. Positionnement, choix des news et ton réécrits (voir plus haut). Les flashs TikTok deviennent des alertes pros ; le 12 h choisit ses news avec les mêmes critères. L'accroche reste choc mais précise. On juge sur les abonnés gagnés et les commentaires de pros, plus que sur les vues brutes.
