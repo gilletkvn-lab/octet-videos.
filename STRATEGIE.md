@@ -47,3 +47,6 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 ### 1er déc. 2026 — épisode 1 (format 3 news, intro « 72 heures », 34,5 s)
 - TikTok : ≈ 240 vues, 2 likes (≈ 0,8 % de likes par vue ; moyenne TikTok ≈ 3,4 %). Beaucoup de swipes.
 - Diagnostic : intro générique, pas de raison de rester. Décision : accroche choc (commit 4f52735).
+
+### 2 déc. 2026 — process
+- Ajout d'une vérification à 10 h 30 : si une news forte tombe après la production du matin, la vidéo du jour est mise à jour avant 11 h 30 (remplacement, jamais de 2e post). Raison : la fraîcheur est notre promesse (« l'actu qui vient de tomber »).
