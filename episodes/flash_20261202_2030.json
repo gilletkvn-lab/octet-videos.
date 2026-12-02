@@ -1,0 +1,29 @@
+{
+  "id": "flash_20261202_2030",
+  "date": "MER. 2 DÉC.",
+  "time": "20 H 30",
+  "ticker": "MOVABLE TYPE : SUPPRIME MT-WIZARD.CGI OU METS À JOUR CE SOIR",
+  "scenes": [
+    {
+      "type": "intro",
+      "dur": 1.5,
+      "big": "Déjà exploitée",
+      "sub": "Faille critique : **patche ce soir**"
+    },
+    {
+      "type": "news",
+      "dur": 9.0,
+      "chip": "JAPON · RÉVÉLÉ LE 1ER DÉC.",
+      "stamp": "EXPLOITÉE",
+      "label": "Movable Type : RCE sans login",
+      "line": "CVE-2026-125615, **CVSS 9.8**, via mt-wizard.cgi. Patch : **9.3.2, 9.0.12, 8.8.8**. Sinon, supprime le fichier.",
+      "src": "Sources : Six Apart, JVN, JPCERT/CC, 1er déc. 2026"
+    },
+    {
+      "type": "outro",
+      "dur": 3.0,
+      "line": "Un Movable Type **chez toi ?**",
+      "cta": "Abonne-toi : sois alerté en premier"
+    }
+  ]
+}
