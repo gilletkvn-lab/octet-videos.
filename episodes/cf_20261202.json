@@ -1,0 +1,21 @@
+{
+  "id": "cyberflash_20261202",
+  "series": "OCTET",
+  "fps": 30,
+  "mood": "dark",
+  "scenes": [
+    {"type": "intro", "dur": 1.5,
+     "text": {
+       "fr": {"tag": "CYBER FLASH · 2 DÉC. 2026", "big": "125 000 fichiers", "sub": "Volés. **L'IA** est soupçonnée"}}},
+    {"type": "news", "dur": 7.5, "icon": "ai", "n": 1, "of": 2,
+     "count_from": 0, "count_to": 125000,
+     "text": {
+       "fr": {"chip": "CANADA · 1ER DÉC.", "fmt": "{:,}", "sep": " ", "label": "fichiers volés au gouvernement", "line": "Pris dans le système des **permis d'exportation militaire**. Ottawa soupçonne des pirates équipés **d'outils d'IA**.", "src": "Sources : CBC, CTV, Engadget, 1er déc. 2026"}}},
+    {"type": "news", "dur": 7.5, "icon": "gift", "n": 2, "of": 2,
+     "text": {
+       "fr": {"chip": "PAYS-BAS · 1ER DÉC.", "stamp": "EXPOSÉS", "label": "≈ 500 000 clients Hema", "line": "Noms, e-mails et villes exposés via un **sous-traitant piraté**. Méfie-toi des **faux mails Hema**.", "src": "Sources : Belga, Omroep Brabant, 1er déc. 2026"}}},
+    {"type": "outro", "dur": 3.5,
+     "text": {
+       "fr": {"line": "Tu aurais cliqué sur un **faux mail Hema ?**", "cta": "Abonne-toi pour demain"}}}
+  ]
+}
