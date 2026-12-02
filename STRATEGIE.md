@@ -56,3 +56,4 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 
 ### 2 déc. 2026 — flashs TikTok
 - Décision : TikTok passe à « 12 h + jusqu'à 2 flashs par jour » dès le 7 déc. Raisons : TikTok récompense le volume et la fraîcheur, chaque vidéo est un ticket de plus pour percer, et notre promesse est « l'actu qui vient de tomber ». Garde-fous : barre très haute (zéro flash est un bon résultat), même vérification des faits, max 3 vidéos TikTok/jour. YouTube et Instagram : 1 vidéo par jour (le flash n'y apporterait que de la dilution).
+- Visuel « flash info » (engine/flash.py) validé par Kevin le 2 déc. : on le garde pour les flashs TikTok.
