@@ -63,3 +63,12 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 - Kevin vise les spécialistes qui veulent la news en premier (flashs, TikTok + LinkedIn), et garde le grand public à 12 h (YouTube, Instagram, TikTok). Flashs jugés sur les abonnés gagnés et les commentaires de pros ; 12 h sur la rétention et les vues.
 - Flashs : 3 par jour, un par moment (matin, après-midi, soir), ≥ 1 h 30 entre deux TikTok. Kevin a pris Buffer Essentials (5 000 posts programmables, 1er commentaire auto sur Instagram).
 - LinkedIn : reporté à 2027 (décision de Kevin, 2 déc.). Les flashs partent sur TikTok seul ; ils iront aussi sur LinkedIn automatiquement le jour où un canal LinkedIn sera connecté dans Buffer.
+- Plafond absolu TikTok relevé à 8 vidéos/jour (décision de Kevin, 2 déc.). Rythme décidé par Claude : on reste à 3 flashs max/jour (4 TikTok) tant qu'aucun flash n'a été mesuré ; on monte seulement si les flashs font ≥ le 12 h sans le faire baisser.
+
+### Revue du 2 déc. 2026 (mercredi, revue anticipée : 2 jours de données)
+- Ép. 1 (1er déc., 3 news, intro « 72 heures », 34,5 s) : TikTok 242 vues, durée moyenne 4,3 s (≈ 12 % de la vidéo), 2 likes, 1 comm. Instagram 137 vues (117 comptes), 10,2 s en moyenne (≈ 30 %), 2 likes, 1 enregistrement. YouTube 23 vues, 1 comm.
+- Ép. 2 (2 déc., accroche choc « 125 000 fichiers », 2 news, 20 s) : publié à 12 h, stats Buffer pas encore remontées.
+- Flashs : aucun publié à ce jour. Palette de la semaine : non trouvée dans le dépôt (à vérifier côté tâches de production).
+- Diagnostic : sur TikTok on perd presque tout le monde avant 5 s ; Instagram retient 2,5× mieux. Le problème n° 1 est l'accroche, déjà traitée cette semaine.
+- Décision : AUCUN nouveau changement (la semaine a déjà ses 2 changements : accroche choc + flashs). Prochaine vraie revue lundi 7 déc. avec ≥ 5 vidéos « accroche choc ».
+- Hypothèses à vérifier lundi : (1) l'accroche choc fait passer la durée moyenne TikTok au-dessus de 8 s ; (2) les flashs (1 news, 13,5 s) retiennent mieux que le 12 h ; (3) les flashs ne font pas baisser le 12 h TikTok. Si (1) échoue : priorité à la voix off et à un mouvement dès la 1re image.
