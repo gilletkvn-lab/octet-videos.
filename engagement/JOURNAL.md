@@ -24,3 +24,21 @@ Abonnements Instagram faits avec @octetcyberflash :
 - Instagram : ANSSI → NON SUIVI : aucun compte Instagram officiel trouvé (le site cyber.gouv.fr n'en cite aucun ; @anssi_fr = compte vide, 0 publication, faux/homonyme).
 Liste « S'abonner à ≈ 20 comptes cyber » de STRATEGIE.md : terminée (17 abonnements, ANSSI Instagram inexistant).
 Incidents : aucun.
+
+## 3 déc. 2026 — engagement du matin (tâche planifiée, passage vers 12 h, heure belge)
+Vidéos OCTET du jour : parties sur les 3 plateformes (Buffer « sent », vers 9 h 46).
+Commentaire du jour (« Sans ton appli bancaire, tu tiens combien de jours avant la panique ? Réponds avec un chiffre 👇 ») :
+- YouTube : déjà posté (il y a ~2 h) sous le Short du jour. Épinglage IMPOSSIBLE : YouTube exige une « validation unique dans YouTube Studio » (vérification du compte, à faire par Kevin). Non contourné.
+- Instagram : posté par Buffer et déjà épinglé (icône épingle visible).
+- TikTok : PAUSE (aucune écriture jusqu'au 5 déc. inclus).
+Réponses sous les vidéos OCTET (3 derniers jours) : 0 (aucun commentaire de spectateur sur YouTube ni Instagram ; seulement les nôtres).
+Abonnements (YouTube, compte OCTET · Cyber Flash) :
+- YouTube : Cybermalveillance-gouv-fr (@cybermalveillance-gouv-fr5324, 2,4 k, pas de badge ; chaîne liée depuis le site officiel cybermalveillance.gouv.fr) — tenu après rechargement.
+- YouTube : Safeonweb.be (@safeonwebbe, 1,63 k, pas de badge ; chaîne liée depuis safeonweb.be, CCB) — tenu après rechargement.
+- Constat : Frandroid, Cookie connecté et Underscore_ figurent déjà dans les abonnements YouTube d'OCTET (non notés dans ce journal auparavant).
+Commentaires chez les autres (1 aujourd'hui à ce stade) :
+- 12 h 05 · YouTube · TVA Nouvelles · « Cyberattaque avec l'aide de l'IA: faut-il s'inquiéter? » (2 déc.) · https://www.youtube.com/watch?v=xwOlO6QD6hc&lc=UgxeCUkXmwXY5-xbvHp4AaABAg · « Le passage sur les outils IA « bruyants » est vraiment juste. Cette semaine Perplexity a raconté qu'un agent IA avait lancé près de 48 000 requêtes en 13 minutes contre ses serveurs pour voler des accès cloud, et selon l'entreprise tout a été bloqué. Perso je pense que le vrai risque, c'est surtout les petites organisations qui n'ont personne pour surveiller ces alarmes-là. » (visible après rechargement)
+TikTok (lecture seule) : vidéo du jour en ligne (141 vues), flash à 750 vues ; profil : 1 suivi, 2 followers, 5 j'aime ; la liste des vidéos affichait d'abord « Une erreur est survenue », OK après « Actualiser ». Aucun avertissement.
+Incidents :
+- Instagram : notification « Une personne tente de se connecter à votre compte Instagram » (il y a ~4 h). Kevin prévenu ; aucune action Instagram (abonnement, commentaire) aujourd'hui.
+- YouTube : épinglage bloqué par une demande de vérification du compte (voir plus haut).
