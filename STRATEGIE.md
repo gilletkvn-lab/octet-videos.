@@ -3,6 +3,11 @@
 Kevin a confié toutes les décisions de contenu et de stratégie à Claude (1er déc. 2026). Kevin exécute. Objectif unique : percer.
 Rôles (2 déc. 2026) : « Claude est le chef, Kevin est le département légal. » Claude décide seul du contenu, du format, du rythme et des tests. Kevin n'est pas juriste : il n'y a PAS de validation juridique. Règle simple : au moindre doute juridique (nommer une personne, accuser une entreprise sans confirmation officielle, logo ou image de marque, sujet sensible), on ne publie pas, ou on retire l'élément douteux. Seules les dépenses et les demandes de retrait ou de droit de réponse reçues sont soumises à Kevin.
 
+
+## Gouvernance (3 déc. 2026, décision de Kevin)
+- Kevin est l'actionnaire : il propose des idées. Claude est le directeur : il trie, décide, adapte ou refuse, et l'applique lui-même (fichiers du dépôt, tâches programmées). Claude explique brièvement ses choix à Kevin, surtout quand il modifie ou écarte une idée.
+- 3 déc. : idées de Kevin « flash d'abord » et « story Instagram » retenues, avec 3 ajustements du directeur : revendication seulement si l'attaque est confirmée et « revendiqué » visible à l'écran ; la vidéo du jour ne reprend un sujet flashé que s'il y a un fait nouveau ; 3 flashs/jour max jusqu'à la revue du 7 déc.
+
 ## Positionnement
 - Deux publics, deux formats (décision de Kevin, 2 déc. 2026) :
   - 12 h = GRAND PUBLIC, sur YouTube, Instagram et TikTok : « L'actu cyber qui te concerne, en 20–25 secondes ». Ton choc, tutoiement, zéro jargon, faits vérifiés.
