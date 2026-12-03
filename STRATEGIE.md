@@ -91,3 +91,10 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 
 ### 3 déc. 2026 — idée de Kevin : publier le 12 h plus tôt
 - Argument de Kevin : la vidéo est prête vers 7 h ; à 12 h, le public a déjà lu la news ailleurs le matin, on perd l'effet « je l'apprends ici ». Décision de Claude : test à lancer par la revue du lundi 7 déc. (pas avant, pour ne pas mélanger avec les 2 changements de la semaine) : publication à 7 h 30 sur YouTube et Instagram pendant une semaine (TikTok reste à 12 h, les flashs couvrent le matin), vérif de dernière minute avancée en conséquence (ou supprimée pour ces deux canaux). Mesure : vues à 24 h, rétention, abonnés gagnés, comparés à la semaine à 12 h. Si 7 h 30 fait mieux, on bascule les 3 plateformes.
+
+
+### 3 déc. 2026 (soir) — nouveau format hebdo « OCTET Décrypte »
+- Idée de Kevin (reel « L'information IA » sur une puce IA pour portables : question en accroche, animation soignée, 1 seul chiffre, beaucoup de partages). Décision du directeur : on le fait, avec l'angle « et pour ta sécurité ? » obligatoire pour rester dans la niche.
+- 1 vidéo par semaine, le dimanche à 11 h, sur YouTube, TikTok et Instagram ; 1er épisode le 6 déc. 2026. Seule exception à « 1 vidéo par jour » sur YouTube et dans le fil Instagram. DA dédiée et fixe (bleu plan, ambre, vue éclatée) : pas de palette de la semaine pour ce format.
+- Format à part : il ne compte pas dans les « 2 changements par semaine » et se juge séparément, sur 4 épisodes minimum.
+- Spécification complète : DECRYPTE.md. Maquette : artifact « OCTET Décrypte — DA du dimanche ».
