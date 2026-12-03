@@ -1,0 +1,50 @@
+{
+  "id": "flash_20261203_1445",
+  "date": "JEU. 3 DÉC.",
+  "time": "14 H 45",
+  "ticker": "UN RIB QUI CHANGE ? APPELLE AU NUMÉRO HABITUEL AVANT DE PAYER",
+  "scenes": [
+    {
+      "type": "intro",
+      "dur": 1.5,
+      "big": "Ta facture piégée ?",
+      "sub": "Un faux RIB et **ton argent s'envole**"
+    },
+    {
+      "type": "news",
+      "dur": 7.0,
+      "chip": "FRANCE · ATTAQUE CONFIRMÉE LE 2 DÉC.",
+      "stamp": "PIRATÉ",
+      "label": "Un logiciel de compta attaqué",
+      "line": "MaCompta.fr sert aux entreprises à faire **leurs factures**. L'éditeur confirme **une cyberattaque** et a coupé son service.",
+      "src": "Source : communiqué MaCompta.fr, 2 déc. 2026"
+    },
+    {
+      "type": "news",
+      "dur": 7.0,
+      "chip": "REVENDIQUÉ, PAS CONFIRMÉ",
+      "count_from": 0,
+      "count_to": 56000,
+      "fmt": "{:,}",
+      "sep": " ",
+      "label": "IBAN, selon un pirate",
+      "line": "Un pirate dit vendre **1,2 million de factures**. L'éditeur **ne confirme pas** ce vol.",
+      "src": "Sources : Cyberattaque.org, Comptanoo, 2-3 déc. 2026"
+    },
+    {
+      "type": "news",
+      "dur": 7.0,
+      "chip": "LE BON RÉFLEXE",
+      "stamp": "APPELLE",
+      "label": "Un RIB qui change ? Méfiance",
+      "line": "Avant de payer sur **un nouveau RIB**, appelle ton fournisseur **au numéro habituel**.",
+      "src": "Sources : Comptanoo, TPE Actu, 3 déc. 2026"
+    },
+    {
+      "type": "outro",
+      "dur": 3.0,
+      "line": "Tu vérifies **chaque changement de RIB ?**",
+      "cta": "Abonne-toi : sois alerté en premier"
+    }
+  ]
+}
