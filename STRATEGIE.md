@@ -78,3 +78,6 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 - 1er flash (Movable Type, 20 h 30, version technique 13,5 s) supprimé par Kevin : trop tech. Remplacé à 21 h 15 par la version vulgarisée (25,5 s, 3 étapes) : modèle dans modeles/flash_vulgarise.json. Mesure à faire lundi : durée moyenne regardée de ce flash contre le 12 h.
 - Rôles : Claude chef ; pas de validation juridique (Kevin n'est pas juriste) : en cas de doute, on ne fait pas (voir en haut).
 - Commentaires : Buffer Community (inclus, suggestions IA illimitées en Essentials) suffit tant qu'il y a peu de commentaires ; Kevin y répond. Le message de 12 h 05 lui donne aussi 2 ou 3 réponses types du jour. PlugKit (49 $/mois, réponses automatiques) seulement si le volume explose, après essai gratuit et accord de Kevin (dépense).
+
+### 3 déc. 2026 — engagement délégué
+- Décision de Kevin : Claude commente et s'abonne lui-même via Chrome sur le Mac de Kevin (tâche « Cyber Flash — engagement », tous les jours à 12 h 12). Garde-fous : 5 abonnements et 3 commentaires chez les autres par jour maximum, arrêt immédiat en cas de CAPTCHA ou d'avertissement d'une plateforme, journal dans engagement/JOURNAL.md. Les missions « commenter » et « s'abonner » de Kevin passent à Claude.
