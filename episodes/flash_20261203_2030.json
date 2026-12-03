@@ -1,0 +1,48 @@
+{
+  "id": "flash_20261203_2030",
+  "date": "JEU. 3 DÉC.",
+  "time": "20 H 30",
+  "ticker": "RÉGLAGES > GÉNÉRAL > MISE À JOUR LOGICIELLE",
+  "mood": "tense",
+  "scenes": [
+    {
+      "type": "intro",
+      "dur": 1.5,
+      "big": "iPhone piratés ?",
+      "sub": "Surtout s'il **n'est pas à jour**"
+    },
+    {
+      "type": "news",
+      "dur": 7.0,
+      "chip": "ALERTE DE TELEGRAM · 27 NOV.",
+      "stamp": "ALERTE",
+      "label": "Le patron de Telegram prévient",
+      "line": "Pavel Durov affirme que des iPhone sont **piratés en masse**, surtout ceux qui **ne sont pas à jour**.",
+      "src": "Sources : Mac4Ever, Clubic, 27-28 nov. 2026"
+    },
+    {
+      "type": "news",
+      "dur": 7.0,
+      "chip": "SELON DUROV · AUCUN DÉTAIL PUBLIÉ",
+      "stamp": "UN SITE",
+      "label": "Ouvrir un site suffirait",
+      "line": "Pas besoin de cliquer sur un piège : **visiter une page web** pourrait **suffire**.",
+      "src": "Sources : Presse-citron, Selectra, nov. 2026"
+    },
+    {
+      "type": "news",
+      "dur": 7.0,
+      "chip": "LE BON RÉFLEXE",
+      "stamp": "À JOUR",
+      "label": "30 secondes dans les Réglages",
+      "line": "Installe **la dernière version d'iOS**, et active **les mises à jour automatiques**.",
+      "src": "Sources : iPhon.fr, Le BigData, nov. 2026"
+    },
+    {
+      "type": "outro",
+      "dur": 3.0,
+      "line": "Ton iPhone, **il est à jour ?**",
+      "cta": "Abonne-toi : sois alerté en premier"
+    }
+  ]
+}

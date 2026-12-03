@@ -28,6 +28,7 @@ Crée episodes/flash_AAAAMMJJ_HHMM.json (id = "flash_AAAAMMJJ_HHMM"), textes en 
   Chaque scène : "stamp" (1 à 2 mots en MAJUSCULES) OU compteur ("count_from", "count_to", "fmt", "sep"), "label" ≤ 32 caractères, "line" ≤ 20 mots avec 1 à 2 segments **en accent**, "src".
 - AUCUN jargon à l'écran : pas de numéro de CVE, pas de score CVSS, pas de numéro de version, pas de nom de fichier technique, pas de sigle non expliqué (RCE, APT, zero-day → « faille encore inconnue »…). Ces détails vont dans la légende (étape 3).
 - outro "dur": 3.0 : "line" = question oui/non simple qui fait réagir (ex. « Et ton site à toi, **il est à jour ?** »), "cta" = « Abonne-toi : sois alerté en premier ».
+- Son (demande de Kevin, 3 déc. 2026) : varie la musique d'une vidéo à l'autre avec "mood" au niveau de l'épisode : absent (défaut), "dark", "tense" ou "pulse". Ne reprends pas le mood de la vidéo précédente (regarde le dernier épisode dans episodes/).
 - Espace fine insécable ( ) avant « ? » et « : ».
 Contrôle qualité : `python3 -I engine/flash.py episodes/<fichier>.json /tmp/flash --preview 1.2,6.0,13.0,20.0,24.0`, planche PIL (360×640 par image) regardée avec Read : rien de coupé, rien ne chevauche le bandeau blanc, les sources ou le ticker, pas de faute, et une personne qui n'y connaît rien comprend chaque écran. Rendu : `python3 -I engine/flash.py episodes/<fichier>.json /tmp/flash` → /tmp/flash/<id>.mp4 ; vérifie 1080x1920, 30 fps, 25,5 s, ≈ -14 LUFS.
 

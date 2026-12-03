@@ -316,6 +316,12 @@ def synth_music(ep, total, path, seed=7):
     if ep.get("mood") == "dark":
         bpm = 100; beat = 60 / bpm; bar = beat * 4
         chords = [[57, 60, 64, 69], [53, 57, 60, 65], [50, 53, 57, 62], [52, 56, 59, 64]]  # Am F Dm E
+    elif ep.get("mood") == "tense":
+        bpm = 108; beat = 60 / bpm; bar = beat * 4
+        chords = [[52, 55, 59, 64], [48, 52, 55, 60], [55, 59, 62, 67], [50, 54, 57, 62]]  # Em C G D
+    elif ep.get("mood") == "pulse":
+        bpm = 96; beat = 60 / bpm; bar = beat * 4
+        chords = [[50, 53, 57, 62], [46, 50, 53, 58], [53, 57, 60, 65], [48, 52, 55, 60]]  # Dm Bb F C
     seg = bar * 2
     def saw(f, tt, ph=0.0, nh=8):
         return sum(np.sin(2*np.pi*f*k*tt + ph*k) / k for k in range(1, nh + 1))
