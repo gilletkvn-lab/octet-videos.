@@ -45,7 +45,7 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 - [x] YouTube : changer le handle @octetflash en @octetcyberflash (comme TikTok et Instagram) (5 min).
 - [x] Même nom « OCTET · Cyber Flash » et même photo de profil (logo 8 bits OCTET) sur les 3 plateformes (5 min).
 - [x] Même bio sur les 3 : « 🚨 L'actu cyber qui te concerne, chaque jour à 12 h · 🇧🇪🇫🇷 · Sources vérifiées » (5 min).
-- [ ] S'abonner, avec les comptes OCTET, à ≈ 20 comptes cyber : YouTube Micode, Korben, IT-Connect, Waked XY, Les Tutos de Processus, Seytonic, John Hammond, NetworkChuck, David Bombal ; TikTok @cybersecuritygirl, @cybersecuritystories, @rossbrouse, Micode ; Instagram Caitlin Sarian, @thecybersecurityhub, Safeonweb, Cybermalveillance.gouv.fr, ANSSI. Vérifier chaque compte avant (pas de faux) (15 min).
+- [x] S'abonner, avec les comptes OCTET, à ≈ 20 comptes cyber : YouTube Micode, Korben, IT-Connect, Waked XY, Les Tutos de Processus, Seytonic, John Hammond, NetworkChuck, David Bombal ; TikTok @cybersecuritygirl, @cybersecuritystories, @rossbrouse, Micode ; Instagram Caitlin Sarian, @thecybersecurityhub, Safeonweb, Cybermalveillance.gouv.fr, ANSSI. Vérifier chaque compte avant (pas de faux) (15 min). Fait le 3 déc. : 17 abonnements ; pas de compte Instagram officiel de l'ANSSI ; le bon Safeonweb est @safeonweb.be (détail dans engagement/JOURNAL.md).
 
 ## Journal
 ### 1er déc. 2026 — épisode 1 (format 3 news, intro « 72 heures », 34,5 s)
