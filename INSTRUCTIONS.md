@@ -9,7 +9,7 @@ Ce dépôt (cloné normalement dans /home/claude/octet-videos. ; s'il a été cl
 - Public de la vidéo de 12 h : le GRAND PUBLIC francophone (YouTube, Instagram et TikTok). Les pros sont servis par les flashs (FLASH.md). Critère de choix : effet « wow » pour le grand public + fraîcheur + utilité (« est-ce que ça peut me toucher ? »). Reste précis sur les faits, mais sans jargon : une faille très technique ne passe à 12 h que si son impact se dit simplement (ex. « 5 millions de sites WordPress exposés »).
 - Vérifie chaque fait : au moins 2 sources indépendantes OU 1 source de premier rang (Reuters, AP, AFP, communiqué officiel de la victime). Ouvre les articles (WebFetch), ne te fie pas aux extraits.
 - Prudence absolue : n'écris « données volées » que si c'est confirmé ; une revendication de hackers se dit « revendique » ; pas de nom de suspect non confirmé.
-- Évite les doublons : lis les épisodes déjà présents dans episodes/ et ne reprends pas une news déjà traitée, sauf rebondissement majeur nouveau.
+- Évite les doublons : lis les épisodes déjà présents dans episodes/ et ne reprends pas une news déjà traitée, sauf rebondissement majeur nouveau. Exception (décision de Kevin, 3 déc. 2026) : une news traitée seulement dans un FLASH TikTok (episodes/flash_*.json) peut être reprise dans la vidéo du jour si elle reste parmi les 3 plus fortes et qu'il n'y a pas mieux : YouTube et Instagram ne l'ont pas vue. Donne alors sa mise à jour (ce qui a changé depuis le flash : confirmation, démenti, chiffres, réouverture…).
 - S'il n'y a que 2 news vraiment fortes, fais un épisode à 2 news ("of": 2) plutôt que d'en ajouter une faible.
 
 ## 2. Écriture de l'épisode (JSON, français seulement)
