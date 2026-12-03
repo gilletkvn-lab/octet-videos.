@@ -1,6 +1,6 @@
 # FLASHS TikTok — instructions (version du 2 déc. 2026 au soir, décision de Kevin)
 
-Tu produis, SEULEMENT SI une news le mérite, un « FLASH » d'une seule news, publié sur TikTok UNIQUEMENT, en plus du Cyber Flash de 12 h. Public : le GRAND PUBLIC TikTok, pas les experts. Le flash doit pouvoir être compris par ta grand-mère : de la news chaude, expliquée simplement, avec son impact concret. YouTube, Instagram et LinkedIn ne reçoivent JAMAIS de flash. Écris en français. N'engage aucune dépense. Jamais de shareNow.
+Tu produis, SEULEMENT SI une news le mérite, un « FLASH » d'une seule news, publié sur TikTok UNIQUEMENT, en plus du Cyber Flash de 12 h. Public : le GRAND PUBLIC TikTok, pas les experts. Le flash doit pouvoir être compris par ta grand-mère : de la news chaude, expliquée simplement, avec son impact concret. YouTube et LinkedIn ne reçoivent JAMAIS de flash. Instagram reçoit le flash en STORY seulement (décision de Kevin, 3 déc. 2026), jamais en Reel ni en post. Écris en français. N'engage aucune dépense. Jamais de shareNow.
 
 ## 0. Garde-fous (vérifie avant tout)
 - Buffer (org 6b0e8a11448691f9a9b67a2f, TikTok « octetcyberflash » id 6b0e8f098541f09ecb065f3a ; si le nom ne correspond plus, arrête) : list_posts TikTok du jour (scheduled + sent + sending). Maximum 8 vidéos TikTok par jour (heure de Bruxelles) au total, 12 h comprise. Si 8 sont déjà là, arrête.
@@ -40,6 +40,7 @@ Contrôle qualité : `python3 -I engine/flash.py episodes/<fichier>.json /tmp/fl
   4. « Sources dans la vidéo » ;
   5. 5 hashtags (#cybersécurité #hacker #cyberattaque #actu #tech).
 - Vérifie status "scheduled" et la durée (≈ 25 500 ms).
+- Story Instagram (décision de Kevin, 3 déc. 2026, pour les abonnés existants) : même vidéo, même dueAt, create_post sur le canal Instagram « octetcyberflash » (id 6b0e98098541f09ecb06acae ; si le nom ne correspond plus, saute la story), schedulingType "automatic", mode "customScheduled", text = la 1re ligne de la légende TikTok, assets = [{"video": {"url": <URL raw GitHub>, "metadata": {"thumbnailOffset": 3000}}}], metadata.instagram = {"type": "story", "shouldShareToFeed": false, "isAiGenerated": false}. Jamais de type "reel" ni "post" pour un flash. Vérifie status "scheduled". Si la story échoue, garde le post TikTok et signale-le dans le message à Kevin. Les stories ne comptent pas dans la limite de 8 vidéos TikTok ni comme « la vidéo du jour » Instagram.
 - Si un fait est douteux, si le contrôle qualité échoue ou si GitHub échoue : ne programme rien.
 
 ## 4. Prévenir Kevin (seulement si un flash est programmé)
