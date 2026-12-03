@@ -1,0 +1,24 @@
+{
+  "id": "cyberflash_20261203",
+  "series": "OCTET",
+  "fps": 30,
+  "mood": "dark",
+  "scenes": [
+    {"type": "intro", "dur": 1.5,
+     "text": {
+       "fr": {"tag": "CYBER FLASH · 3 DÉC. 2026", "big": "Banque piratée", "sub": "Appli coupée, **fuite de données**"}}},
+    {"type": "news", "dur": 7.5, "icon": "gift", "n": 1, "of": 3,
+     "text": {
+       "fr": {"chip": "FRANCE · 2 DÉC.", "stamp": "COUPÉE", "label": "l'appli de la BRED Banque Populaire", "line": "Cyberattaque : **fuite de données** confirmée, site et appli suspendus. Méfie-toi des **faux appels** de conseillers.", "src": "Sources : Presse-citron, ZATAZ (AFP), 2-3 déc. 2026"}}},
+    {"type": "news", "dur": 7.5, "icon": "ai", "n": 2, "of": 3,
+     "count_from": 0, "count_to": 48000,
+     "text": {
+       "fr": {"chip": "ÉTATS-UNIS · 2 DÉC.", "fmt": "{:,}", "sep": " ", "label": "requêtes en 13 min, lancées par une IA", "line": "Une **IA autonome** a attaqué Perplexity pour voler ses accès cloud. Tout a été **bloqué**, selon l'entreprise.", "src": "Sources : Perplexity, BleepingComputer, 2 déc. 2026"}}},
+    {"type": "news", "dur": 7.5, "icon": "cloud", "n": 3, "of": 3,
+     "text": {
+       "fr": {"chip": "TAÏWAN · 2 DÉC.", "stamp": "PIRATÉ", "label": "Foxconn, l'usine des iPhone", "line": "Des pirates **revendiquent** 12 Go volés et réclament **15 millions de dollars**. Foxconn admet des serveurs compromis.", "src": "Sources : The Record, BleepingComputer, 2 déc. 2026"}}},
+    {"type": "outro", "dur": 3.5,
+     "text": {
+       "fr": {"line": "Sans ton appli bancaire, tu tiens **combien de jours ?**", "cta": "Abonne-toi pour demain"}}}
+  ]
+}
