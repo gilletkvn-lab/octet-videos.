@@ -1,0 +1,48 @@
+{
+  "id": "flash_20261203_2200",
+  "date": "JEU. 3 DÉC.",
+  "time": "22 H 00",
+  "ticker": "CARTE-CADEAU BLOQUÉE ? GARDE-LA, AVEC TON TICKET DE CAISSE",
+  "mood": "pulse",
+  "scenes": [
+    {
+      "type": "intro",
+      "dur": 1.5,
+      "big": "Ta carte-cadeau bloquée ?",
+      "sub": "Une **cyberattaque** avant Noël"
+    },
+    {
+      "type": "news",
+      "dur": 7.0,
+      "chip": "PAYS-BAS · ATTAQUE LE 2 DÉC.",
+      "stamp": "BLOQUÉES",
+      "label": "Les cartes-cadeaux en panne",
+      "line": "Intersolve gère les cartes-cadeaux de **centaines de marques**, dont HEMA et bol. Une cyberattaque **les bloque**.",
+      "src": "Sources : ANP, AVROTROS, ID.nl, 3 déc. 2026"
+    },
+    {
+      "type": "news",
+      "dur": 7.0,
+      "chip": "BELGIQUE : IMPACT PAS ENCORE CLAIR",
+      "stamp": "EN PAUSE",
+      "label": "Impossible de payer avec",
+      "line": "Pour l'instant, ces cartes **ne marchent plus**. Ton solde est **à l'abri**, assure l'entreprise.",
+      "src": "Sources : Intersolve via ANP, Newsmonkey, 3 déc. 2026"
+    },
+    {
+      "type": "news",
+      "dur": 7.0,
+      "chip": "LE BON RÉFLEXE",
+      "stamp": "GARDE-LA",
+      "label": "Ne jette rien, ne clique pas",
+      "line": "Garde ta carte et **ton ticket**. Un message pour « réactiver » ta carte ? **Ne clique pas.**",
+      "src": "Sources : ID.nl, AVROTROS Opgelicht, 3 déc. 2026"
+    },
+    {
+      "type": "outro",
+      "dur": 3.0,
+      "line": "Tu as une carte-cadeau **pas encore utilisée ?**",
+      "cta": "Abonne-toi : sois alerté en premier"
+    }
+  ]
+}
