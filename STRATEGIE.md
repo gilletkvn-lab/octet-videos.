@@ -81,3 +81,7 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 
 ### 3 déc. 2026 — engagement délégué
 - Décision de Kevin : Claude commente et s'abonne lui-même via Chrome sur le Mac de Kevin (tâche « Cyber Flash — engagement », tous les jours à 12 h 12). Garde-fous : 5 abonnements et 3 commentaires chez les autres par jour maximum, arrêt immédiat en cas de CAPTCHA ou d'avertissement d'une plateforme, journal dans engagement/JOURNAL.md. Les missions « commenter » et « s'abonner » de Kevin passent à Claude.
+
+
+### 3 déc. 2026 — idée de Kevin : publier le 12 h plus tôt
+- Argument de Kevin : la vidéo est prête vers 7 h ; à 12 h, le public a déjà lu la news ailleurs le matin, on perd l'effet « je l'apprends ici ». Décision de Claude : test à lancer par la revue du lundi 7 déc. (pas avant, pour ne pas mélanger avec les 2 changements de la semaine) : publication à 7 h 30 sur YouTube et Instagram pendant une semaine (TikTok reste à 12 h, les flashs couvrent le matin), vérif de dernière minute avancée en conséquence (ou supprimée pour ces deux canaux). Mesure : vues à 24 h, rétention, abonnés gagnés, comparés à la semaine à 12 h. Si 7 h 30 fait mieux, on bascule les 3 plateformes.
