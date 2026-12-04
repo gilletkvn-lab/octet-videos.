@@ -5,6 +5,7 @@ Tu produis, SEULEMENT SI une news le mérite, un « FLASH » d'une seule news, p
 ## 0. Garde-fous (vérifie avant tout)
 - Buffer (org 6b0e8a11448691f9a9b67a2f, TikTok « octetcyberflash » id 6b0e8f098541f09ecb065f3a ; si le nom ne correspond plus, arrête) : list_posts TikTok du jour (scheduled + sent + sending). Maximum 8 vidéos TikTok par jour (heure de Bruxelles) au total, 9 h comprise. Si 8 sont déjà là, arrête.
 - Au moins 1 h 30 entre deux vidéos TikTok, 9 h comprise : aucun flash entre 7 h 30 et 10 h 30. Créneau = maintenant + 20 min, quart d'heure suivant ; s'il tombe à moins de 1 h 30 d'une autre vidéo TikTok, décale-le juste après ; au-delà de 23 h, ne programme rien.
+- Anti-répétition (Kevin, 4 déc. 2026) : si le flash ressemble à une news des 2 derniers jours (encore une banque, encore une IA…), assume la série à l'écran (« encore », « après X, Y ») au lieu de le présenter comme une première ; jamais le même tampon ni la même question que la vidéo précédente.
 - Lis episodes/ : pas de doublon avec le 9 h du jour ni avec un flash déjà fait (sauf rebondissement majeur).
 - Pas de LinkedIn (reporté à 2027).
 
