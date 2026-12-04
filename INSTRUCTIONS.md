@@ -15,12 +15,12 @@ Ce dépôt (cloné normalement dans /home/claude/octet-videos. ; s'il a été cl
 ## 2. Écriture de l'épisode (JSON, français seulement)
 Crée episodes/cf_AAAAMMJJ.json (id = "cyberflash_AAAAMMJJ") en suivant la structure de episodes/cf_20261201.json (exemple déjà publié : n'en réutilise pas les textes). ATTENTION : cet exemple a les anciennes durées et l'ancienne accroche ; les durées et les règles « ACCROCHE CHOC » ci-dessous priment. Seule la clé "fr" est nécessaire dans "text". Ajoute "of": 3 (ou 2) dans chaque scène news.
 
-Durées obligatoires : intro "dur": 1.5 ; chaque news "dur": 7.5 ; outro "dur": 3.5 (vidéo ≈ 27 s avec 3 news, ≈ 20 s avec 2).
+Durées obligatoires (dès le 5 déc. 2026, retour de Kevin : « trop rapide, pas le temps de lire et de comprendre le contexte ») : intro "dur": 2.0 ; chaque news "dur": 9.0 ; outro "dur": 3.5 (vidéo ≈ 32,5 s avec 3 news, ≈ 23,5 s avec 2). Moins de texte, mieux posé : chaque news = UNE idée. Le "label" dit QUI (avec le contexte qui parle au grand public : « Socram, la banque Macif, Maif, Matmut »), la "line" dit CE QUI S'EST PASSÉ puis POURQUOI ÇA TE CONCERNE, rien d'autre. Si 3 news ne tiennent pas lisiblement, fais-en 2.
 
 Règles :
 - Chaque news a soit un "stamp" (1 mot choc en MAJUSCULES : PIRATÉ, INFILTRÉ, BLOQUÉES, ARRÊTÉ, FUITÉ…), soit un compteur ("count_from"/"count_to" + "fmt"/"sep" dans "fr", ou "count_fmt" global comme "{} °C") quand un chiffre énorme est LA news.
 - "icon" ∈ fridge, ai, gov, cloud, gift (ai = IA/bot/vol automatisé, gov = État/ministère/justice, cloud = infrastructure/serveurs/tech, gift = commerce/cartes/consommateurs, fridge = objets physiques/OT).
-- "chip" = PAYS · DATE (majuscules). "label" ≤ 45 caractères. "line" ≤ 22 mots, 1 à 2 segments **en accent**. "src" = vraies sources + date. Espace fine insécable ( ) avant « ? » et « : » ; apostrophe dans l'accent (« **d'outils** », pas « d'**outils** »).
+- "chip" = PAYS · DATE (majuscules). "label" ≤ 45 caractères. "line" ≤ 15 mots (lisible à voix basse en 5 s), 1 à 2 segments **en accent**. "src" = vraies sources + date. Espace fine insécable ( ) avant « ? » et « : » ; apostrophe dans l'accent (« **d'outils** », pas « d'**outils** »).
 
 ### ACCROCHE CHOC (règle n° 1 : le spectateur décide de rester ou de swiper dans la 1re seconde)
 - L'intro dure 1,5 s, pas plus. Elle n'est JAMAIS un résumé générique : « 72 heures », « 3 cyberattaques qui viennent de tomber » ou toute durée en "big" sont interdits.
@@ -32,7 +32,7 @@ Règles :
 - Choc dans la formulation, JAMAIS dans l'exagération des faits : tout reste vérifié, « revendique » reste « revendique ».
 
 ## 3. Contrôle qualité visuel AVANT le rendu final
-- `cd /home/claude/octet-videos. && python3 -I engine/cyberflash.py episodes/cf_AAAAMMJJ.json fr /tmp/preview --preview 1.0,6.0,13.5,21.0,26.0` (si 2 news : 1.0,6.0,13.5,18.5).
+- `cd /home/claude/octet-videos. && python3 -I engine/cyberflash.py episodes/cf_AAAAMMJJ.json fr /tmp/preview --preview 1.0,7.0,16.0,25.0,31.0` (si 2 news : 1.0,7.0,16.0,22.0).
 - Vérifie en priorité l'image à 1,0 s : l'accroche doit se lire en un coup d'œil et donner envie de rester. Si elle est fade ou générique, réécris-la.
 - Assemble une planche (PIL, 216×384 par image) et REGARDE-la (Read). Vérifie : aucun texte coupé ou qui déborde, rien qui se chevauche, pas de faute, accents corrects, chiffres justes. Corrige le JSON (texte plus court) et recommence jusqu'à ce que ce soit propre.
 - Prérequis : Python 3, Pillow, numpy, ffmpeg et polices Inter dans /usr/share/fonts/opentype/inter/ ; n'installe rien.

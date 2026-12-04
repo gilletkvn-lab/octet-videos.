@@ -92,6 +92,10 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 ### 3 déc. 2026 : veto de Kevin, la vidéo du jour passe à 9 h dès le 3 déc. ; à mesurer à la revue du lundi contre la semaine à 12 h
 
 
+### 4 déc. 2026 — rythme de lecture (retour de Kevin)
+- Kevin : la vidéo du jour est trop rapide, on n'a pas le temps de lire ni de comprendre le contexte. Décision du directeur : on l'applique dès le 5 déc. (la vidéo du 4 reste telle quelle). News 9 s au lieu de 7,5 s, "line" ≤ 15 mots (au lieu de 22), une seule idée par news, le contexte « qui est-ce » dans le label ; 2 news plutôt que 3 si ça ne tient pas lisiblement. L'accroche de 2 s ne change pas (c'est elle qui retient sur TikTok).
+- C'est un 3e changement cette semaine (après l'accroche et le 9 h) : assumé, car un texte illisible fausse aussi la mesure de l'accroche. À la revue du 7 déc., comparer durée moyenne regardée et % de visionnage complet des vidéos à 9 s contre celles à 7,5 s.
+
 ### 3 déc. 2026 (soir) — nouveau format hebdo « OCTET Décrypte »
 - Idée de Kevin (reel « L'information IA » sur une puce IA pour portables : question en accroche, animation soignée, 1 seul chiffre, beaucoup de partages). Décision du directeur : on le fait, avec l'angle « et pour ta sécurité ? » obligatoire pour rester dans la niche.
 - 1 vidéo par semaine, le dimanche à 11 h, sur YouTube, TikTok et Instagram ; 1er épisode le 6 déc. 2026. Seule exception à « 1 vidéo par jour » sur YouTube et dans le fil Instagram. DA dédiée et fixe (bleu plan, ambre, vue éclatée) : pas de palette de la semaine pour ce format.
