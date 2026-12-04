@@ -7,15 +7,15 @@
     {"type": "intro", "dur": 2.0,
      "text": {
        "fr": {"tag": "CYBER FLASH · 4 DÉC. 2026", "big": "Ton IBAN volé ?", "sub": "Et **2 autres attaques** à connaître"}}},
-    {"type": "news", "dur": 7.5, "icon": "gift", "n": 1, "of": 3,
+    {"type": "news", "dur": 9.0, "icon": "gift", "n": 1, "of": 3,
      "text": {
        "fr": {"chip": "FRANCE · 1ER DÉC.", "stamp": "VOLÉES", "label": "Socram, la banque Macif, Maif, Matmut", "line": "Noms, revenus, **mandats avec IBAN** : des données d'emprunteurs dérobées. Méfie-toi des **faux conseillers**.", "src": "Sources : Capital, E-Niort, DAF Mag, 2-3 déc. 2026"}}},
-    {"type": "news", "dur": 7.5, "icon": "ai", "n": 2, "of": 3,
+    {"type": "news", "dur": 9.0, "icon": "ai", "n": 2, "of": 3,
      "text": {
-       "fr": {"chip": "ÉTATS-UNIS · 3 DÉC.", "stamp": "PIRATÉ", "label": "DoorDash, attaqué avec des outils d'IA", "line": "Des **outils d'IA automatisés** ont exploité une faille : noms, e-mails et adresses volés dans **4 pays**.", "src": "Sources : DoorDash, BleepingComputer, 3 déc. 2026"}}},
-    {"type": "news", "dur": 7.5, "icon": "cloud", "n": 3, "of": 3,
+       "fr": {"chip": "ÉTATS-UNIS · 3 DÉC.", "stamp": "PIRATÉ", "label": "DoorDash, géant américain de la livraison", "line": "Des pirates ont utilisé **l'IA** pour voler noms, e-mails et adresses dans **4 pays**.", "src": "Sources : DoorDash, BleepingComputer, 3 déc. 2026"}}},
+    {"type": "news", "dur": 9.0, "icon": "cloud", "n": 3, "of": 3,
      "text": {
-       "fr": {"chip": "ALLEMAGNE · 2 DÉC.", "stamp": "INFILTRÉ", "label": "IONOS, géant européen de l'hébergement", "line": "Accès **non autorisé** confirmé dans son cloud, serveurs perturbés jusqu'en France. Vol de données : **pas confirmé**.", "src": "Sources : Golem, Heise, cyberattaque.org, 2-3 déc. 2026"}}},
+       "fr": {"chip": "ALLEMAGNE · 2 DÉC.", "stamp": "INFILTRÉ", "label": "IONOS, hébergeur de sites et de clouds", "line": "Intrusion **confirmée** dans son cloud, serveurs perturbés jusqu'en France. Vol de données : **pas confirmé**.", "src": "Sources : Golem, Heise, cyberattaque.org, 2-3 déc. 2026"}}},
     {"type": "outro", "dur": 3.5,
      "text": {
        "fr": {"line": "Tu vérifies tes prélèvements **ce soir ?**", "cta": "Abonne-toi pour demain"}}}
