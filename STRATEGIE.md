@@ -10,7 +10,7 @@ Rôles (2 déc. 2026) : « Claude est le chef, Kevin est le département légal.
 
 ## Positionnement
 - Deux publics, deux formats (décision de Kevin, 2 déc. 2026) :
-  - 12 h = GRAND PUBLIC, sur YouTube, Instagram et TikTok : « L'actu cyber qui te concerne, en 20–25 secondes ». Ton choc, tutoiement, zéro jargon, faits vérifiés.
+  - 9 h (vidéo du jour, 12 h jusqu'au 2 déc.) = GRAND PUBLIC, sur YouTube, Instagram et TikTok : « L'actu cyber qui te concerne, en 20–25 secondes ». Ton choc, tutoiement, zéro jargon, faits vérifiés.
   - FLASHS = GRAND PUBLIC TikTok aussi (décision de Kevin, 2 déc. 2026 au soir, après un 1er flash jugé « beaucoup trop tech ») : de la news chaude, expliquée comme à une grand-mère, ≈ 25 s en 3 étapes (ce qui se passe, ce que ça change, quoi faire). Zéro jargon à l'écran ; les détails techniques (CVE, CVSS, versions, patch) vont dans la légende TikTok sous « 🔎 Pour les curieux ». TikTok, plus une STORY Instagram (décision de Kevin, 3 déc. 2026, pour les abonnés existants) ; jamais YouTube ni LinkedIn, jamais de Reel ni de post Instagram pour un flash.
   - 3 déc. 2026 (Kevin) : être les premiers. Une news fraîche part en flash tout de suite, revendication comprise si elle est dite « revendiquée, pas confirmée » ; la vidéo de 9 h peut la reprendre en mise à jour pour YouTube et Instagram s'il n'y a pas mieux.
 - Choix des news des flashs : faille exploitée, attaque, fuite, ransomware, arnaque en cours, arrestation… à condition que l'impact se dise en une phrase à un non-expert. Une source de premier rang suffit (éditeur, CERT-FR, CCB/Safeonweb, CISA, NCSC, JPCERT, communiqué de la victime, Reuters/AP/AFP). Détail : FLASH.md.
@@ -43,7 +43,7 @@ Rôles (2 déc. 2026) : « Claude est le chef, Kevin est le département légal.
 La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La revue du lundi met à jour cette liste.
 
 ### Quotidiennes
-- Entre 12 h et 13 h : répondre à chaque commentaire sur les 3 plateformes et épingler le commentaire du jour (5 min).
+- Entre 9 h et 10 h : répondre à chaque commentaire sur les 3 plateformes et épingler le commentaire du jour (5 min).
 - Laisser 3 vrais commentaires (pas « super vidéo ») sous des vidéos récentes de comptes cyber ou tech plus gros, de préférence sur le sujet du jour (10 min).
 
 ### Ponctuelles, semaine du 1er déc. 2026
@@ -89,8 +89,7 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 - Décision de Kevin : Claude commente et s'abonne lui-même via Chrome sur le Mac de Kevin (tâche « Cyber Flash — engagement », tous les jours à 12 h 12). Garde-fous : 5 abonnements et 3 commentaires chez les autres par jour maximum, arrêt immédiat en cas de CAPTCHA ou d'avertissement d'une plateforme, journal dans engagement/JOURNAL.md. Les missions « commenter » et « s'abonner » de Kevin passent à Claude.
 
 
-### 3 déc. 2026 — idée de Kevin : publier le 12 h plus tôt
-- Argument de Kevin : la vidéo est prête vers 7 h ; à 12 h, le public a déjà lu la news ailleurs le matin, on perd l'effet « je l'apprends ici ». Décision de Claude : test à lancer par la revue du lundi 7 déc. (pas avant, pour ne pas mélanger avec les 2 changements de la semaine) : publication à 7 h 30 sur YouTube et Instagram pendant une semaine (TikTok reste à 12 h, les flashs couvrent le matin), vérif de dernière minute avancée en conséquence (ou supprimée pour ces deux canaux). Mesure : vues à 24 h, rétention, abonnés gagnés, comparés à la semaine à 12 h. Si 7 h 30 fait mieux, on bascule les 3 plateformes.
+### 3 déc. 2026 : veto de Kevin, la vidéo du jour passe à 9 h dès le 3 déc. ; à mesurer à la revue du lundi contre la semaine à 12 h
 
 
 ### 3 déc. 2026 (soir) — nouveau format hebdo « OCTET Décrypte »

@@ -1,11 +1,11 @@
 # FLASHS TikTok — instructions (version du 2 déc. 2026 au soir, décision de Kevin)
 
-Tu produis, SEULEMENT SI une news le mérite, un « FLASH » d'une seule news, publié sur TikTok UNIQUEMENT, en plus du Cyber Flash de 12 h. Public : le GRAND PUBLIC TikTok, pas les experts. Le flash doit pouvoir être compris par ta grand-mère : de la news chaude, expliquée simplement, avec son impact concret. YouTube et LinkedIn ne reçoivent JAMAIS de flash. Instagram reçoit le flash en STORY seulement (décision de Kevin, 3 déc. 2026), jamais en Reel ni en post. Écris en français. N'engage aucune dépense. Jamais de shareNow.
+Tu produis, SEULEMENT SI une news le mérite, un « FLASH » d'une seule news, publié sur TikTok UNIQUEMENT, en plus du Cyber Flash de 9 h. Public : le GRAND PUBLIC TikTok, pas les experts. Le flash doit pouvoir être compris par ta grand-mère : de la news chaude, expliquée simplement, avec son impact concret. YouTube et LinkedIn ne reçoivent JAMAIS de flash. Instagram reçoit le flash en STORY seulement (décision de Kevin, 3 déc. 2026), jamais en Reel ni en post. Écris en français. N'engage aucune dépense. Jamais de shareNow.
 
 ## 0. Garde-fous (vérifie avant tout)
-- Buffer (org 6b0e8a11448691f9a9b67a2f, TikTok « octetcyberflash » id 6b0e8f098541f09ecb065f3a ; si le nom ne correspond plus, arrête) : list_posts TikTok du jour (scheduled + sent + sending). Maximum 8 vidéos TikTok par jour (heure de Bruxelles) au total, 12 h comprise. Si 8 sont déjà là, arrête.
-- Au moins 1 h 30 entre deux vidéos TikTok, 12 h comprise : aucun flash entre 10 h 30 et 13 h 30. Créneau = maintenant + 20 min, quart d'heure suivant ; s'il tombe à moins de 1 h 30 d'une autre vidéo TikTok, décale-le juste après ; au-delà de 23 h, ne programme rien.
-- Lis episodes/ : pas de doublon avec le 12 h du jour ni avec un flash déjà fait (sauf rebondissement majeur).
+- Buffer (org 6b0e8a11448691f9a9b67a2f, TikTok « octetcyberflash » id 6b0e8f098541f09ecb065f3a ; si le nom ne correspond plus, arrête) : list_posts TikTok du jour (scheduled + sent + sending). Maximum 8 vidéos TikTok par jour (heure de Bruxelles) au total, 9 h comprise. Si 8 sont déjà là, arrête.
+- Au moins 1 h 30 entre deux vidéos TikTok, 9 h comprise : aucun flash entre 7 h 30 et 10 h 30. Créneau = maintenant + 20 min, quart d'heure suivant ; s'il tombe à moins de 1 h 30 d'une autre vidéo TikTok, décale-le juste après ; au-delà de 23 h, ne programme rien.
+- Lis episodes/ : pas de doublon avec le 9 h du jour ni avec un flash déjà fait (sauf rebondissement majeur).
 - Pas de LinkedIn (reporté à 2027).
 
 ## 1. Recherche : de la news chaude, pas de remplissage
