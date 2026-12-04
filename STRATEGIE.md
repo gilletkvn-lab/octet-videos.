@@ -96,6 +96,9 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 - Kevin : la vidéo du jour est trop rapide, on n'a pas le temps de lire ni de comprendre le contexte. Décision du directeur : on l'applique dès le 5 déc. (la vidéo du 4 reste telle quelle). News 9 s au lieu de 7,5 s, "line" ≤ 15 mots (au lieu de 22), une seule idée par news, le contexte « qui est-ce » dans le label ; 2 news plutôt que 3 si ça ne tient pas lisiblement. L'accroche de 2 s ne change pas (c'est elle qui retient sur TikTok).
 - C'est un 3e changement cette semaine (après l'accroche et le 9 h) : assumé, car un texte illisible fausse aussi la mesure de l'accroche. À la revue du 7 déc., comparer durée moyenne regardée et % de visionnage complet des vidéos à 9 s contre celles à 7,5 s.
 
+### 4 déc. 2026 — moins de flashs (retour de Kevin)
+- Kevin : trop de flashs sur TikTok (5 flashs pour 2 vidéos du jour les 2 et 3 déc., dont 2 sur Movable Type). Le profil ressemble à un fil d'alertes et dilue la vidéo du jour. Décision : 1 flash par jour maximum, seulement pour une news exceptionnelle grand public, au moins 4 h après la vidéo du jour (FLASH.md). La tâche « flashs TikTok » est en pause depuis le 3 déc. au soir ; avant de la réactiver, réécrire son prompt (il dit encore « 3 flashs maximum par jour » et prime sur FLASH.md).
+
 ### 4 déc. 2026 — anti-répétition (retour de Kevin)
 - Kevin : la vidéo du 4 déc. répétait celle du 3 (banque piratée + « méfie-toi des faux conseillers », attaque par IA, gros groupe tech, question sur la banque). « Si moi je m'en rends compte, les réseaux aussi. » Décision : relire les épisodes et flashs récents avant de choisir ; quand l'actu se répète, on assume la série (« encore une banque », « l'IA pirate encore, jusqu'où ? ») au lieu de faire comme si c'était nouveau. Vidéo du 4 déc. refaite en ce sens (v3). Règle détaillée : INSTRUCTIONS.md étape 1. Pas compté comme un changement de format (c'est de la ligne éditoriale).
 
