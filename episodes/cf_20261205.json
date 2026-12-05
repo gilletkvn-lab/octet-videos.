@@ -1,0 +1,80 @@
+{
+ "id": "cyberflash_20261205",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "pulse",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 5 DÉC. 2026",
+     "big": "Ton dossier médical exposé ?",
+     "sub": "4 millions de patients, **et 2 autres alertes**"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 9.0,
+   "icon": "gov",
+   "n": 1,
+   "of": 3,
+   "count_from": 0,
+   "count_to": 4000000,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · 4 DÉC.",
+     "fmt": "≈ {:,}",
+     "sep": " ",
+     "label": "patients du CHU de Bordeaux touchés",
+     "line": "Données de santé publiées sur le **dark web**. Un message sur tes soins ? **Rappelle l'hôpital.**",
+     "src": "Sources : CHU de Bordeaux, AFP (France 24), 4 déc. 2026"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 9.0,
+   "icon": "gift",
+   "n": 2,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "AUSTRALIE · 4 DÉC.",
+     "stamp": "FUITÉ",
+     "label": "Woolworths, géant des supermarchés",
+     "line": "Base de **14 millions** de clients piratée : noms, adresses, dates de naissance. **Cartes bancaires épargnées.**",
+     "src": "Sources : Woolworths, ABC, BleepingComputer, 4 déc. 2026"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 9.0,
+   "icon": "ai",
+   "n": 3,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "ÉTATS-UNIS · 2-3 DÉC.",
+     "stamp": "ALERTE",
+     "label": "La NSA, le renseignement américain",
+     "line": "Des IA ont trouvé des **failles dans le chiffrement**. Pas de menace immédiate, mais **il faut migrer**.",
+     "src": "Sources : NSA, The Record, The Hacker News, 2-4 déc."
+    }
+   }
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Ton dossier médical en ligne, **ça te rassure ?**",
+     "cta": "Abonne-toi pour demain"
+    }
+   }
+  }
+ ]
+}
