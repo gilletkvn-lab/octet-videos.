@@ -63,10 +63,12 @@ Prépare :
 - Avant de créer : list_posts (statut scheduled, ces canaux) ; s'il existe déjà un post programmé pour aujourd'hui sur un canal, n'en crée pas un second sur ce canal.
 - get_account pour l'heure actuelle et le décalage horaire de Bruxelles. dueAt = aujourd'hui 09:00:00 avec le bon décalage (ex. 2026-12-04T09:00:00+01:00). schedulingType "automatic", mode "customScheduled".
 - YouTube : create_post avec text = description, assets = [{"video": {"url": <URL GitHub>, "metadata": {"title": <titre>}}}], metadata.youtube = {"type": "short", "title": <titre>, "categoryId": "28", "privacy": "public", "madeForKids": false, "isAiGenerated": false, "notifySubscribers": true}.
-- TikTok : create_post avec text = légende TikTok, assets = [{"video": {"url": <URL GitHub>, "metadata": {"thumbnailOffset": 3000}}}], metadata.tiktok = {"isAiGenerated": false}.
-- Instagram : create_post avec text = légende Instagram, assets = [{"video": {"url": <URL GitHub>, "metadata": {"thumbnailOffset": 3000}}}], metadata.instagram = {"type": "reel", "shouldShareToFeed": true, "isAiGenerated": false}. Ajoute metadata.instagram.firstComment = le commentaire du jour (Buffer Essentials depuis le 2 déc. 2026). Si la requête échoue à cause de firstComment, recommence sans.
+- TikTok : create_post avec text = légende TikTok, assets = [{"video": {"url": <URL GitHub>, "metadata": {"thumbnailOffset": <MINIATURE>}}}], metadata.tiktok = {"isAiGenerated": false}.
+- Instagram : create_post avec text = légende Instagram, assets = [{"video": {"url": <URL GitHub>, "metadata": {"thumbnailOffset": <MINIATURE>}}}], metadata.instagram = {"type": "reel", "shouldShareToFeed": true, "isAiGenerated": false}. Ajoute metadata.instagram.firstComment = le commentaire du jour (Buffer Essentials depuis le 2 déc. 2026). Si la requête échoue à cause de firstComment, recommence sans.
 - Vérifie chaque réponse : status "scheduled", vidéo reconnue (durée ≈ celle de la vidéo), pas d'erreur. Si un canal échoue, garde l'autre et signale l'échec.
 - NE PROGRAMME RIEN (et explique pourquoi) si : un fait reste douteux, le contrôle qualité n'est pas propre, il est déjà plus de 8 h 30, ou GitHub échoue. Dans ce cas, envoie quand même la vidéo et la fiche pour une publication manuelle, et ne crée pas le rappel de l'étape 9.
+
+- MINIATURE (Kevin, 5 déc. 2026 : régularité de la grille Instagram) : thumbnailOffset en ms = début de la 1re news qui a un "stamp" + 5 s (ex. news 1 → 7000, news 2 → 16000, news 3 → 25000). Choisis un stamp court (1-2 mots) pour qu'il reste lisible en petit.
 
 ## 8. Livraison du matin
 SendUserFile (status "proactive") : le MP4 et la fiche. Puis un message court : « ✅ Programmé pour 9 h sur YouTube + TikTok + Instagram » (ou ce qui a échoué / pourquoi), l'accroche retenue (big + sub), le titre, les news en une ligne chacune, tout doute sur un fait, et : « Pour annuler avant 9 h : Buffer → Publishing/Queue → supprimer le post. »
