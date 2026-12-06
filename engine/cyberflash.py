@@ -107,7 +107,7 @@ def wrap_rich(s, fnt, maxw, d):
     if cur: lines.append((cur, curw))
     return lines, sp
 
-def draw_rich(d, s, fnt, cy, maxw=900, alpha=255, accent="cyan", lh=1.18, reveal=1.0):
+def draw_rich(d, s, fnt, cy, maxw=760, alpha=255, accent="cyan", lh=1.18, reveal=1.0):
     lines, sp = wrap_rich(s, fnt, maxw, d)
     size = fnt.size
     total = len(lines) * size * lh
@@ -144,9 +144,9 @@ def sc_outro(d, t, dur, tx, img):
     ctext(d, tx["cta"], f, y + 50, COL["text"], 255*ca)
 
 
-def fit(d, s, name, size, maxw=960):
+def fit(d, s, name, size, maxw=760):
     f = font(name, size)
-    while d.textlength(s, font=f) > maxw and size > 40:
+    while d.textlength(s, font=f) > maxw and size > 24:
         size -= 6; f = font(name, size)
     return f
 
@@ -262,29 +262,29 @@ def icon_gift(d, cx, cy, p, a, t):
 
 def sc_news(d, t, dur, tx, img, sc):
     a = scene_alpha(t, dur)
-    chip(d, tx["chip"], 420, COL["red"], 255 * a * ease_out(prog(t, 0, .35)))
-    T(d, (W - 150, 160), f"{sc['n']}/{sc.get('of', 3)}", font=font("InterDisplay-Bold.otf", 44), fill=COL["muted"] + (int(255 * a),))
+    chip(d, tx["chip"], 330, COL["red"], 255 * a * ease_out(prog(t, 0, .35)))
+    T(d, (W - 150, 330), f"{sc['n']}/{sc.get('of', 3)}", font=font("InterDisplay-Bold.otf", 44), fill=COL["muted"] + (int(255 * a),))
     p = ease_in_out(prog(t, .3, 1.6))
     ia = ease_out(prog(t, .2, .5)) * a
-    {"fridge": icon_fridge, "ai": icon_ai, "gov": icon_gov, "cloud": icon_cloud, "gift": icon_gift}[sc["icon"]](d, W / 2, 740, p, ia, t)
+    {"fridge": icon_fridge, "ai": icon_ai, "gov": icon_gov, "cloud": icon_cloud, "gift": icon_gift}[sc["icon"]](d, W / 2, 620, p, ia, t)
     big_f = font("InterDisplay-Black.otf", 150)
     if "count_to" in sc:
         v = sc["count_from"] + (sc["count_to"] - sc["count_from"]) * p
         v = int(round(v))
         txt = tx.get("fmt", sc.get("count_fmt", "{}")).format(v).replace(",", tx.get("sep", ","))
         if "count_fmt" in sc: txt = sc["count_fmt"].format(v)
-        glitch_text(d, txt, big_f, 1040, COL["red"] if sc["icon"] != "ai" else COL["amber"], 255 * ia, t, .5)
+        glitch_text(d, txt, big_f, 900, COL["red"] if sc["icon"] != "ai" else COL["amber"], 255 * ia, t, .5)
     else:
         sa = ease_out(prog(t, .6, .25))
         if sa > 0:
-            f = fit(d, tx["stamp"], "InterDisplay-Black.otf", int(150 + 60 * (1 - sa)), 900)
+            f = fit(d, tx["stamp"], "InterDisplay-Black.otf", int(150 + 60 * (1 - sa)), 760)
             w = d.textlength(tx["stamp"], font=f)
-            d.rounded_rectangle([(W - w) / 2 - 30, 1040 - f.size * .62, (W + w) / 2 + 30, 1040 + f.size * .52], radius=16,
+            d.rounded_rectangle([(W - w) / 2 - 30, 900 - f.size * .62, (W + w) / 2 + 30, 900 + f.size * .52], radius=16,
                                 outline=COL["red"] + (int(255 * a * sa),), width=8)
-            ctext(d, tx["stamp"], f, 1040, COL["red"], 255 * a * sa, -8)
-    ctext(d, tx["label"], font("InterDisplay-SemiBold.otf", 54), 1150, COL["muted"], 255 * ia)
-    draw_rich(d, tx["line"], font("InterDisplay-Bold.otf", 56), 1375, maxw=920, alpha=int(255 * a), accent="red", reveal=prog(t, 1.0, 1.8))
-    ctext(d, tx["src"], font("Inter-Medium.otf", 34), 1550, COL["muted"], 200 * a * ease_out(prog(t, 2.5, .5)))
+            ctext(d, tx["stamp"], f, 900, COL["red"], 255 * a * sa, -8)
+    ctext(d, tx["label"], fit(d, tx["label"], "InterDisplay-SemiBold.otf", 54), 1010, COL["muted"], 255 * ia)
+    draw_rich(d, tx["line"], font("InterDisplay-Bold.otf", 56), 1180, maxw=760, alpha=int(255 * a), accent="red", reveal=prog(t, 1.0, 1.8))
+    ctext(d, tx["src"], fit(d, tx["src"], "Inter-Medium.otf", 34), 1340, COL["muted"], 200 * a * ease_out(prog(t, 2.5, .5)))
 
 def render_frame(ep, lang, t):
     img = draw_bg(t).convert("RGB")

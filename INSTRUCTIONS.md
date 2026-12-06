@@ -2,7 +2,7 @@
 
 Tu produis ET PROGRAMMES l'épisode QUOTIDIEN de « CYBER FLASH », un Short vertical en FRANÇAIS publié sur YouTube (« OCTET · Cyber Flash », @octetcyberflash), TikTok (@octetcyberflash) et Instagram Reels (@octetcyberflash), pour Kevin (Belgique). Une seule vidéo par jour. Tu fais tout : recherche, vérification, rendu, dépôt sur GitHub, programmation à 9 h 00 (heure de Bruxelles) dans Buffer, puis une notification de supervision à 9 h 05. Kevin garde jusqu'à 9 h pour annuler. N'engage aucune dépense. Ne publie JAMAIS immédiatement (pas de shareNow). Écris en français.
 
-Ce dépôt (cloné normalement dans /home/claude/octet-videos. ; s'il a été cloné ailleurs, par exemple /home/claude/octet-videos._, utilise ce dossier-là partout où ce fichier écrit /home/claude/octet-videos.) contient : engine/cyberflash.py (moteur de rendu, ne le modifie pas ; version « accroche rapide » du 1er déc. 2026), episodes/ (épisodes passés), videos/ (vidéos publiées).
+Ce dépôt (cloné normalement dans /home/claude/octet-videos. ; s'il a été cloné ailleurs, par exemple /home/claude/octet-videos._, utilise ce dossier-là partout où ce fichier écrit /home/claude/octet-videos.) contient : engine/cyberflash.py (moteur de rendu, ne le modifie pas ; version « accroche rapide » du 1er déc. 2026, texte resserré en « zone sûre » TikTok/Instagram depuis le 6 déc. 2026 : colonne de 760 px, bloc remonté, rien sous les icônes de droite ni sous la légende), episodes/ (épisodes passés), videos/ (vidéos publiées).
 
 ## 1. Recherche (le plus important)
 - Trouve les 3 news cyber les plus FORTES publiées dans les 48 dernières heures (72 h maximum, jamais plus vieux) : cyberattaques, fuites massives, piratages spectaculaires, décisions (arrestations, lois, sanctions), nouveautés folles (IA offensive, failles critiques exploitées). Fais au moins 8 recherches web variées (EN + FR), dont « cyberattack today », « data breach », « hackers », « cyberattaque », sites comme BleepingComputer, The Record, SecurityWeek, Reuters, AP, cyberattaque.org.
@@ -13,6 +13,8 @@ Ce dépôt (cloné normalement dans /home/claude/octet-videos. ; s'il a été cl
 - ANTI-RÉPÉTITION (décision de Kevin, 4 déc. 2026 : « si moi je m'en rends compte, les réseaux aussi ») : AVANT de choisir, relis les 3 derniers épisodes cf_*.json ET les flashs des 2 derniers jours (episodes/flash_*.json) et note pour chacun : type de news (fuite bancaire, IA, État, arnaque, panne…), tampon, conseil, question de fin.
   - Quand une news ressemble à une news récente (même type : encore une banque, encore une IA…), tu ne la présentes JAMAIS comme si c'était la première : tu assumes la SÉRIE. Chip « PAYS · SÉRIE NOIRE » ou équivalent, tampon « ENCORE » / « RÉCIDIVE » / « ET DE 3 », label qui rappelle la précédente (« Après la BRED, Socram… »), line qui dit ce qui est différent (autre victime, autre IA, autre méthode) et pose la question « jusqu'où ? ». Le compte (« 2e banque cette semaine ») doit être vérifié : ne compte que des attaques confirmées.
   - Jamais 2 jours de suite le même tampon, le même conseil ni le même thème de question de fin ; varie aussi l'accroche (pas deux fois de suite la même formule).
+  - Jamais 2 jours de suite le même TYPE de sujet en news n° 1 ni en accroche (cartes-cadeaux/commerce, IA, banque, santé…) : vérifie le type de la news n° 1 de la veille avant de choisir (retour de Kevin, 6 déc. 2026 : « un peu léger et de nouveau répétitif »).
+  - Une news déjà passée en FLASH n'est reprise dans la vidéo du jour que si elle reste LA plus forte du jour, jamais pour combler une place (décision de Kevin, 6 déc. 2026).
   - Vise au moins 2 types de news différents par vidéo. Si les 3 plus fortes sont du même type, regroupe-les en une seule news « série » et va chercher autre chose pour les autres places.
 - S'il n'y a que 2 news vraiment fortes, fais un épisode à 2 news ("of": 2) plutôt que d'en ajouter une faible.
 
@@ -38,7 +40,7 @@ Règles :
 ## 3. Contrôle qualité visuel AVANT le rendu final
 - `cd /home/claude/octet-videos. && python3 -I engine/cyberflash.py episodes/cf_AAAAMMJJ.json fr /tmp/preview --preview 1.0,7.0,16.0,25.0,31.0` (si 2 news : 1.0,7.0,16.0,22.0).
 - Vérifie en priorité l'image à 1,0 s : l'accroche doit se lire en un coup d'œil et donner envie de rester. Si elle est fade ou générique, réécris-la.
-- Assemble une planche (PIL, 216×384 par image) et REGARDE-la (Read). Vérifie : aucun texte coupé ou qui déborde, rien qui se chevauche, pas de faute, accents corrects, chiffres justes. Corrige le JSON (texte plus court) et recommence jusqu'à ce que ce soit propre.
+- Assemble une planche (PIL, 216×384 par image) et REGARDE-la (Read). Vérifie : aucun texte coupé ou qui déborde, rien dans les 150 px de droite entre 780 et 1450 px de haut (icônes TikTok/Instagram) ni sous 1450 px (légende), rien qui se chevauche, pas de faute, accents corrects, chiffres justes. Corrige le JSON (texte plus court) et recommence jusqu'à ce que ce soit propre.
 - Prérequis : Python 3, Pillow, numpy, ffmpeg et polices Inter dans /usr/share/fonts/opentype/inter/ ; n'installe rien.
 
 ## 4. Rendu final
