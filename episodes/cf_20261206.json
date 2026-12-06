@@ -10,8 +10,8 @@
    "text": {
     "fr": {
      "tag": "CYBER FLASH · 6 DÉC. 2026",
-     "big": "Ta carte-cadeau piratée ?",
-     "sub": "Des **données dérobées**, et un piège pour gamers"
+     "big": "Tes achats JBC exposés ?",
+     "sub": "**26 000 clients** belges, et un piège pour gamers"
     }
    }
   },
@@ -23,11 +23,11 @@
    "of": 2,
    "text": {
     "fr": {
-     "chip": "PAYS-BAS · BELGIQUE · 4 DÉC.",
-     "stamp": "DÉROBÉES",
-     "label": "Intersolve : cartes IKEA, bol, HEMA…",
-     "line": "L'entreprise admet un **vol de données**. Méfie-toi des faux mails de **réactivation**.",
-     "src": "Sources : ANP, NOS, Newsmonkey, 3-5 déc. 2026"
+     "chip": "BELGIQUE · 2 DÉC.",
+     "stamp": "EXPOSÉS",
+     "label": "JBC, via son prestataire Bazaarvoice",
+     "line": "**26 000 clients** : e-mails et commandes exposés. Méfie-toi des **faux mails JBC**.",
+     "src": "Sources : JBC (RTBF), Gondola, 2-5 déc. 2026"
     }
    }
   },
@@ -52,7 +52,7 @@
    "dur": 3.5,
    "text": {
     "fr": {
-     "line": "Tu offres des cartes-cadeaux **à Noël ?**",
+     "line": "Un mail de ta boutique préférée, **tu cliques ?**",
      "cta": "Abonne-toi pour demain"
     }
    }
