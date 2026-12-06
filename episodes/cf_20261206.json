@@ -1,0 +1,61 @@
+{
+ "id": "cyberflash_20261206",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "tense",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 6 DÉC. 2026",
+     "big": "Ta carte-cadeau piratée ?",
+     "sub": "Des **données dérobées**, et un piège pour gamers"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 9.0,
+   "icon": "gift",
+   "n": 1,
+   "of": 2,
+   "text": {
+    "fr": {
+     "chip": "PAYS-BAS · BELGIQUE · 4 DÉC.",
+     "stamp": "DÉROBÉES",
+     "label": "Intersolve : cartes IKEA, bol, HEMA…",
+     "line": "L'entreprise admet un **vol de données**. Méfie-toi des faux mails de **réactivation**.",
+     "src": "Sources : Intersolve via ANP, NOS, Newsmonkey, 3-5 déc. 2026"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 9.0,
+   "icon": "cloud",
+   "n": 2,
+   "of": 2,
+   "text": {
+    "fr": {
+     "chip": "TAÏWAN · 4 DÉC.",
+     "stamp": "PIÉGÉ",
+     "label": "G.Skill, la RAM RGB des PC gamers",
+     "line": "Son site officiel renvoyait vers un **logiciel piégé**. Installé ? **Change tes mots de passe.**",
+     "src": "Sources : CyberInsider, Notebookcheck, 4-5 déc. 2026"
+    }
+   }
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Tu offres des cartes-cadeaux **à Noël ?**",
+     "cta": "Abonne-toi pour demain"
+    }
+   }
+  }
+ ]
+}
