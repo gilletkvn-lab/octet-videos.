@@ -46,66 +46,35 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 - Entre 9 h et 10 h : répondre à chaque commentaire sur les 3 plateformes et épingler le commentaire du jour (5 min).
 - Laisser 3 vrais commentaires (pas « super vidéo ») sous des vidéos récentes de comptes cyber ou tech plus gros, de préférence sur le sujet du jour (10 min).
 
-### Ponctuelles, semaine du 1er déc. 2026
-- [x] Autoriser les installations de paquets dans les réglages réseau du compte Claude (pour la voix synthétique) (2 min).
-- [x] YouTube : changer le handle @octetflash en @octetcyberflash (comme TikTok et Instagram) (5 min).
-- [x] Même nom « OCTET · Cyber Flash » et même photo de profil (logo 8 bits OCTET) sur les 3 plateformes (5 min).
-- [x] Même bio sur les 3 : « 🚨 L'actu cyber qui te concerne, chaque jour à 12 h · 🇧🇪🇫🇷 · Sources vérifiées » (5 min).
-- [x] S'abonner, avec les comptes OCTET, à ≈ 20 comptes cyber : YouTube Micode, Korben, IT-Connect, Waked XY, Les Tutos de Processus, Seytonic, John Hammond, NetworkChuck, David Bombal ; TikTok @cybersecuritygirl, @cybersecuritystories, @rossbrouse, Micode ; Instagram Caitlin Sarian, @thecybersecurityhub, Safeonweb, Cybermalveillance.gouv.fr, ANSSI. Vérifier chaque compte avant (pas de faux) (15 min). Fait le 3 déc. : 17 abonnements ; pas de compte Instagram officiel de l'ANSSI ; le bon Safeonweb est @safeonweb.be (détail dans engagement/JOURNAL.md).
+### Ponctuelles, semaine du 1er déc. 2026 : toutes faites (identité, bio, handle, 17 abonnements ; détail dans engagement/JOURNAL.md).
+
+### Ponctuelles, semaine du 7 déc. 2026
+- [ ] Envoyer les captures des stats natives de la semaine (TikTok, YouTube Studio, Instagram) : vues, % regardé en entier, durée moyenne, sources de trafic, abonnés gagnés (10 min).
+- [ ] Instagram : vérifier « Statut du compte » (Paramètres → Statut du compte) et que les Reels du 2, 4 et 5 déc. sont bien visibles sur la grille ; changer le mot de passe + double authentification après l'alerte de connexion du 3 déc. (10 min).
+- [ ] Relancer la tâche programmée « Cyber Flash — flashs TikTok » (1 flash/jour max, règles inchangées) (2 min).
+- [ ] Dire au directeur si OCTET Décrypte doit avoir sa tâche programmée du dimanche (ép. 1 du 6 déc. jamais sorti) (1 min).
+- [ ] YouTube Studio : faire la validation du compte demandée pour épingler les commentaires (5 min).
 
 ## Journal
-### 1er déc. 2026 — épisode 1 (format 3 news, intro « 72 heures », 34,5 s)
-- TikTok : ≈ 240 vues, 2 likes (≈ 0,8 % de likes par vue ; moyenne TikTok ≈ 3,4 %). Beaucoup de swipes.
-- Diagnostic : intro générique, pas de raison de rester. Décision : accroche choc (commit 4f52735).
+### Semaine 1 (1–6 déc. 2026) — résumé des décisions
+- 1er déc. : ép. 1 (3 news, intro « 72 heures », 34,5 s) → accroche choc dès le 2 déc. (intro ≤ 2 s, "big" tiré de la news n° 1).
+- 2 déc. : flashs TikTok lancés (idée de Kevin), vulgarisés pour le grand public après un 1er flash « trop tech » (modèle modeles/flash_vulgarise.json) ; LinkedIn reporté à 2027 ; plafond TikTok 8 vidéos/jour ; Buffer Essentials (1er commentaire auto Instagram). Voix off synthétique prévue le 15 déc.
+- 3 déc. : veto de Kevin, vidéo du jour à 9 h ; « être les premiers » + story Instagram des flashs ; engagement délégué à Claude dans Chrome (tâches 9 h 12 et horaire) ; format hebdo « OCTET Décrypte » (DECRYPTE.md).
+- 4 déc. (retours de Kevin) : rythme de lecture (news 9 s, line ≤ 15 mots) ; flashs réduits à 1/jour max, barre très haute, tâche flashs en pause ; règles anti-répétition (INSTRUCTIONS.md étape 1).
+- 6 déc. (Kevin) : test CONVERSION de l'outro dès le 7 déc. (jours impairs « Le prochain Cyber Flash demain à 9 h » + « Abonne-toi », jours pairs question) ; ≥ 5 vidéos par variante avant de trancher.
+- Palette semaine 1 (30 nov.–6 déc.) : « Cyan nuit ».
 
-### 2 déc. 2026 — process
-- Ajout d'une vérification à 10 h 30 : si une news forte tombe après la production du matin, la vidéo du jour est mise à jour avant 11 h 30 (remplacement, jamais de 2e post). Raison : la fraîcheur est notre promesse (« l'actu qui vient de tomber »).
-- Voix off : programmée au 15 déc. (semaine 3), pas avant, car la semaine 2 a déjà ses 2 changements (1 news vs 3 news, arnaques vs actu mondiale). Voix synthétique, pas celle de Kevin.
-
-### 2 déc. 2026 — flashs TikTok
-- Décision : TikTok passe à « 12 h + jusqu'à 2 flashs par jour » dès le 2 déc. (avancé du 7 au 2 déc. sur proposition de Kevin : les flashs sont exclus de la mesure de l'accroche de 12 h de la semaine 1) Raisons : TikTok récompense le volume et la fraîcheur, chaque vidéo est un ticket de plus pour percer, et notre promesse est « l'actu qui vient de tomber ». Garde-fous : barre très haute (zéro flash est un bon résultat), même vérification des faits, max 3 vidéos TikTok/jour. YouTube et Instagram : 1 vidéo par jour (le flash n'y apporterait que de la dilution).
-- Visuel « flash info » (engine/flash.py) validé par Kevin le 2 déc. : on le garde pour les flashs TikTok.
-
-### 2 déc. 2026 — nouvelle cible
-- Kevin vise les spécialistes qui veulent la news en premier (flashs, TikTok + LinkedIn), et garde le grand public à 12 h (YouTube, Instagram, TikTok). Flashs jugés sur les abonnés gagnés et les commentaires de pros ; 12 h sur la rétention et les vues.
-- Flashs : 3 par jour, un par moment (matin, après-midi, soir), ≥ 1 h 30 entre deux TikTok. Kevin a pris Buffer Essentials (5 000 posts programmables, 1er commentaire auto sur Instagram).
-- LinkedIn : reporté à 2027 (décision de Kevin, 2 déc.). Les flashs partent sur TikTok seul ; ils iront aussi sur LinkedIn automatiquement le jour où un canal LinkedIn sera connecté dans Buffer.
-- Plafond absolu TikTok relevé à 8 vidéos/jour (décision de Kevin, 2 déc.). Rythme décidé par Claude : on reste à 3 flashs max/jour (4 TikTok) tant qu'aucun flash n'a été mesuré ; on monte seulement si les flashs font ≥ le 12 h sans le faire baisser.
-
-### Revue du 2 déc. 2026 (mercredi, revue anticipée : 2 jours de données)
-- Ép. 1 (1er déc., 3 news, intro « 72 heures », 34,5 s) : TikTok 242 vues, durée moyenne 4,3 s (≈ 12 % de la vidéo), 2 likes, 1 comm. Instagram 137 vues (117 comptes), 10,2 s en moyenne (≈ 30 %), 2 likes, 1 enregistrement. YouTube 23 vues, 1 comm.
-- Ép. 2 (2 déc., accroche choc « 125 000 fichiers », 2 news, 20 s) : publié à 12 h, stats Buffer pas encore remontées.
-- Flashs : aucun publié à ce jour. Palette de la semaine : non trouvée dans le dépôt (à vérifier côté tâches de production).
-- Diagnostic : sur TikTok on perd presque tout le monde avant 5 s ; Instagram retient 2,5× mieux. Le problème n° 1 est l'accroche, déjà traitée cette semaine.
-- Décision : AUCUN nouveau changement (la semaine a déjà ses 2 changements : accroche choc + flashs). Prochaine vraie revue lundi 7 déc. avec ≥ 5 vidéos « accroche choc ».
-- Hypothèses à vérifier lundi : (1) l'accroche choc fait passer la durée moyenne TikTok au-dessus de 8 s ; (2) les flashs (1 news, 13,5 s) retiennent mieux que le 12 h ; (3) les flashs ne font pas baisser le 12 h TikTok. Si (1) échoue : priorité à la voix off et à un mouvement dès la 1re image.
-
-### 2 déc. 2026 (soir) — flashs vulgarisés, rôles, commentaires
-- 1er flash (Movable Type, 20 h 30, version technique 13,5 s) supprimé par Kevin : trop tech. Remplacé à 21 h 15 par la version vulgarisée (25,5 s, 3 étapes) : modèle dans modeles/flash_vulgarise.json. Mesure à faire lundi : durée moyenne regardée de ce flash contre le 12 h.
-- Rôles : Claude chef ; pas de validation juridique (Kevin n'est pas juriste) : en cas de doute, on ne fait pas (voir en haut).
-- Commentaires : Buffer Community (inclus, suggestions IA illimitées en Essentials) suffit tant qu'il y a peu de commentaires ; Kevin y répond. Le message de 12 h 05 lui donne aussi 2 ou 3 réponses types du jour. PlugKit (49 $/mois, réponses automatiques) seulement si le volume explose, après essai gratuit et accord de Kevin (dépense).
-
-### 3 déc. 2026 — engagement délégué
-- Décision de Kevin : Claude commente et s'abonne lui-même via Chrome sur le Mac de Kevin (tâche « Cyber Flash — engagement », tous les jours à 12 h 12). Garde-fous : 5 abonnements et 3 commentaires chez les autres par jour maximum, arrêt immédiat en cas de CAPTCHA ou d'avertissement d'une plateforme, journal dans engagement/JOURNAL.md. Les missions « commenter » et « s'abonner » de Kevin passent à Claude.
-
-
-### 3 déc. 2026 : veto de Kevin, la vidéo du jour passe à 9 h dès le 3 déc. ; à mesurer à la revue du lundi contre la semaine à 12 h
-
-
-### 4 déc. 2026 — rythme de lecture (retour de Kevin)
-- Kevin : la vidéo du jour est trop rapide, on n'a pas le temps de lire ni de comprendre le contexte. Décision du directeur : on l'applique dès le 5 déc. (la vidéo du 4 reste telle quelle). News 9 s au lieu de 7,5 s, "line" ≤ 15 mots (au lieu de 22), une seule idée par news, le contexte « qui est-ce » dans le label ; 2 news plutôt que 3 si ça ne tient pas lisiblement. L'accroche de 2 s ne change pas (c'est elle qui retient sur TikTok).
-- C'est un 3e changement cette semaine (après l'accroche et le 9 h) : assumé, car un texte illisible fausse aussi la mesure de l'accroche. À la revue du 7 déc., comparer durée moyenne regardée et % de visionnage complet des vidéos à 9 s contre celles à 7,5 s.
-
-### 4 déc. 2026 — moins de flashs (retour de Kevin)
-- Kevin : trop de flashs sur TikTok (5 flashs pour 2 vidéos du jour les 2 et 3 déc., dont 2 sur Movable Type). Le profil ressemble à un fil d'alertes et dilue la vidéo du jour. Décision : 1 flash par jour maximum, seulement pour une news exceptionnelle grand public, au moins 4 h après la vidéo du jour (FLASH.md). Prompt de la tâche « flashs TikTok » réécrit le 4 déc. (1 flash/jour max, grille de pertinence grand public, plus de faille de niche) et contrôles réduits à 2 par jour (12 h 52 et 17 h 52) ; tâche toujours en pause tant que Kevin ne la relance pas.
-
-### 4 déc. 2026 — anti-répétition (retour de Kevin)
-- Kevin : la vidéo du 4 déc. répétait celle du 3 (banque piratée + « méfie-toi des faux conseillers », attaque par IA, gros groupe tech, question sur la banque). « Si moi je m'en rends compte, les réseaux aussi. » Décision : relire les épisodes et flashs récents avant de choisir ; quand l'actu se répète, on assume la série (« encore une banque », « l'IA pirate encore, jusqu'où ? ») au lieu de faire comme si c'était nouveau. Vidéo du 4 déc. refaite en ce sens (v3). Règle détaillée : INSTRUCTIONS.md étape 1. Pas compté comme un changement de format (c'est de la ligne éditoriale).
-
-### 3 déc. 2026 (soir) — nouveau format hebdo « OCTET Décrypte »
-- Idée de Kevin (reel « L'information IA » sur une puce IA pour portables : question en accroche, animation soignée, 1 seul chiffre, beaucoup de partages). Décision du directeur : on le fait, avec l'angle « et pour ta sécurité ? » obligatoire pour rester dans la niche.
-- 1 vidéo par semaine, le dimanche à 11 h, sur YouTube, TikTok et Instagram ; 1er épisode le 6 déc. 2026. Seule exception à « 1 vidéo par jour » sur YouTube et dans le fil Instagram. DA dédiée et fixe (bleu plan, ambre, vue éclatée) : pas de palette de la semaine pour ce format.
-- Format à part : il ne compte pas dans les « 2 changements par semaine » et se juge séparément, sur 4 épisodes minimum.
-- Spécification complète : DECRYPTE.md. Maquette : artifact « OCTET Décrypte — DA du dimanche ».
-
-- 6 déc. 2026 (demande de Kevin) : test CONVERSION sur l'outro de la vidéo du jour. Jours impairs : « Le prochain Cyber Flash demain à 9 h. » + « Abonne-toi » ; jours pairs : question qui fait commenter. Début le 7 déc. À la revue du lundi, comparer abonnés gagnés et commentaires par vidéo entre les deux variantes (≥ 5 vidéos chacune avant de trancher).
+### Revue du 7 déc. 2026 (chiffres Buffer au 7 déc. ; captures natives demandées à Kevin)
+- TikTok, vidéo du jour (vues · durée moyenne regardée) : 1/12 245 · 4,7 s (14 %) ; 2/12 217 · 2,4 s ; 3/12 342 · 3,8 s ; 4/12 249 · 2,6 s ; 5/12 239 · 2,6 s ; 6/12 217 · 2,0 s. Médiane ≈ 240 vues, ≈ 2,5 s regardées (≈ 8–12 %). L'hypothèse (1) « accroche choc > 8 s » ÉCHOUE : on perd presque tout le monde pendant l'intro.
+- TikTok, flashs : 2/12 21 h 15 755 · 1,8 s ; 3/12 14 h 45 273 · 1,8 s ; 3/12 20 h 30 577 · 1,9 s ; 3/12 22 h 87 · 1,3 s. Médiane ≈ 425 vues (≈ 1,8× la vidéo du jour) mais rétention plus faible. Pas de cannibalisation visible (vidéo du jour 217 et 342 les jours à flashs, 217–249 sans). Les 2 meilleurs flashs sont partis entre 20 h et 21 h 30. Aucun flash depuis le 4 déc. (tâche en pause) : à remesurer.
+- YouTube : 37, 65, 38, 22, puis 209 (5/12) et 228 (6/12) : les Shorts commencent à être poussés. 1 commentaire sur les 3 premiers jours.
+- Instagram (Reels) : 167 (10 s regardées), 6, 97 (4,5 s), 4, 13, 69. Portée très irrégulière (2 Reels quasi invisibles) : à vérifier côté compte (statut du compte, alerte de connexion du 3 déc.). Stories de flashs : 12, 2 et 1 vues → quasi nul, aucun effet visible sur le Reel du jour.
+- Abonnés gagnés : non disponibles dans Buffer.
+- Défauts trouvés au rendu : (a) la 1re image de la vidéo du jour était VIDE (fondu d'entrée de l'accroche) alors que c'est l'image que TikTok montre au moment du swipe ; (b) une accroche longue (« Ton dossier médical exposé ? ») était rétrécie sur une ligne et sortait plus petite que le sous-titre.
+- OCTET Décrypte : ép. 1 du 6 déc. jamais publié (aucune tâche programmée ne le produit).
+- Décisions de la semaine (2 changements au total) :
+  1. Moteur (engine/cyberflash.py) : accroche entière visible dès 0,0 s (plus de fondu d'entrée), "big" plus gros (170 px) et coupé sur 2 lignes au lieu d'être rétréci ; aperçu à 0,0 s obligatoire (INSTRUCTIONS.md étape 3). Aperçus vérifiés sur les épisodes du 2 au 7 déc. + rendu complet OK.
+  2. Test A/B de la semaine : l'outro CONVERSION (demande de Kevin, déjà en place), jours impairs contre jours pairs.
+- Flashs : on GARDE le rythme décidé par Kevin (1 par jour max, barre haute) ; ils font plus de vues que la vidéo du jour, donc relance de la tâche recommandée à Kevin. Le soir (19 h–21 h 30) semble porter : à confirmer sur ≥ 5 flashs avant d'en faire une règle.
+- Hypothèses pour le 14 déc. : (1) avec une 1re image pleine, la durée moyenne TikTok passe au-dessus de 4 s ; (2) les vues YouTube restent ≥ 150 par Short ; (3) les flashs relancés restent ≥ la vidéo du jour en vues sans la faire baisser. Si (1) échoue encore : voix off synthétique (15 déc.) et mouvement fort dès la 1re image.
+- Palette semaine 2 (7–13 déc.) : « Vert matrix ».

@@ -168,11 +168,29 @@ def chip(d, s, cy, col, alpha):
     ctext(d, s, f, cy, col, alpha, -4)
 
 def sc_intro(d, t, dur, tx, img):
-    a = scene_alpha(t, dur, fin=.2)
-    chip(d, tx["tag"], 640, COL["red"], 255 * a * ease_out(prog(t, 0, .3)))
-    ba = ease_out(prog(t, 0, .2)) * a
-    glitch_text(d, tx["big"], font("InterDisplay-Black.otf", 150), 900, COL["text"], 255 * ba, t, 1.5 if t < 1 else .6)
-    draw_rich(d, tx["sub"], font("InterDisplay-SemiBold.otf", 66), 1080, alpha=int(255 * a), reveal=prog(t, .3, .6))
+    # Revue du 7 déc. 2026 : la 1re image doit être PLEINE (accroche lisible dès t = 0),
+    # car TikTok/Instagram la montrent avant tout mouvement ; plus de fondu d'entrée.
+    a = clamp((dur - t) / .3)
+    chip(d, tx["tag"], 640, COL["red"], 255 * a)
+    # Accroche trop longue pour une ligne : on la coupe en 2 lignes au lieu de la rétrécir
+    # (avant, « Ton dossier médical exposé ? » sortait plus petit que le sous-titre).
+    big, gs = tx["big"], (1.5 if t < 1 else .6)
+    one = fit(d, big, "InterDisplay-Black.otf", 170)
+    words = big.split()
+    if one.size >= 140 or len(words) < 2:
+        rows, fb = [big], one
+    else:
+        f170 = font("InterDisplay-Black.otf", 170)
+        cut = min(range(1, len(words)), key=lambda k: abs(d.textlength(" ".join(words[:k]), font=f170) - d.textlength(" ".join(words[k:]), font=f170)))
+        rows = [" ".join(words[:cut]), " ".join(words[cut:])]
+        fb = font("InterDisplay-Black.otf", min(fit(d, r, "InterDisplay-Black.otf", 170).size for r in rows))
+    fs = font("InterDisplay-SemiBold.otf", 70)
+    big_h = len(rows) * fb.size * 1.1
+    sub_h = len(wrap_rich(tx["sub"], fs, 760, d)[0]) * fs.size * 1.18
+    top = max(700, 990 - (big_h + 50 + sub_h) / 2)
+    for k, r in enumerate(rows):
+        glitch_text(d, r, fb, top + fb.size * 1.1 * (k + .5), COL["text"], 255 * a, t, gs)
+    draw_rich(d, tx["sub"], fs, top + big_h + 50 + sub_h / 2, alpha=int(255 * a), reveal=1.0)
     # lignes de scan
     for i in range(6):
         yy = (t * 900 + i * 330) % H
