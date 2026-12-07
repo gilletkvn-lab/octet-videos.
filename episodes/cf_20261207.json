@@ -1,0 +1,61 @@
+{
+ "id": "cyberflash_20261207",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "pulse",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 7 DÉC. 2026",
+     "big": "Usines KO",
+     "sub": "Batteries de Tesla, et **une alerte pour toi**"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 9.0,
+   "icon": "cloud",
+   "n": 1,
+   "of": 2,
+   "text": {
+    "fr": {
+     "chip": "CORÉE DU SUD · 6 DÉC.",
+     "stamp": "À L'ARRÊT",
+     "label": "LG Energy Solution, batteries de Tesla, GM",
+     "line": "Cyberattaque : **toutes ses usines** stoppées dans le monde. **Un tiers** de son activité figée.",
+     "src": "Sources : LGES (dépôt officiel), AP, SBS, 6-7 déc. 2026"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 9.0,
+   "icon": "cloud",
+   "n": 2,
+   "of": 2,
+   "text": {
+    "fr": {
+     "chip": "SUISSE · SÉRIE NOIRE",
+     "stamp": "ENCORE",
+     "label": "Après IONOS, Infomaniak, hébergeur suisse",
+     "line": "Bases de données de sites clients **peut-être copiées**. Active la **double authentification**.",
+     "src": "Sources : Infomaniak, iPhonote, DPO Partage, 4-5 déc. 2026"
+    }
+   }
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}

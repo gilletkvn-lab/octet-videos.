@@ -107,3 +107,5 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 - 1 vidéo par semaine, le dimanche à 11 h, sur YouTube, TikTok et Instagram ; 1er épisode le 6 déc. 2026. Seule exception à « 1 vidéo par jour » sur YouTube et dans le fil Instagram. DA dédiée et fixe (bleu plan, ambre, vue éclatée) : pas de palette de la semaine pour ce format.
 - Format à part : il ne compte pas dans les « 2 changements par semaine » et se juge séparément, sur 4 épisodes minimum.
 - Spécification complète : DECRYPTE.md. Maquette : artifact « OCTET Décrypte — DA du dimanche ».
+
+- 6 déc. 2026 (demande de Kevin) : test CONVERSION sur l'outro de la vidéo du jour. Jours impairs : « Le prochain Cyber Flash demain à 9 h. » + « Abonne-toi » ; jours pairs : question qui fait commenter. Début le 7 déc. À la revue du lundi, comparer abonnés gagnés et commentaires par vidéo entre les deux variantes (≥ 5 vidéos chacune avant de trancher).

@@ -34,7 +34,8 @@ Règles :
 - "sub" = 8 mots maximum qui créent l'urgence ou la curiosité, en tutoyant si possible (ex. : « Et **personne** ne l'a vu venir », « Ça peut **t'arriver demain** », « Regarde **jusqu'au bout** »).
 - "tag" = « CYBER FLASH · » + date du jour en majuscules.
 - News n° 1 = la plus choc : préfère un compteur (chiffre énorme) ou un tampon très violent. Chaque "line" commence par le fait le plus fort, jamais par du contexte.
-- Outro : "line" = une question clivante qui pousse à commenter, réponse oui/non ou un chiffre (ex. : « Tu changes tes mots de passe **ce soir ?** ») ; "cta" = « Abonne-toi pour demain ».
+- Outro les jours PAIRS du mois (heure de Bruxelles) : "line" = une question clivante qui pousse à commenter, réponse oui/non ou un chiffre (ex. : « Tu changes tes mots de passe **ce soir ?** ») ; "cta" = « Abonne-toi pour demain ».
+- Outro les jours IMPAIRS du mois (test CONVERSION, demande de Kevin du 6 déc. 2026) : "line" = « Le prochain Cyber Flash **demain à 9 h.** » ; "cta" = « Abonne-toi », exactement ce texte. Le commentaire du jour (firstComment Instagram) garde sa question pour faire commenter.
 - Choc dans la formulation, JAMAIS dans l'exagération des faits : tout reste vérifié, « revendique » reste « revendique ».
 
 ## 3. Contrôle qualité visuel AVANT le rendu final
