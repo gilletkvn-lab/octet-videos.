@@ -1,0 +1,79 @@
+{
+ "id": "cyberflash_20261208",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "tense",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 8 DÉC. 2026",
+     "big": "Tu te fais livrer ?",
+     "sub": "**274 millions** d'adresses volées, et 2 autres alertes"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 9.0,
+   "icon": "ai",
+   "n": 1,
+   "of": 3,
+   "count_from": 0,
+   "count_to": 274,
+   "text": {
+    "fr": {
+     "chip": "ÉTATS-UNIS · MISE À JOUR",
+     "fmt": "{} millions",
+     "label": "d'e-mails dans la fuite DoorDash",
+     "line": "Piratage aidé par l'IA : noms, téléphones, **adresses de livraison**. Un faux SMS de livreur ? **Méfiance.**",
+     "src": "Sources : DoorDash, Have I Been Pwned, TechCrunch, 7 déc. 2026"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 9.0,
+   "icon": "gov",
+   "n": 2,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "BELGIQUE · 7 DÉC.",
+     "stamp": "ATTAQUÉE",
+     "label": "L'ULB, université libre de Bruxelles",
+     "line": "Systèmes **coupés** par précaution. Un mail demande ton mot de passe ? **Ignore-le.**",
+     "src": "Sources : ULB (Radar-IT), La Libre, Tinynews, 7 déc. 2026"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 9.0,
+   "icon": "cloud",
+   "n": 3,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "ASIE · AFRIQUE · 5-7 DÉC.",
+     "stamp": "BLOQUÉES",
+     "label": "Standard Chartered, banque mondiale",
+     "line": "Activité suspecte : appli et banque en ligne **coupées près de 2 jours**. **Garde un plan B.**",
+     "src": "Sources : Standard Chartered, Bloomberg, Reuters, 7-8 déc. 2026"
+    }
+   }
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Tu commandes encore en ligne **après ça ?**",
+     "cta": "Abonne-toi pour demain"
+    }
+   }
+  }
+ ]
+}
