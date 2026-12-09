@@ -1,0 +1,79 @@
+{
+ "id": "cyberflash_20261209",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "tense",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 9 DÉC. 2026",
+     "big": "Ta clinique en otage ?",
+     "sub": "**Près de 150 opérations** annulées à Paris"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 9.0,
+   "icon": "cloud",
+   "n": 1,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · 7 DÉC.",
+     "stamp": "ANNULÉES",
+     "label": "Clinique Bizet, Paris 16e",
+     "line": "Rançon exigée, logiciels et téléphones coupés. **Près de 150 opérations** annulées.",
+     "src": "Sources : France Inter, Selectra, Popfake, 7-8 déc. 2026"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 9.0,
+   "icon": "gift",
+   "n": 2,
+   "of": 3,
+   "count_from": 0,
+   "count_to": 80,
+   "text": {
+    "fr": {
+     "chip": "SUISSE · 6-7 DÉC.",
+     "fmt": "{} millions $",
+     "label": "de rançon exigés à Nestlé",
+     "line": "Le groupe Emperador **revendique** 51 Go volés. Nestlé **enquête**, rien de confirmé.",
+     "src": "Sources : Bloomberg (via Decrypt), ORF, 7 déc. 2026"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 9.0,
+   "icon": "gov",
+   "n": 3,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "AUSTRALIE · SÉRIE NOIRE",
+     "stamp": "ET DE 2",
+     "label": "Après Woolworths, Australia Post",
+     "line": "**5 millions** de clients exposés. **2e géant australien** touché en une semaine.",
+     "src": "Sources : Australia Post (Reuters), Woolworths, 4-8 déc. 2026"
+    }
+   }
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}
