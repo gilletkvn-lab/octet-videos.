@@ -1,0 +1,79 @@
+{
+ "id": "cyberflash_20261210",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "tense",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 10 DÉC. 2026",
+     "big": "Ton épargne exposée ?",
+     "sub": "Un géant de l'épargne piraté, et **2 autres alertes**"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 9.0,
+   "icon": "gift",
+   "n": 1,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "ROYAUME-UNI · 9 DÉC.",
+     "stamp": "PIRATÉ",
+     "label": "Hargreaves Lansdown, 2 millions d'épargnants",
+     "line": "Noms, n° de sécu, **soldes des comptes** volés. Argent intact : **méfie-toi des appels.**",
+     "src": "Sources : Hargreaves Lansdown (via BBC, LBC), City AM, Reuters, 9 déc. 2026"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 9.0,
+   "icon": "cloud",
+   "n": 2,
+   "of": 3,
+   "count_from": 0,
+   "count_to": 14,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · 8 DÉC.",
+     "fmt": "{} millions",
+     "label": "de profils FamilyWall revendiqués",
+     "line": "Noms, adresses, **enfants compris**. FamilyWall n'a **rien confirmé**.",
+     "src": "Sources : iPhonote, Fuites Infos, Cyberattaque.org, 8-9 déc. 2026"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 9.0,
+   "icon": "cloud",
+   "n": 3,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "AUSTRALIE · SÉRIE NOIRE",
+     "stamp": "COUPÉE",
+     "label": "Après Woolworths, la banque NAB",
+     "line": "Attaque par saturation : **appli et site coupés**. Données **intactes**, selon NAB.",
+     "src": "Sources : NAB (via ABC News), ABC live, 9-10 déc. 2026"
+    }
+   }
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Tu vérifies tes comptes **ce soir ?**",
+     "cta": "Abonne-toi pour demain"
+    }
+   }
+  }
+ ]
+}
