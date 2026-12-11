@@ -26,13 +26,24 @@
    "text": {
     "fr": {
      "chip": "BELGIQUE · 10 DÉC.",
-     "fmt": "{:,}",
+     "fmt": "{:,} clients",
      "sep": " ",
-     "label": "clients hey! (Orange) : identité copiée",
-     "line": "Nom, n° national, **carte d'identité**. Refuse toute demande itsme **que tu n'as pas lancée.**",
-     "src": "Sources : Orange Belgium (via L'Avenir, RTBF), ITdaily, TechPulse, 10 déc. 2026"
+     "label": "clients hey! (Orange) : identité copiée",
+     "line": "N° national et **carte d'identité** copiés. Refuse tout itsme **que tu n'as pas lancé.**",
+     "src": "Sources : Orange Belgium (via L'Avenir, RTBF), ITdaily, TechPulse, 10 déc. 2026",
+     "brand": "hey! · Orange"
     }
-   }
+   },
+   "brand_bg": [
+    255,
+    121,
+    0
+   ],
+   "brand_fg": [
+    0,
+    0,
+    0
+   ]
   },
   {
    "type": "news",
@@ -45,10 +56,21 @@
      "chip": "FRANCE · 10 DÉC.",
      "stamp": "VOLÉES",
      "label": "Electro Dépôt, piraté au Black Friday",
-     "line": "**Cartes cadeaux** volées puis bloquées, fin de carte bancaire exposée. **Gare aux faux SMS.**",
-     "src": "Sources : e-mail Electro Dépôt (via Cyberattaque.org), iPhonote, Selectra, 10 déc. 2026"
+     "line": "Piraté au Black Friday : **cartes cadeaux** volées. **Gare aux faux SMS.**",
+     "src": "Sources : e-mail Electro Dépôt (via Cyberattaque.org), iPhonote, Selectra, 10 déc. 2026",
+     "brand": "Electro Dépôt"
     }
-   }
+   },
+   "brand_bg": [
+    227,
+    6,
+    19
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
   },
   {
    "type": "news",
@@ -61,8 +83,9 @@
      "chip": "BENELUX · 7-10 DÉC.",
      "stamp": "FUITÉES",
      "label": "Réservations de centaines d'hôtels",
-     "line": "Noms, e-mails, **dates de séjour**. On te demande de confirmer ? **Appelle l'hôtel.**",
-     "src": "Sources : Lighthouse, CCB (Safeonweb), VRT NWS, ITdaily, 10 déc. 2026"
+     "line": "**Centaines d'hôtels** touchés. Un message à confirmer ? **Appelle l'hôtel.**",
+     "src": "Sources : Lighthouse, CCB (Safeonweb), VRT NWS, ITdaily, 10 déc. 2026",
+     "brand": "Lighthouse"
     }
    }
   },
