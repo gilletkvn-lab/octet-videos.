@@ -1,0 +1,8 @@
+# Pistes de sujets proposées par Kevin
+
+Pistes à VÉRIFIER comme n'importe quelle news (étape 1 d'INSTRUCTIONS.md : fraîcheur, 2 sources ou 1 source de premier rang, prudence, anti-répétition). Ce ne sont pas des faits acquis. Ne reprends que le sujet, pas le format (pas de voix off, pas de « Jour X », la structure de l'épisode reste celle d'INSTRUCTIONS.md). Une piste qui ne se vérifie pas est écartée sans état d'âme. Les pistes plus vieilles que 2 jours sont périmées.
+
+## 11 déc. 2026 (piste transmise par Kevin, préparée par son assistant Instagram)
+1. hey! (marque d'Orange Belgium) : Orange confirmerait que les données de 29 946 clients ont été copiées (nom, date de naissance, numéro de registre national, numéro de carte d'identité), abonnements de 2021 à début 2023, ex-clients compris ; mots de passe et codes PIN/PUK épargnés. Source annoncée : Orange Belgium via Belga. Conseil proposé : ne jamais valider une demande itsme qu'on n'a pas lancée soi-même. Marque connue en Belgique : bonne candidate pour la news n° 1 et l'accroche (« Ton registre national volé ? »).
+2. Hôtels Lighthouse : réservations de jusqu'à 1 200 hôtels, surtout au Benelux, copiées via le logiciel Lighthouse (noms, téléphones, e-mails, dates de séjour) ; aucun indice sur les cartes. Le CCB (Safeonweb) alerte sur de faux messages de confirmation : contacter directement l'hôtel. Sources annoncées : ITdaily, CCB Safeonweb.
+3. Microsoft (serveurs web IIS / ASP.NET) : exploitation massive, plus de 3 000 serveurs touchés selon Huntress ; 2e correctif d'urgence de Microsoft le 10 déc. ; échéance le 12 déc. Sources annoncées : Microsoft, Huntress. Plus technique : ne garde que si l'impact se dit simplement.
