@@ -1,0 +1,80 @@
+{
+ "id": "cyberflash_20261211",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "tense",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 11 DÉC. 2026",
+     "big": "Tes papiers copiés ?",
+     "sub": "**30 000** clients d'Orange, et 2 autres alertes"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 9.0,
+   "icon": "gov",
+   "n": 1,
+   "of": 3,
+   "count_from": 0,
+   "count_to": 29946,
+   "text": {
+    "fr": {
+     "chip": "BELGIQUE · 10 DÉC.",
+     "fmt": "{:,}",
+     "sep": " ",
+     "label": "clients hey! (Orange) : identité copiée",
+     "line": "Nom, n° national, **carte d'identité**. Refuse toute demande itsme **que tu n'as pas lancée.**",
+     "src": "Sources : Orange Belgium (via L'Avenir, RTBF), ITdaily, TechPulse, 10 déc. 2026"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 9.0,
+   "icon": "gift",
+   "n": 2,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · 10 DÉC.",
+     "stamp": "VOLÉES",
+     "label": "Electro Dépôt, piraté au Black Friday",
+     "line": "**Cartes cadeaux** volées puis bloquées, fin de carte bancaire exposée. **Gare aux faux SMS.**",
+     "src": "Sources : e-mail Electro Dépôt (via Cyberattaque.org), iPhonote, Selectra, 10 déc. 2026"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 9.0,
+   "icon": "cloud",
+   "n": 3,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "BENELUX · 7-10 DÉC.",
+     "stamp": "FUITÉES",
+     "label": "Réservations de centaines d'hôtels",
+     "line": "Noms, e-mails, **dates de séjour**. On te demande de confirmer ? **Appelle l'hôtel.**",
+     "src": "Sources : Lighthouse, CCB (Safeonweb), VRT NWS, ITdaily, 10 déc. 2026"
+    }
+   }
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}
