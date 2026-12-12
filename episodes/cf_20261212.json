@@ -17,7 +17,7 @@
   },
   {
    "type": "news",
-   "dur": 9.0,
+   "dur": 10.0,
    "icon": "cloud",
    "n": 1,
    "of": 3,
@@ -29,9 +29,10 @@
      "fmt": "{:,} passagers",
      "sep": " ",
      "label": "Ryanair : réservations exposées",
-     "line": "Noms, réservations exposés. Pas ta carte. **Gare au faux mail qui connaît ton vol.**",
-     "src": "Sources : Ryanair (via TheJournal.ie, LADbible), tech-ish, 11 déc. 2026",
-     "brand": "Ryanair"
+     "line": "Pas ta carte. **Gare au faux mail qui connaît ton vol.**",
+     "src": "Sources : Ryanair (via TheJournal.ie, LADbible), tech-ish, 11 déc.",
+     "brand": "Ryanair",
+     "ctx": "Noms, contacts et n° de réservation exposés chez APEXX, son prestataire de paiement."
     }
    },
    "brand_bg": [
@@ -47,7 +48,7 @@
   },
   {
    "type": "news",
-   "dur": 9.0,
+   "dur": 10.0,
    "icon": "gift",
    "n": 2,
    "of": 3,
@@ -56,9 +57,10 @@
      "chip": "SUISSE · MISE À JOUR",
      "stamp": "CONFIRMÉ",
      "label": "Nestlé confirme le piratage",
-     "line": "Salariés et **consommateurs** touchés. Les pirates menacent : **fuite après Noël.**",
-     "src": "Sources : Nestlé (via Bloomberg, Bitdefender), Selectra, FrenchBreaches, 10-11 déc. 2026",
-     "brand": "Nestlé"
+     "line": "Salariés et **consommateurs** touchés. **Fuite après Noël ?**",
+     "src": "Sources : Nestlé (via Bloomberg), Bitdefender, Selectra, 10-11 déc.",
+     "brand": "Nestlé",
+     "ctx": "Le géant suisse (Nescafé, KitKat) confirme : des pirates ont eu accès à ses données internes."
     }
    },
    "brand_bg": [
@@ -74,7 +76,7 @@
   },
   {
    "type": "news",
-   "dur": 9.0,
+   "dur": 10.0,
    "icon": "gift",
    "n": 3,
    "of": 3,
@@ -83,9 +85,10 @@
      "chip": "FRANCE · 11 DÉC.",
      "stamp": "INFILTRÉ",
      "label": "Vestiaire Collective, mode d'occasion",
-     "line": "Noms, e-mails, pseudos touchés. Un mail suspect ? **Passe par l'appli.**",
-     "src": "Sources : e-mail Vestiaire Collective (via Fuites Infos, FrenchBreaches), 11 déc. 2026",
-     "brand": "Vestiaire Collective"
+     "line": "Noms, e-mails, pseudos. Mail suspect ? **Passe par l'appli.**",
+     "src": "Sources : e-mail aux clients (Fuites Infos, FrenchBreaches), 11 déc.",
+     "brand": "Vestiaire Collective",
+     "ctx": "Le site parisien de mode d'occasion prévient ses clients : un serveur de test a été visité."
     }
    },
    "brand_bg": [
