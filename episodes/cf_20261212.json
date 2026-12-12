@@ -29,10 +29,21 @@
      "fmt": "{:,} passagers",
      "sep": " ",
      "label": "Ryanair : réservations exposées",
-     "line": "Noms, contacts, codes de réservation. Pas de carte. **Méfie-toi des faux mails.**",
-     "src": "Sources : Ryanair (via TheJournal.ie, LADbible), tech-ish, 11 déc. 2026"
+     "line": "Noms, réservations exposés. Pas ta carte. **Gare au faux mail qui connaît ton vol.**",
+     "src": "Sources : Ryanair (via TheJournal.ie, LADbible), tech-ish, 11 déc. 2026",
+     "brand": "Ryanair"
     }
-   }
+   },
+   "brand_bg": [
+    7,
+    53,
+    144
+   ],
+   "brand_fg": [
+    241,
+    201,
+    51
+   ]
   },
   {
    "type": "news",
@@ -45,10 +56,21 @@
      "chip": "SUISSE · MISE À JOUR",
      "stamp": "CONFIRMÉ",
      "label": "Nestlé confirme le piratage",
-     "line": "Salariés, **consommateurs** et partenaires touchés. Les pirates menacent de **publier après Noël.**",
-     "src": "Sources : Nestlé (via Bloomberg, Bitdefender), Selectra, FrenchBreaches, 10-11 déc. 2026"
+     "line": "Salariés et **consommateurs** touchés. Les pirates menacent : **fuite après Noël.**",
+     "src": "Sources : Nestlé (via Bloomberg, Bitdefender), Selectra, FrenchBreaches, 10-11 déc. 2026",
+     "brand": "Nestlé"
     }
-   }
+   },
+   "brand_bg": [
+    255,
+    255,
+    255
+   ],
+   "brand_fg": [
+    60,
+    60,
+    60
+   ]
   },
   {
    "type": "news",
@@ -62,9 +84,25 @@
      "stamp": "INFILTRÉ",
      "label": "Vestiaire Collective, mode d'occasion",
      "line": "Noms, e-mails, pseudos touchés. Un mail suspect ? **Passe par l'appli.**",
-     "src": "Sources : e-mail Vestiaire Collective (via Fuites Infos, FrenchBreaches), 11 déc. 2026"
+     "src": "Sources : e-mail Vestiaire Collective (via Fuites Infos, FrenchBreaches), 11 déc. 2026",
+     "brand": "Vestiaire Collective"
     }
-   }
+   },
+   "brand_bg": [
+    0,
+    0,
+    0
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ],
+   "brand_ol": [
+    255,
+    255,
+    255
+   ]
   },
   {
    "type": "outro",
