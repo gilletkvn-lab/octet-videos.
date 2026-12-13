@@ -1,0 +1,118 @@
+{
+ "id": "cyberflash_20261213",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "dark",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 13 DÉC. 2026",
+     "big": "3 ministères piratés",
+     "sub": "et **ta compagnie low cost** aussi"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gov",
+   "n": 1,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · 12 DÉC.",
+     "stamp": "ATTAQUÉS",
+     "label": "Bercy, la Santé et le Travail",
+     "brand": "Ministères français",
+     "ctx": "Trois ministères admettent des cyberattaques. À Bercy, les pirates ont utilisé une faille Microsoft.",
+     "line": "Services coupés. **Vol de données : pas identifié.**",
+     "src": "Sources : AFP (via Boursorama), Bercy, L'Express, 12 déc."
+    }
+   },
+   "brand_bg": [
+    0,
+    35,
+    149
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "cloud",
+   "n": 2,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "EUROPE · SÉRIE NOIRE",
+     "stamp": "ET DE 3",
+     "label": "Après Ryanair, Wizz Air et Jet2",
+     "brand": "Wizz Air · Jet2",
+     "ctx": "Après Ryanair, Wizz Air et Jet2 signalent à leur tour des données de passagers volées.",
+     "line": "**575 000+ passagers.** Wizz : **change ton mot de passe.**",
+     "src": "Sources : Reuters, L'Express (via BFMTV), 12 déc."
+    }
+   },
+   "brand_bg": [
+    198,
+    0,
+    126
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gift",
+   "n": 3,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "MONDE · 12 DÉC.",
+     "stamp": "EXPOSÉS",
+     "label": "9GAG, le site de mèmes",
+     "brand": "9GAG",
+     "ctx": "Le célèbre site de mèmes prévient ses membres : noms, e-mails et dates de naissance exposés.",
+     "line": "Mots de passe épargnés. **Réutilisé ailleurs ? Change-le.**",
+     "src": "Sources : 9GAG (via FrenchBreaches, iPhonote), 12 déc."
+    }
+   },
+   "brand_bg": [
+    0,
+    0,
+    0
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ],
+   "brand_ol": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}
