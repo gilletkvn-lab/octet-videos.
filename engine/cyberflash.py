@@ -324,31 +324,54 @@ SR = 44100
 
 def note(m): return 440 * 2 ** ((m - 69) / 12)
 
+def day_index(ep):
+    """Jour de la vidéo (depuis le 30 nov. 2026), lu dans l'id (cyberflash_AAAAMMJJ, flash_AAAAMMJJ_HHMM…)."""
+    import datetime, re
+    m = re.search(r"(20\d\d)(\d\d)(\d\d)", ep.get("id", ""))
+    if not m: return 0
+    try:
+        d = datetime.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+    except ValueError:
+        return 0
+    return (d - datetime.date(2026, 11, 30)).days
+
 def synth_music(ep, total, path, seed=7):
-    """Musique conçue pour les haut-parleurs de téléphone : l'essentiel de l'énergie entre 200 Hz et 5 kHz."""
+    """Musique conçue pour les haut-parleurs de téléphone : l'essentiel de l'énergie entre 200 Hz et 5 kHz.
+
+    SON CONTINU (demande de Kevin, 13 déc. 2026) : toutes les vidéos (vidéo du jour ET flashs) jouent le même
+    morceau sans fin, dans la même tonalité (la mineur) et au même tempo (~100-104 BPM). Chaque vidéo
+    COMMENCE et FINIT sur l'accord de la mineur, plein régime, sans fondu d'entrée ni de sortie, et dure un
+    nombre entier de mesures : que la personne fasse défiler le profil vers le haut ou vers le bas (ou que la
+    vidéo boucle), la vidéo suivante enchaîne en accord, sur le temps, au lieu de repartir d'une intro.
+    Ce qui se passe AU MILIEU change d'un jour à l'autre (suite d'accords, motif d'arpège) : c'est une suite
+    du même morceau, pas une bande qui recommence. Le champ "mood" n'a plus d'effet sur la musique."""
     rng = np.random.default_rng(seed)
     n = int(total * SR); t = np.arange(n) / SR
     out = np.zeros((n, 2))
-    bpm = 92; beat = 60 / bpm; bar = beat * 4
-    chords = [[57, 60, 64, 69], [53, 57, 60, 65], [48, 55, 60, 64], [55, 59, 62, 67]]  # Am F C G
-    if ep.get("mood") == "dark":
-        bpm = 100; beat = 60 / bpm; bar = beat * 4
-        chords = [[57, 60, 64, 69], [53, 57, 60, 65], [50, 53, 57, 62], [52, 56, 59, 64]]  # Am F Dm E
-    elif ep.get("mood") == "tense":
-        bpm = 108; beat = 60 / bpm; bar = beat * 4
-        chords = [[52, 55, 59, 64], [48, 52, 55, 60], [55, 59, 62, 67], [50, 54, 57, 62]]  # Em C G D
-    elif ep.get("mood") == "pulse":
-        bpm = 96; beat = 60 / bpm; bar = beat * 4
-        chords = [[50, 53, 57, 62], [46, 50, 53, 58], [53, 57, 60, 65], [48, 52, 55, 60]]  # Dm Bb F C
-    seg = bar * 2
+    nbars = max(2, int(round(total / 2.353)))          # ≈ 102 BPM, nombre entier de mesures
+    bar = total / nbars; beat = bar / 4
+    AM, F, C, G, DM, E, EM = ([57, 60, 64, 69], [53, 57, 60, 65], [48, 55, 60, 64], [55, 59, 62, 67],
+                              [50, 53, 57, 62], [52, 56, 59, 64], [52, 55, 59, 64])
+    day = day_index(ep)
+    phrases = [[F, C, G], [F, DM, E], [C, G, F], [DM, F, G], [F, G, EM], [C, F, E], [DM, G, C]]
+    ph = phrases[day % len(phrases)]
+    bars = [([AM] + ph)[i % 4] for i in range(nbars)]
+    bars[-1] = AM                                       # fin sur la mineur…
+    if nbars >= 3: bars[-2] = E                         # …après une cadence (mi majeur → la mineur)
+    arps = [[0, 1, 2, 3, 2, 1, 3, 2], [0, 2, 1, 3, 0, 2, 3, 1], [3, 2, 1, 0, 1, 2, 3, 2],
+            [0, 1, 3, 1, 2, 1, 3, 1], [0, 3, 2, 3, 1, 3, 2, 3]]
+    arp = arps[(day * 3) % len(arps)]
     def saw(f, tt, ph=0.0, nh=8):
         return sum(np.sin(2*np.pi*f*k*tt + ph*k) / k for k in range(1, nh + 1))
-    for i in range(int(total / seg) + 1):
-        s0 = i * seg; ch = chords[i % 4]
+    seg = bar
+    for i in range(nbars):
+        s0 = i * seg; ch = bars[i]
         a, b = int(s0 * SR), min(n, int((s0 + seg + 1.2) * SR))
         if a >= n: break
         tt = np.arange(b - a) / SR
-        env = np.minimum(tt / 0.6, 1) * np.clip((seg + 1.2 - tt) / 1.2, 0, 1)
+        att = 1.0 if i == 0 else np.minimum(tt / 0.6, 1)   # 1re mesure déjà « en route »
+        rel = np.clip((seg + 1.2 - tt) / 1.2, 0, 1) if i < nbars - 1 else 1.0
+        env = att * rel
         # nappe (médiums, riche en harmoniques)
         for m in ch:
             for det, pan in ((-0.08, .3), (0.08, .7)):
@@ -360,11 +383,11 @@ def synth_music(ep, total, path, seed=7):
         bs = (0.35*np.sin(2*np.pi*f*tt) + 0.5*np.sin(4*np.pi*f*tt) + 0.35*np.sin(6*np.pi*f*tt) + 0.2*np.sin(8*np.pi*f*tt)) * env * 0.09
         out[a:b] += bs[:, None]
     # arpège pincé (aigus, porte l'énergie sur mobile)
-    start = ep["scenes"][0]["dur"]
+    start = 0.0                                          # son continu : tout tourne dès la 1re image
     step = beat / 2; k = 0; s = start
-    while s < total - 2.0:
-        ch = chords[int(s / seg) % 4]
-        m = ch[[0, 1, 2, 3, 2, 1, 3, 2][k % 8]] + 24
+    while s < total - 1e-6:
+        ch = bars[min(nbars - 1, int(s / seg + 1e-9))]
+        m = ch[arp[k % 8]] + 24
         a = int(s * SR); L = int(.35 * SR); b = min(n, a + L)
         tt = np.arange(b - a) / SR
         f = note(m)
@@ -373,10 +396,9 @@ def synth_music(ep, total, path, seed=7):
         out[a:b, 0] += pl * (1 - pan); out[a:b, 1] += pl * pan
         k += 1; s += step
     # pulsation : kick avec attaque (clic) + charleston
-    nb = int((total - start) / beat)
+    nb = int(round((total - start) / beat))
     for i in range(nb):
         s = start + i * beat
-        if s > total - 2.5: break
         a = int(s * SR); L = int(.22 * SR); b = min(n, a + L)
         tt = np.arange(b - a) / SR
         fr = 90 + 160 * np.exp(-tt * 35)
@@ -397,7 +419,8 @@ def synth_music(ep, total, path, seed=7):
         w0 = max(0, a - int(.5 * SR)); wn = np.diff(rng.standard_normal(a - w0), prepend=0)
         wn = wn * np.linspace(0, 1, a - w0) ** 2 * 0.05
         out[w0:a] += wn[:, None]
-    fade_in = np.minimum(t / .4, 1); fade_out = np.clip((total - t) / 1.8, 0, 1)
+    # pas de fondu (son continu) : seulement 10 ms aux bords pour éviter un clic
+    fade_in = np.minimum(t / .01, 1); fade_out = np.clip((total - t) / .01, 0, 1)
     out *= (fade_in * fade_out)[:, None]
     out /= max(1e-9, np.abs(out).max()) / 0.89
     pcm = (out * 32767).astype(np.int16)
