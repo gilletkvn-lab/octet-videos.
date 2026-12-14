@@ -1,0 +1,90 @@
+{
+ "id": "cyberflash_20261214",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "dark",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 14 DÉC. 2026",
+     "big": "Ton Insta a planté ?",
+     "sub": "et une alerte pour tes **bitcoins**"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "cloud",
+   "n": 1,
+   "of": 2,
+   "text": {
+    "fr": {
+     "chip": "MONDE · 14 DÉC.",
+     "stamp": "EN PANNE",
+     "label": "Instagram, Facebook et WhatsApp en panne",
+     "brand": "Instagram · WhatsApp",
+     "ctx": "Cette nuit, les applis de Meta ont flanché, quelques heures après une panne géante du cloud Microsoft.",
+     "line": "Aucun piratage signalé. **Gare aux faux mails « Meta ».**",
+     "src": "Sources : Reuters, LBC, CNews, Microsoft, 13-14 déc."
+    }
+   },
+   "brand_bg": [
+    0,
+    100,
+    224
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "cloud",
+   "n": 2,
+   "of": 2,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · 11 DÉC.",
+     "stamp": "FAILLE",
+     "label": "Ledger, portefeuilles bitcoin",
+     "brand": "Ledger",
+     "ctx": "Le fabricant français de portefeuilles crypto admet une faille : certaines clés secrètes peuvent être retrouvées.",
+     "line": "Adresse en bc1p ? **Mets à jour et déplace tes fonds.**",
+     "src": "Sources : Ledger, The Hacker News, France Épargne, 11-12 déc."
+    }
+   },
+   "brand_bg": [
+    0,
+    0,
+    0
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ],
+   "brand_ol": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Tu as **un plan B** si WhatsApp tombe ?",
+     "cta": "Abonne-toi pour demain"
+    }
+   }
+  }
+ ]
+}
