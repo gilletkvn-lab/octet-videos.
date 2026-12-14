@@ -36,7 +36,7 @@ Rôles (2 déc. 2026) : « Claude est le chef, Kevin est le département légal.
   2. Voix off synthétique (TTS gratuit) sur 1 vidéo par semaine, pour comparer avec et sans voix.
   3. Angle belge assumé : alertes Safeonweb/CCB, entreprises belges touchées. Très peu de concurrence.
   4. « Vrai ou faux ? » : une affirmation cyber, la réponse à la fin. Objectif : rétention jusqu'au bout et commentaires.
-- Semaine 3 (14–20 déc.) : test d'une voix off SYNTHÉTIQUE (Kevin n'enregistre pas : décision du 2 déc.), 1re vidéo le mardi 15 déc. puis 1 par semaine, comparée aux vidéos sans voix sur ≥ 5 vidéos. Outil : TTS gratuit et local (Piper, voix française), aucune dépense. Prérequis : installations de paquets autorisées dans les réglages réseau du compte (bloquées au 2 déc.). Si la voix sonne trop robotique à l'écoute, on n'en publie pas. Vidéos avec voix synthétique : isAiGenerated = true sur les 3 plateformes.
+- Semaine 3 (14–20 déc.) : accroche « TU + MARQUE » + test A/B DURÉE (jours impairs 2 news ≈ 25,5 s, jours pairs 3 news ≈ 35,5 s). Voix off SYNTHÉTIQUE (Piper, local, gratuit, isAiGenerated = true) reportée à la semaine 4 (21–27 déc.), seulement si voice/OK existe et que Kevin a validé un test à l'écoute ; on n'en publie pas si elle sonne robotique.
 - Plus tard, selon les résultats : série récurrente (« L'arnaque de la semaine »), heure de publication.
 
 ## Missions de Kevin
@@ -48,12 +48,12 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 
 ### Ponctuelles, semaine du 1er déc. 2026 : toutes faites (identité, bio, handle, 17 abonnements ; détail dans engagement/JOURNAL.md).
 
-### Ponctuelles, semaine du 7 déc. 2026
-- [ ] Envoyer les captures des stats natives de la semaine (TikTok, YouTube Studio, Instagram) : vues, % regardé en entier, durée moyenne, sources de trafic, abonnés gagnés (10 min).
-- [ ] Instagram : vérifier « Statut du compte » (Paramètres → Statut du compte) et que les Reels du 2, 4 et 5 déc. sont bien visibles sur la grille ; changer le mot de passe + double authentification après l'alerte de connexion du 3 déc. (10 min).
-- [ ] Relancer la tâche programmée « Cyber Flash — flashs TikTok » (1 flash/jour max, règles inchangées) (2 min).
-- [ ] Dire au directeur si OCTET Décrypte doit avoir sa tâche programmée du dimanche (ép. 1 du 6 déc. jamais sorti) (1 min).
-- [ ] YouTube Studio : faire la validation du compte demandée pour épingler les commentaires (5 min).
+### Ponctuelles, semaine du 14 déc. 2026
+- [ ] Captures des stats natives (TikTok, YouTube Studio, Instagram) : vues, % regardé en entier, durée moyenne, sources de trafic, abonnés gagnés (10 min). Reporté depuis le 7 déc.
+- [ ] Relancer la tâche programmée « Cyber Flash — flashs TikTok » (en pause depuis le 4 déc. ; 1 flash/jour max, règles inchangées) (2 min). Reporté depuis le 7 déc.
+- [ ] Instagram : statut du compte + mot de passe + double authentification (10 min). Reporté depuis le 7 déc.
+- [ ] YouTube Studio : validation du compte pour épingler les commentaires (5 min). Reporté depuis le 7 déc.
+- [ ] Écouter le test de voix synthétique quand la production du matin l'envoie, répondre « ok » ou « non » (2 min).
 
 ## Journal
 ### Semaine 1 (1–6 déc. 2026) — résumé des décisions
@@ -64,19 +64,27 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 - 6 déc. (Kevin) : test CONVERSION de l'outro dès le 7 déc. (jours impairs « Le prochain Cyber Flash demain à 9 h » + « Abonne-toi », jours pairs question) ; ≥ 5 vidéos par variante avant de trancher.
 - Palette semaine 1 (30 nov.–6 déc.) : « Cyan nuit ».
 
-### Revue du 7 déc. 2026 (chiffres Buffer au 7 déc. ; captures natives demandées à Kevin)
-- TikTok, vidéo du jour (vues · durée moyenne regardée) : 1/12 245 · 4,7 s (14 %) ; 2/12 217 · 2,4 s ; 3/12 342 · 3,8 s ; 4/12 249 · 2,6 s ; 5/12 239 · 2,6 s ; 6/12 217 · 2,0 s. Médiane ≈ 240 vues, ≈ 2,5 s regardées (≈ 8–12 %). L'hypothèse (1) « accroche choc > 8 s » ÉCHOUE : on perd presque tout le monde pendant l'intro.
-- TikTok, flashs : 2/12 21 h 15 755 · 1,8 s ; 3/12 14 h 45 273 · 1,8 s ; 3/12 20 h 30 577 · 1,9 s ; 3/12 22 h 87 · 1,3 s. Médiane ≈ 425 vues (≈ 1,8× la vidéo du jour) mais rétention plus faible. Pas de cannibalisation visible (vidéo du jour 217 et 342 les jours à flashs, 217–249 sans). Les 2 meilleurs flashs sont partis entre 20 h et 21 h 30. Aucun flash depuis le 4 déc. (tâche en pause) : à remesurer.
-- YouTube : 37, 65, 38, 22, puis 209 (5/12) et 228 (6/12) : les Shorts commencent à être poussés. 1 commentaire sur les 3 premiers jours.
-- Instagram (Reels) : 167 (10 s regardées), 6, 97 (4,5 s), 4, 13, 69. Portée très irrégulière (2 Reels quasi invisibles) : à vérifier côté compte (statut du compte, alerte de connexion du 3 déc.). Stories de flashs : 12, 2 et 1 vues → quasi nul, aucun effet visible sur le Reel du jour.
-- Abonnés gagnés : non disponibles dans Buffer.
-- Défauts trouvés au rendu : (a) la 1re image de la vidéo du jour était VIDE (fondu d'entrée de l'accroche) alors que c'est l'image que TikTok montre au moment du swipe ; (b) une accroche longue (« Ton dossier médical exposé ? ») était rétrécie sur une ligne et sortait plus petite que le sous-titre.
-- OCTET Décrypte : ép. 1 du 6 déc. jamais publié (aucune tâche programmée ne le produit).
-- Décisions de la semaine (2 changements au total) :
-  1. Moteur (engine/cyberflash.py) : accroche entière visible dès 0,0 s (plus de fondu d'entrée), "big" plus gros (170 px) et coupé sur 2 lignes au lieu d'être rétréci ; aperçu à 0,0 s obligatoire (INSTRUCTIONS.md étape 3). Aperçus vérifiés sur les épisodes du 2 au 7 déc. + rendu complet OK.
-  2. Test A/B de la semaine : l'outro CONVERSION (demande de Kevin, déjà en place), jours impairs contre jours pairs.
-- Flashs : on GARDE le rythme décidé par Kevin (1 par jour max, barre haute) ; ils font plus de vues que la vidéo du jour, donc relance de la tâche recommandée à Kevin. Le soir (19 h–21 h 30) semble porter : à confirmer sur ≥ 5 flashs avant d'en faire une règle.
-- Hypothèses pour le 14 déc. : (1) avec une 1re image pleine, la durée moyenne TikTok passe au-dessus de 4 s ; (2) les vues YouTube restent ≥ 150 par Short ; (3) les flashs relancés restent ≥ la vidéo du jour en vues sans la faire baisser. Si (1) échoue encore : voix off synthétique (15 déc.) et mouvement fort dès la 1re image.
+### Revue du 7 déc. 2026 (résumé)
+- TikTok vidéo du jour : médiane ≈ 240 vues, ≈ 2,5 s regardées. Flashs (4) : médiane ≈ 425 vues, 1,8 s, pas de cannibalisation ; les meilleurs entre 20 h et 21 h 30. YouTube : 22 → 228 vues (poussé à partir du 5 déc.). Instagram : 4 à 167 vues, stories de flashs ≈ 0.
+- Décisions : accroche visible dès la 1re image + "big" sur 2 lignes (moteur) ; test A/B outro CONVERSION (pairs/impairs). Flashs gardés à 1/jour, relance de la tâche recommandée.
 - Palette semaine 2 (7–13 déc.) : « Vert matrix ».
 - 10 déc. 2026 (retour de Kevin) : les noms d'entreprises ne parlent pas assez (Hargreaves Lansdown, NAB…). Priorité aux marques connues de tous (Amazon, Apple, Google, Meta, Microsoft, Carrefour…) : n° 1 et accroche sur une marque connue, au moins 2 news sur 3. À la revue du lundi, comparer la rétention des vidéos « grande marque » contre les autres.
 - 13 déc. 2026 (demande de Kevin) : SON CONTINU. Toutes les vidéos (9 h et flashs) partagent le même morceau (la mineur, ≈ 102 BPM), commencent et finissent sur la mineur sans fondu, en mesures entières : en faisant défiler le profil dans un sens ou dans l'autre, la musique enchaîne au lieu de repartir d'une intro ; le milieu varie chaque jour. Effet à regarder à la revue du lundi : rétention en fin de vidéo et taux de boucle.
+
+### Revue du 14 déc. 2026 (chiffres Buffer, 7–13 déc. ; aucune capture native reçue)
+- Palette semaine 3 (14–20 déc.) : « Violet néon ».
+- TikTok, vidéo du jour (vues · durée moyenne regardée) : 7/12 200 · 2,5 s ; 8/12 304 · 3,2 s ; 9/12 220 · 2,5 s ; 10/12 197 · 1,7 s ; 11/12 204 · 3,2 s ; 12/12 242 · 3,4 s ; 13/12 206 · 2,3 s. Médiane 206 vues (≈ 240 la semaine 1), 2,5 s regardées (≈ 7-10 % d'une vidéo de 32-35 s). 0 à 3 likes, 0 commentaire, 0 partage. Hypothèse (1) « > 4 s avec 1re image pleine » ÉCHOUE encore.
+- YouTube : 190, 173, 185, 168, 168, 210, 198 → médiane 185 : hypothèse (2) ≥ 150 TENUE, mais plateau. 4 likes en tout.
+- Instagram (Reels) : 40, 26, 12, 20, 6, 32, 34 → médiane 26 (portée très faible) ; 3 à 5 s regardées. 1 partage (8/12). Les « commentaires » comptés sont notre 1er commentaire.
+- Flashs : AUCUN cette semaine (tâche en pause depuis le 4 déc., relance non faite) → comparaison et cannibalisation non mesurables ; stories Instagram : aucune. Hypothèse (3) non testée.
+- Marques connues (règle du 10 déc.) : accroche avec marque connue ou geste « tu » (DoorDash/livraison, Orange, Ryanair) = 3,2-3,4 s regardées ; sans marque connue (LG, clinique, Hargreaves Lansdown, ministères) = 1,7-2,5 s. Signal net (+ ≈ 1 s) sur 7 vidéos.
+- Test outro pair/impair : impairs 200-220 vues / 2,3-3,2 s ; pairs 197-304 / 1,7-3,4 s. Non concluant et non mesurable : presque personne n'atteint l'outro. Arrêté, version CONVERSION gardée (idée de Kevin).
+- Durée : les vidéos sont passées de 23,5 s à 35,5 s cette semaine (contexte + news de 10 s, demandes de Kevin), sans hausse de la durée regardée → le % regardé en entier baisse mécaniquement.
+- Son continu (13 déc.) : 1 seul jour de données, effet non mesurable.
+- Veille web : le consensus 2026 des guides (non vérifiés, sources commerciales) = l'élément le plus concret dans la 1re seconde, du MOUVEMENT visible dès la 1re seconde, texte grand et contrasté dès 0,5 s (beaucoup de vues sans le son).
+- Décisions (2 changements) :
+  1. Accroche « TU + MARQUE » (INSTRUCTIONS.md) : "big" = question au spectateur avec le nom de la marque connue (« Tu prends Ryanair ? »), "sub" = chiffre ou conséquence, plus de « et 2 autres alertes ».
+  2. Test A/B DURÉE jusqu'au 21 déc. : jours impairs 2 news (≈ 25,5 s), jours pairs 3 news (≈ 35,5 s). Métrique : durée moyenne et % regardé en entier (captures natives), puis vues.
+  Voix synthétique reportée au 21 déc. (pas 3 changements à la fois). Mouvement dès la 1re image (zoom du "big") = candidat n° 1 de la semaine 4 si l'accroche ne passe pas 3,5 s.
+- Hypothèses pour le 21 déc. : (1) avec « TU + MARQUE », médiane TikTok ≥ 3,2 s regardées ; (2) les vidéos à 2 news ont un % regardé en entier ≥ 1,3× celui des vidéos à 3 news, à vues égales ou supérieures ; (3) YouTube reste ≥ 170 vues par Short ; (4) si la tâche flashs est relancée, flashs ≥ vidéo du jour en vues.
+- Revue de pivot du 4 janv. : à ce rythme (aucune vidéo > 1 000 vues, ≈ 8 % regardé), le critère de changement d'angle serait atteint. Préparer « l'arnaque de la semaine » comme 2e angle.
