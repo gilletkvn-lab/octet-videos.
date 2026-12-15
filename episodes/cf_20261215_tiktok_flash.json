@@ -1,0 +1,46 @@
+{
+ "id": "cyberflash_20261215_tiktok_flash",
+ "date": "MAR. 15 DÉC.",
+ "ticker": "MAIL ILOVEPDF SUSPECT ? NE CLIQUE PAS, VA DIRECTEMENT SUR LE SITE",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 1.5,
+   "big": "T'as iLovePDF ?",
+   "sub": "Ton e-mail **peut-être copié**"
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "ESPAGNE · RÉVÉLÉ LE 14 DÉC.",
+   "stamp": "INFILTRÉ",
+   "label": "Un pirate chez iLovePDF",
+   "line": "Le site pour **convertir tes PDF** a été visité par un pirate **le 3 décembre**.",
+   "src": "Sources : e-mail d'iLovePDF (IT-Connect, FrenchBreaches), 14 déc."
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "CONFIRMÉ PAR ILOVEPDF",
+   "stamp": "EXPOSÉS",
+   "label": "Ton nom et ton e-mail",
+   "line": "Noms et e-mails **peut-être copiés**. Fichiers et mots de passe **épargnés**, dit le site.",
+   "src": "Sources : iLovePDF via IT-Connect, TechJuice, 14-15 déc."
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "LE BON RÉFLEXE",
+   "stamp": "NE CLIQUE PAS",
+   "label": "Gare aux faux mails iLovePDF",
+   "line": "Un mail te demande un **document à télécharger** ou ton mot de passe ? **Ne clique pas.**",
+   "src": "Sources : FrenchBreaches, IT-Connect, 14 déc."
+  },
+  {
+   "type": "outro",
+   "dur": 3.0,
+   "line": "Le prochain Cyber Flash **demain matin.**",
+   "cta": "Abonne-toi"
+  }
+ ]
+}

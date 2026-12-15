@@ -1,0 +1,85 @@
+{
+ "id": "cyberflash_20261215",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "dark",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 15 DÉC. 2026",
+     "big": "Tu utilises iLovePDF ?",
+     "sub": "Ton nom et ton e-mail **peut-être copiés**"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "cloud",
+   "n": 1,
+   "of": 2,
+   "text": {
+    "fr": {
+     "chip": "ESPAGNE · 14 DÉC.",
+     "stamp": "INFILTRÉ",
+     "label": "iLovePDF, le site pour convertir tes PDF",
+     "brand": "iLovePDF",
+     "ctx": "Le site star des PDF avoue une intrusion le 3 déc. : noms et e-mails peut-être copiés.",
+     "line": "Fichiers épargnés. **Faux mail iLovePDF ? Ne clique pas.**",
+     "src": "Sources : e-mail iLovePDF (IT-Connect, FrenchBreaches), 14 déc."
+    }
+   },
+   "brand_bg": [
+    229,
+    50,
+    45
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "cloud",
+   "n": 2,
+   "of": 2,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · 14 DÉC.",
+     "stamp": "ENCORE",
+     "label": "Cerballiance, labos d'analyses médicales",
+     "brand": "Cerballiance",
+     "ctx": "Le réseau de 700 labos confirme une 3e fuite en 2 ans : identité, coordonnées, n° de Sécu.",
+     "line": "Faux remboursement ? **Appelle ton labo.**",
+     "src": "Sources : AFP (via Boursorama), Cerballiance, Cnil, 14 déc."
+    }
+   },
+   "brand_bg": [
+    0,
+    84,
+    150
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}
