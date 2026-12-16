@@ -1,0 +1,88 @@
+{
+ "id": "cyberflash_20261216",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "dark",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 16 DÉC. 2026",
+     "big": "Tu achètes sur Cdiscount ?",
+     "sub": "Ton **mot de passe** a pu être capté"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gift",
+   "n": 1,
+   "of": 2,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · 15 DÉC.",
+     "stamp": "PIÉGÉ",
+     "label": "Cdiscount, le géant de l'achat en ligne",
+     "brand": "Cdiscount",
+     "ctx": "Le géant de l'achat en ligne prévient : nom, adresse, e-mail et mot de passe ont pu être captés.",
+     "line": "Carte épargnée. **Mot de passe réutilisé ? Change-le.**",
+     "src": "Sources : e-mail Cdiscount (KultureGeek, Fuites Infos), 15 déc."
+    }
+   },
+   "brand_bg": [
+    0,
+    70,
+    170
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gift",
+   "n": 2,
+   "of": 2,
+   "count_from": 0,
+   "count_to": 500000,
+   "text": {
+    "fr": {
+     "chip": "ESPAGNE · 14 DÉC.",
+     "fmt": "{:,} cartes",
+     "sep": " ",
+     "label": "Redsys, les paiements par carte en Espagne",
+     "brand": "Redsys",
+     "ctx": "Le géant espagnol du paiement par carte avoue une attaque le 30 nov. : cartes peut-être touchées.",
+     "line": "Aucune fraude vue. **Surveille tes relevés.**",
+     "src": "Sources : Reuters, Redsys, 15 déc."
+    }
+   },
+   "brand_bg": [
+    215,
+    25,
+    32
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}

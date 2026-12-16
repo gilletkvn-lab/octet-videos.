@@ -1,0 +1,46 @@
+{
+ "id": "cyberflash_20261216_tiktok_flash",
+ "date": "MER. 16 DÉC.",
+ "ticker": "MÊME MOT DE PASSE QUE SUR CDISCOUNT ? CHANGE-LE PARTOUT",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 1.5,
+   "big": "T'as Cdiscount ?",
+   "sub": "Ton **mot de passe** a pu fuiter"
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "FRANCE · RÉVÉLÉ LE 15 DÉC.",
+   "stamp": "PIÉGÉ",
+   "label": "Le site Cdiscount visé",
+   "line": "Le site a été visé par un pirate. Ce que tu y tapais a pu être **capté**.",
+   "src": "Sources : e-mail Cdiscount, KultureGeek, 15 déc."
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "CONFIRMÉ PAR CDISCOUNT",
+   "stamp": "CAPTÉS",
+   "label": "Nom, adresse, mot de passe",
+   "line": "Nom, adresse, e-mail et **mot de passe**. Ta **carte bancaire** est épargnée, dit Cdiscount.",
+   "src": "Sources : e-mail Cdiscount, KultureGeek, 15 déc."
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "LE BON RÉFLEXE",
+   "stamp": "CHANGE-LE",
+   "label": "Même mot de passe ailleurs ?",
+   "line": "Change-le **partout**, ta boîte mail d'abord. Méfie-toi des **faux appels Cdiscount**.",
+   "src": "Sources : Cdiscount, Fuites Infos, 15-16 déc."
+  },
+  {
+   "type": "outro",
+   "dur": 3.0,
+   "line": "Le prochain Cyber Flash **demain matin.**",
+   "cta": "Abonne-toi"
+  }
+ ]
+}
