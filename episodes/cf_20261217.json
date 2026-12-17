@@ -1,0 +1,66 @@
+{
+ "id": "cyberflash_20261217",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "tense",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 17 DÉC. 2026",
+     "big": "Pirates dopés à l'IA",
+     "sub": "Même la **Justice américaine** y passe"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "ai",
+   "n": 1,
+   "of": 2,
+   "text": {
+    "fr": {
+     "chip": "USA · 16 DÉC.",
+     "stamp": "PIRATÉE",
+     "label": "La Justice américaine (DOJ)",
+     "ctx": "Via une faille Microsoft, des pirates aidés par l'IA ont visé près de 80 administrations US.",
+     "line": "Un système d'alerte coupé. **L'IA attaque en série.**",
+     "src": "Sources : Reuters, BleepingComputer, Forbes, 14-16 déc."
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gov",
+   "n": 2,
+   "of": 2,
+   "count_from": 0,
+   "count_to": 1276,
+   "text": {
+    "fr": {
+     "chip": "BELGIQUE · 16 DÉC.",
+     "fmt": "{:,} comptes",
+     "sep": " ",
+     "label": "Helan, mutualité belge",
+     "ctx": "Des intrus sont entrés dans des espaces « Mon Helan » et y ont ajouté de fausses procurations.",
+     "line": "Mutuelle en ligne ? **Vérifie qui a procuration.**",
+     "src": "Source : Helan (Belga, via La Libre), 16 déc."
+    }
+   }
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}

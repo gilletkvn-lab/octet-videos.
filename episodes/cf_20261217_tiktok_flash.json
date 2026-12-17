@@ -1,0 +1,46 @@
+{
+ "id": "cyberflash_20261217_tiktok_flash",
+ "date": "JEU. 17 DÉC.",
+ "ticker": "FAILLE CORRIGÉE = MISE À JOUR À FAIRE TOUT DE SUITE",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 1.5,
+   "big": "Pirates dopés à l'IA",
+   "sub": "Même la **Justice américaine** y passe"
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "USA · RÉVÉLÉ LE 16 DÉC.",
+   "stamp": "PIRATÉE",
+   "label": "La Justice américaine visée",
+   "line": "Des pirates aidés par une **IA** sont entrés dans un de ses systèmes d'alerte.",
+   "src": "Sources : Reuters, Forbes, BleepingComputer, 16 déc."
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "UNE VAGUE D'ATTAQUES",
+   "stamp": "EN SÉRIE",
+   "label": "Près de 80 cibles",
+   "line": "NASA, Énergie… près de **80 administrations** américaines visées en quelques jours.",
+   "src": "Source : Reuters, 14 déc."
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "LE BON RÉFLEXE",
+   "stamp": "À JOUR",
+   "label": "La faille était corrigée",
+   "line": "Microsoft avait sorti le correctif. Les retardataires ont payé : **fais tes mises à jour.**",
+   "src": "Sources : Microsoft, Reuters, BleepingComputer, 16 déc."
+  },
+  {
+   "type": "outro",
+   "dur": 3.0,
+   "line": "Le prochain Cyber Flash **demain matin.**",
+   "cta": "Abonne-toi"
+  }
+ ]
+}
