@@ -1,0 +1,85 @@
+{
+ "id": "cyberflash_20261218",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "pulse",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 18 DÉC. 2026",
+     "big": "Tu réserves sur Booking ?",
+     "sub": "Ta **pièce d'identité** a pu fuiter"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "cloud",
+   "n": 1,
+   "of": 2,
+   "text": {
+    "fr": {
+     "chip": "EUROPE · 17 DÉC.",
+     "stamp": "EXPOSÉES",
+     "label": "Booking.com, réservations d'hôtels",
+     "brand": "Booking.com",
+     "ctx": "Chez son prestataire de vérification, un intrus a pu voir des copies de cartes d'identité et de passeports.",
+     "line": "Un crédit à ton nom ? **Surveille ton courrier.**",
+     "src": "Sources : Booking (Belga, La Libre), Tom's Guide, 17 déc."
+    }
+   },
+   "brand_bg": [
+    0,
+    53,
+    128
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gift",
+   "n": 2,
+   "of": 2,
+   "text": {
+    "fr": {
+     "chip": "ANGLETERRE · 16 DÉC.",
+     "stamp": "TOUCHÉ",
+     "label": "Liverpool FC, le club de foot",
+     "brand": "Liverpool FC",
+     "ctx": "Via Yotpo, sous-traitant de sa boutique, noms, adresses et achats de fans ont pu être copiés.",
+     "line": "Ni carte ni mot de passe. **Gare aux faux mails.**",
+     "src": "Sources : Liverpool FC (BBC), FrenchBreaches, 16 déc."
+    }
+   },
+   "brand_bg": [
+    200,
+    16,
+    46
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}

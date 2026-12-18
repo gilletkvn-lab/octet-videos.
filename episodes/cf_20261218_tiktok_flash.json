@@ -1,0 +1,46 @@
+{
+ "id": "cyberflash_20261218_tiktok_flash",
+ "date": "VEN. 18 DÉC.",
+ "ticker": "MAIL DE BOOKING ? VÉRIFIE DANS L'APPLI, PAS PAR LE LIEN",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 1.5,
+   "big": "T'es sur Booking ?",
+   "sub": "Ta **pièce d'identité** a pu fuiter"
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "EUROPE · RÉVÉLÉ LE 17 DÉC.",
+   "stamp": "EXPOSÉES",
+   "label": "Pièces d'identité exposées",
+   "line": "Un sous-traitant de Booking vérifie les identités. **Un intrus y est entré.**",
+   "src": "Sources : Booking (Belga, La Libre), Tom's Guide, 17 déc."
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "CE QUE ÇA CHANGE",
+   "stamp": "TES PAPIERS",
+   "label": "Copies de tes papiers",
+   "line": "Cartes d'identité et passeports ont pu être vus. **Risque : un crédit à ton nom.**",
+   "src": "Sources : Booking (La Libre), Fuites Infos, 17 déc."
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "LE BON RÉFLEXE",
+   "stamp": "VIGILANCE",
+   "label": "Ce que tu peux faire",
+   "line": "Surveille ton courrier et ta banque. **Faux mail Booking ? Ne clique pas.**",
+   "src": "Sources : Tom's Guide, Selectra, 17 déc."
+  },
+  {
+   "type": "outro",
+   "dur": 3.0,
+   "line": "Le prochain Cyber Flash **demain matin.**",
+   "cta": "Abonne-toi"
+  }
+ ]
+}
