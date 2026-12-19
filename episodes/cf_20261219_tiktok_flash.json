@@ -1,0 +1,46 @@
+{
+ "id": "cyberflash_20261219_tiktok_flash",
+ "date": "SAM. 19 DÉC.",
+ "ticker": "MESSAGE DU FISC ? NE PAIE RIEN VIA UN LIEN",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 1.5,
+   "big": "Ton fisc belge piraté ?",
+   "sub": "**600 000** Belges touchés"
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "BELGIQUE · RÉVÉLÉ LE 18 DÉC.",
+   "stamp": "VOLÉES",
+   "label": "Le fisc belge piraté",
+   "line": "**600 000 personnes** touchées : des pirates ont volé des données au fisc belge.",
+   "src": "Sources : SPF Finances (Belga, AFP), Le Soir, 18 déc."
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "CE QUE ÇA CHANGE",
+   "stamp": "ARNAQUES",
+   "label": "Des arnaques sur mesure",
+   "line": "Nom, code postal, parfois compte bancaire. **Gare aux faux messages « du fisc ».**",
+   "src": "Sources : SPF Finances (AFP), Linformatique, 18-19 déc."
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "LE BON RÉFLEXE",
+   "stamp": "NE PAIE RIEN",
+   "label": "Ce que tu peux faire",
+   "line": "Ne paie rien via un lien. **Les personnes touchées seront prévenues dès lundi.**",
+   "src": "Sources : SPF Finances (Belga), Beinsure, 18 déc."
+  },
+  {
+   "type": "outro",
+   "dur": 3.0,
+   "line": "Le prochain Cyber Flash **demain matin.**",
+   "cta": "Abonne-toi"
+  }
+ ]
+}

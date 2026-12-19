@@ -1,0 +1,70 @@
+{
+ "id": "cyberflash_20261219",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "dark",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 19 DÉC. 2026",
+     "big": "Ton fisc belge piraté ?",
+     "sub": "**600 000** Belges, données volées"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gov",
+   "n": 1,
+   "of": 2,
+   "count_from": 0,
+   "count_to": 600000,
+   "text": {
+    "fr": {
+     "chip": "BELGIQUE · 18 DÉC.",
+     "fmt": "{:,} Belges",
+     "sep": " ",
+     "label": "SPF Finances, le fisc belge",
+     "ctx": "Le fisc confirme un vol : noms et codes postaux, plus adresse et compte bancaire pour 27 000 personnes.",
+     "line": "Message « du fisc » ? **Ne paie rien via un lien.**",
+     "src": "Sources : SPF Finances (Belga, AFP), Le Soir, 18 déc."
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gift",
+   "n": 2,
+   "of": 2,
+   "text": {
+    "fr": {
+     "chip": "MONDE · 17 DÉC.",
+     "stamp": "MENACE",
+     "label": "Amazon, le géant de l'achat en ligne",
+     "brand": "Amazon",
+     "ctx": "Des pirates revendiquent 102 millions de données Amazon. Amazon répond : « aucune preuve » d'attaque.",
+     "line": "Rien de confirmé. **Faux mail Amazon ? Passe par l'appli.**",
+     "src": "Sources : Amazon (Cybernews), TechRadar, 17-18 déc."
+    }
+   },
+   "brand_bg": [35, 47, 62],
+   "brand_fg": [255, 153, 0],
+   "brand_ol": [255, 255, 255]
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}
