@@ -20,7 +20,7 @@
    "dur": 10.0,
    "icon": "gift",
    "n": 1,
-   "of": 2,
+   "of": 3,
    "text": {
     "fr": {
      "chip": "FRANCE · 19 DÉC.",
@@ -48,7 +48,7 @@
    "dur": 10.0,
    "icon": "gift",
    "n": 2,
-   "of": 2,
+   "of": 3,
    "text": {
     "fr": {
      "chip": "FRANCE · SÉRIE NOIRE",
@@ -64,6 +64,34 @@
     0,
     57,
     138
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "cloud",
+   "n": 3,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "BELGIQUE · 19 DÉC.",
+     "stamp": "BLOQUÉ",
+     "label": "bpost, la poste belge",
+     "brand": "bpost",
+     "ctx": "Des intrus sont entrés dans ses plateformes : l'outil d'étiquettes des webshops est à l'arrêt.",
+     "line": "Colis en route livrés. **Faux SMS bpost ? Ignore-le.**",
+     "src": "Sources : bpost (Belga, L'Avenir), iPhonote, 19-20 déc."
+    }
+   },
+   "brand_bg": [
+    239,
+    51,
+    64
    ],
    "brand_fg": [
     255,
