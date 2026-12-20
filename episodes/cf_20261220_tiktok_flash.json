@@ -1,0 +1,46 @@
+{
+ "id": "cyberflash_20261220_tiktok_flash",
+ "date": "DIM. 20 DÉC.",
+ "ticker": "CODE CAGNOTTE LECLERC = TA DATE DE NAISSANCE ? CHANGE-LE",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 1.5,
+   "big": "T'as la carte Leclerc ?",
+   "sub": "Tes **données** ont pu fuiter"
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "FRANCE · RÉVÉLÉ LE 19 DÉC.",
+   "stamp": "ENCORE",
+   "label": "Leclerc, 2e fuite en 4 mois",
+   "line": "Leclerc prévient ses clients : **un intrus a eu accès** au fichier des cartes fidélité.",
+   "src": "Sources : mail E.Leclerc (Ouest-France), Cyberattaque.org, 19 déc."
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "CE QUE ÇA CHANGE",
+   "stamp": "EXPOSÉ",
+   "label": "Ce qui a pu être vu",
+   "line": "Nom, adresse, téléphone, mail, date de naissance. **Pas ta carte bancaire.**",
+   "src": "Sources : E.Leclerc (Ouest-France), RCI, 19 déc."
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "LE BON RÉFLEXE",
+   "stamp": "CHANGE-LE",
+   "label": "Ce que tu peux faire",
+   "line": "Code cagnotte = ta date de naissance ? **Change-le.** Et méfie-toi des faux SMS.",
+   "src": "Sources : Cyberattaque.org, RCI, 19 déc."
+  },
+  {
+   "type": "outro",
+   "dur": 3.0,
+   "line": "Le prochain Cyber Flash **demain matin.**",
+   "cta": "Abonne-toi"
+  }
+ ]
+}

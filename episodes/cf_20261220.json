@@ -1,0 +1,85 @@
+{
+ "id": "cyberflash_20261220",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "pulse",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 20 DÉC. 2026",
+     "big": "T'as la carte Leclerc ?",
+     "sub": "Ton **adresse** et ton **téléphone** ont pu fuiter"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gift",
+   "n": 1,
+   "of": 2,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · 19 DÉC.",
+     "stamp": "FUITE",
+     "label": "E.Leclerc, la carte de fidélité",
+     "brand": "E.Leclerc",
+     "ctx": "2e fuite en 4 mois : un intrus a eu accès au fichier fidélité (nom, adresse, naissance).",
+     "line": "Code cagnotte = ta date de naissance ? **Change-le.**",
+     "src": "Sources : mail E.Leclerc (Ouest-France), Cyberattaque.org, 19 déc."
+    }
+   },
+   "brand_bg": [
+    0,
+    102,
+    179
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gift",
+   "n": 2,
+   "of": 2,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · SÉRIE NOIRE",
+     "stamp": "ENCORE",
+     "label": "Après Leclerc, C&A",
+     "brand": "C&A",
+     "ctx": "Via son service d'avis clients, des pirates ont copié noms, e-mails et commandes.",
+     "line": "Faux remboursement C&A ? **Garde ton code SMS.**",
+     "src": "Sources : C&A (FAQ), Fuites Infos, iPhonote, 18 déc."
+    }
+   },
+   "brand_bg": [
+    0,
+    57,
+    138
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}
