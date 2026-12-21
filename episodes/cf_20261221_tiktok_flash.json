@@ -1,0 +1,46 @@
+{
+ "id": "cyberflash_20261221_tiktok_flash",
+ "date": "LUN. 21 DÉC.",
+ "ticker": "UN MAIL CITE TON TRAJET EUROSTAR ? NE CLIQUE PAS",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 1.5,
+   "big": "Tu prends l'Eurostar ?",
+   "sub": "Tes **données** ont pu fuiter"
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "EUROPE · RÉVÉLÉ LE 20 DÉC.",
+   "stamp": "INTRUSION",
+   "label": "Eurostar alerte ses clients",
+   "line": "Un intrus est entré **chez un prestataire** qui gère des données de voyageurs.",
+   "src": "Sources : Eurostar (AFP), FrenchBreaches, 20 déc."
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "CE QUE ÇA CHANGE",
+   "stamp": "À RISQUE",
+   "label": "Ce qui a pu être vu",
+   "line": "Nom, mail, téléphone, trajet, place. **Pas ta carte, ni ton passeport.**",
+   "src": "Sources : Eurostar (AFP, L'essentiel), 20 déc."
+  },
+  {
+   "type": "news",
+   "dur": 7.0,
+   "chip": "LE BON RÉFLEXE",
+   "stamp": "MÉFIE-TOI",
+   "label": "Ce que tu peux faire",
+   "line": "Un mail cite ton trajet et demande de payer ? **Ne clique pas.**",
+   "src": "Conseil : Eurostar (AFP), 20 déc."
+  },
+  {
+   "type": "outro",
+   "dur": 3.0,
+   "line": "Le prochain Cyber Flash **demain matin.**",
+   "cta": "Abonne-toi"
+  }
+ ]
+}

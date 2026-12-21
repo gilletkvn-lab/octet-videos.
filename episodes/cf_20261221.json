@@ -1,0 +1,90 @@
+{
+ "id": "cyberflash_20261221",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "dark",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 21 DÉC. 2026",
+     "big": "Tu prends l'Eurostar ?",
+     "sub": "Ton **trajet** et ton **mail** ont pu fuiter"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "cloud",
+   "n": 1,
+   "of": 2,
+   "text": {
+    "fr": {
+     "chip": "EUROPE · 20 DÉC.",
+     "stamp": "INTRUSION",
+     "label": "Eurostar, le train Bruxelles-Paris-Londres",
+     "brand": "Eurostar",
+     "ctx": "Un prestataire a été piraté : noms, mails, téléphones, trajets et places ont pu être vus.",
+     "line": "Ni carte ni passeport. **Un mail cite ton trajet ? Ne clique pas.**",
+     "src": "Sources : Eurostar (AFP, L'essentiel), FrenchBreaches, 20 déc."
+    }
+   },
+   "brand_bg": [
+    22,
+    30,
+    72
+   ],
+   "brand_fg": [
+    255,
+    214,
+    0
+   ],
+   "brand_ol": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gift",
+   "n": 2,
+   "of": 2,
+   "text": {
+    "fr": {
+     "chip": "SUISSE · 19 DÉC.",
+     "stamp": "VOLÉ",
+     "label": "Rolex, l'horloger de luxe",
+     "brand": "Rolex",
+     "ctx": "L'horloger genevois confirme : un intrus a volé noms et e-mails de clients, parfois téléphone et adresse.",
+     "line": "Même le luxe tombe. **Faux mail Rolex ? Ne paie rien.**",
+     "src": "Sources : Rolex (Blick), iPhonote, Cyberattaque.org, 19 déc."
+    }
+   },
+   "brand_bg": [
+    0,
+    96,
+    57
+   ],
+   "brand_fg": [
+    228,
+    198,
+    112
+   ]
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}
