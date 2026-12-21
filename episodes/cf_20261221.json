@@ -20,7 +20,7 @@
    "dur": 10.0,
    "icon": "cloud",
    "n": 1,
-   "of": 2,
+   "of": 3,
    "text": {
     "fr": {
      "chip": "EUROPE · 20 DÉC.",
@@ -53,7 +53,7 @@
    "dur": 10.0,
    "icon": "gov",
    "n": 2,
-   "of": 2,
+   "of": 3,
    "count_from": 0,
    "count_to": 220,
    "text": {
@@ -77,6 +77,34 @@
     255,
     255,
     255
+   ]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gift",
+   "n": 3,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "SUISSE · 19 DÉC.",
+     "stamp": "VOLÉ",
+     "label": "Rolex, l'horloger de luxe",
+     "brand": "Rolex",
+     "ctx": "L'horloger genevois confirme : un intrus a volé noms et e-mails de clients, parfois téléphone et adresse.",
+     "line": "Même le luxe tombe. **Faux mail Rolex ? Ne paie rien.**",
+     "src": "Sources : Rolex (Blick), iPhonote, Cyberattaque.org, 19 déc."
+    }
+   },
+   "brand_bg": [
+    0,
+    96,
+    57
+   ],
+   "brand_fg": [
+    228,
+    198,
+    112
    ]
   },
   {
