@@ -51,29 +51,32 @@
   {
    "type": "news",
    "dur": 10.0,
-   "icon": "gift",
+   "icon": "gov",
    "n": 2,
    "of": 2,
+   "count_from": 0,
+   "count_to": 220,
    "text": {
     "fr": {
-     "chip": "SUISSE · 19 DÉC.",
-     "stamp": "VOLÉ",
-     "label": "Rolex, l'horloger de luxe",
-     "brand": "Rolex",
-     "ctx": "L'horloger genevois confirme : un intrus a volé noms et e-mails de clients, parfois téléphone et adresse.",
-     "line": "Même le luxe tombe. **Faux mail Rolex ? Ne paie rien.**",
-     "src": "Sources : Rolex (Blick), iPhonote, Cyberattaque.org, 19 déc."
+     "chip": "FRANCE · 19 DÉC.",
+     "fmt": "{:,} millions €",
+     "sep": " ",
+     "label": "Crédit Mutuel Arkéa, la banque de Fortuneo",
+     "brand": "Crédit Mutuel Arkéa",
+     "ctx": "Selon le parquet, des pirates ont volé environ 220 millions à la banque elle-même. 9 suspects mis en examen.",
+     "line": "Pas ton compte. **Faux SMS ? Appelle ta banque.**",
+     "src": "Sources : parquet de Paris (AFP, Blick), Clubic, 19-20 déc."
     }
    },
    "brand_bg": [
     0,
-    96,
-    57
+    72,
+    145
    ],
    "brand_fg": [
-    228,
-    198,
-    112
+    255,
+    255,
+    255
    ]
   },
   {
