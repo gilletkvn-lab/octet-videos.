@@ -1,0 +1,89 @@
+{
+ "id": "cyberflash_20261222",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "pulse",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 22 DÉC. 2026",
+     "big": "T'as la carte Carrefour ?",
+     "sub": "En Belgique, ton **adresse** a pu être copiée"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gift",
+   "n": 1,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "BELGIQUE · SÉRIE NOIRE",
+     "stamp": "COPIÉ",
+     "label": "Après Leclerc, Carrefour Belgique",
+     "brand": "Carrefour",
+     "ctx": "Après Leclerc, sa carte Bonus est visée : nom, adresse, naissance, téléphone et mail ont pu être copiés.",
+     "line": "Pas ta banque. **Faux bon d'achat ? C'est un piège.**",
+     "src": "Sources : Carrefour Belgique (RTBF), Cyberattaque.org, 20-21 déc."
+    }
+   },
+   "brand_bg": [0, 78, 159],
+   "brand_fg": [255, 255, 255]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gift",
+   "n": 2,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · 21 DÉC.",
+     "stamp": "FUITE",
+     "label": "Fnac Darty, l'électronique et l'électroménager",
+     "brand": "Fnac Darty",
+     "ctx": "Le groupe confirme : via une faille, des pirates ont pris noms, mails et adresses de clients.",
+     "line": "Ni carte ni mot de passe. **Faux SAV ? Raccroche.**",
+     "src": "Sources : Fnac Darty (AFP, franceinfo), Selectra, 21 déc."
+    }
+   },
+   "brand_bg": [225, 169, 37],
+   "brand_fg": [0, 0, 0]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "cloud",
+   "n": 3,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · 18 DÉC.",
+     "stamp": "PIRATÉS",
+     "label": "L'Express et Charlie Hebdo, la presse",
+     "brand": "L'Express · Charlie Hebdo",
+     "ctx": "Chez le prestataire de leurs abonnements, des pirates ont copié les coordonnées des abonnés.",
+     "line": "Même mot de passe ailleurs ? **Change-le.**",
+     "src": "Sources : L'Express, Charlie Hebdo (AFP, Ouest-France), 21 déc."
+    }
+   },
+   "brand_bg": [227, 6, 19],
+   "brand_fg": [255, 255, 255]
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}
