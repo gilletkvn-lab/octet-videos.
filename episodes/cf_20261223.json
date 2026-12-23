@@ -1,0 +1,93 @@
+{
+ "id": "cyberflash_20261223",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "tense",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 23 DÉC. 2026",
+     "big": "T'as un iPhone ?",
+     "sub": "Faille **exploitée** : mets-le à jour"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "cloud",
+   "n": 1,
+   "of": 2,
+   "text": {
+    "fr": {
+     "chip": "MONDE · 21 DÉC.",
+     "stamp": "FAILLE",
+     "label": "Apple, l'iPhone et l'iPad",
+     "brand": "Apple",
+     "ctx": "Mise à jour d'urgence : une faille de l'iPhone a déjà servi contre des personnes ciblées.",
+     "line": "Attaque ciblée, mais **mets ton iPhone à jour.**",
+     "src": "Sources : Apple (Bitdefender, CyberInsider), 21-22 déc."
+    }
+   },
+   "brand_bg": [
+    0,
+    0,
+    0
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ],
+   "brand_ol": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gift",
+   "n": 2,
+   "of": 2,
+   "count_from": 0,
+   "count_to": 935000,
+   "text": {
+    "fr": {
+     "chip": "BELGIQUE · SÉRIE NOIRE",
+     "fmt": "{:,} clients",
+     "sep": " ",
+     "label": "Ikea Belgique, via Yotpo",
+     "brand": "Ikea",
+     "ctx": "Encore le prestataire d'avis clients : noms et mails de clients IKEA Family exposés.",
+     "line": "Pas ta carte. **Faux mail Ikea ? Ne clique pas.**",
+     "src": "Sources : IKEA Belgique (VRT, ITdaily), Belga, 21-22 déc."
+    }
+   },
+   "brand_bg": [
+    0,
+    88,
+    163
+   ],
+   "brand_fg": [
+    255,
+    219,
+    0
+   ]
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}
