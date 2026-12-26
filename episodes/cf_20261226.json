@@ -1,0 +1,113 @@
+{
+ "id": "cyberflash_20261226",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "pulse",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 26 DÉC. 2026",
+     "big": "T'es chez TotalEnergies ?",
+     "sub": "Ton **espace client** a été piraté"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "cloud",
+   "n": 1,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "BELGIQUE · 23 DÉC.",
+     "stamp": "FERMÉ",
+     "label": "TotalEnergies, ton fournisseur d'énergie",
+     "brand": "TotalEnergies",
+     "ctx": "450 000 clients en Belgique : intrusion dans l'espace client, fermé. Noms et mails peut-être volés.",
+     "line": "Mail « facture urgente » ? **Ne clique pas.**",
+     "src": "Sources : TotalEnergies (Belga, La Libre, RTBF), 25 déc."
+    }
+   },
+   "brand_bg": [
+    227,
+    6,
+    19
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "ai",
+   "n": 2,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · 24 DÉC.",
+     "stamp": "PIRATÉ",
+     "label": "HelloFresh, les box repas livrées",
+     "brand": "HelloFresh",
+     "ctx": "Les box repas confirment : des pirates, aidés par l'IA, ont eu accès à des données clients.",
+     "line": "Adresse et téléphone visés. **SMS « colis bloqué » ? Piège.**",
+     "src": "Sources : HelloFresh (Global News, La Libre), 24 déc."
+    }
+   },
+   "brand_bg": [
+    145,
+    193,
+    30
+   ],
+   "brand_fg": [
+    0,
+    60,
+    30
+   ]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "cloud",
+   "n": 3,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · 24 DÉC.",
+     "stamp": "INFILTRÉ",
+     "label": "Aéroport de Nice, via un prestataire",
+     "brand": "Aéroport de Nice",
+     "ctx": "Chez un prestataire de La Poste, des pirates ont eu accès aux données de clients de l'aéroport.",
+     "line": "Pas ta carte. **On te la demande ? Arnaque.**",
+     "src": "Sources : Aéroport de Nice (Cyberattaque.org, LMI), 24-25 déc."
+    }
+   },
+   "brand_bg": [
+    0,
+    84,
+    159
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}
