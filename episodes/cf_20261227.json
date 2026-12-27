@@ -1,0 +1,85 @@
+{
+ "id": "cyberflash_20261227",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "tense",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 27 DÉC. 2026",
+     "big": "Ton eau chez Suez ?",
+     "sub": "Son site **coupé** par une cyberattaque"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "cloud",
+   "n": 1,
+   "of": 2,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · 24 DÉC.",
+     "stamp": "COUPÉ",
+     "label": "Suez, ton fournisseur d'eau",
+     "brand": "Suez",
+     "ctx": "Le géant de l'eau a coupé ses sites de factures après une cyberattaque. L'eau du robinet n'est pas touchée.",
+     "line": "Facture d'eau « impayée » ? **Ne paie pas.**",
+     "src": "Sources : Suez (Le Monde Informatique, Médi@terranée), 25 déc."
+    }
+   },
+   "brand_bg": [
+    0,
+    72,
+    150
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "cloud",
+   "n": 2,
+   "of": 2,
+   "text": {
+    "fr": {
+     "chip": "BELGIQUE · SÉRIE NOIRE",
+     "stamp": "ENCORE",
+     "label": "Proximus, après TotalEnergies",
+     "brand": "Proximus",
+     "ctx": "Après TotalEnergies, l'opérateur confirme un accès pirate à des fichiers de son site.",
+     "line": "Ton code PIN par SMS ? **Ne le donne jamais.**",
+     "src": "Sources : Proximus (Belga, La Libre, Brussels Times), 24-25 déc."
+    }
+   },
+   "brand_bg": [
+    92,
+    45,
+    145
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}
