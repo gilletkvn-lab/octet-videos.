@@ -6,7 +6,7 @@ Rôles (2 déc. 2026) : « Claude est le chef, Kevin est le département légal.
 
 ## Tests (lus par les tâches de production)
 - Test FLASH INFO TikTok : ARRÊTÉ (revue du 21 déc. 2026). Dès le 22 déc., la vidéo TikTok du jour redevient la même vidéo que YouTube et Facebook (format habituel, couleur de la semaine) ; plus de version *_tiktok_flash ni de couleur du jour. engine/flash.py ne sert plus qu'aux flashs (FLASH.md).
-- Test A/B DURÉE : prolongé jusqu'à la revue du 28 déc., alternance STRICTE (INSTRUCTIONS.md, étape 1).
+- Test A/B DURÉE : ARRÊTÉ le 27 déc. 2026 par Kevin (« c'est trop court ») : 3 news tous les jours dès le 28 déc. (INSTRUCTIONS.md, étape 1).
 
 ## Gouvernance (3 déc. 2026, décision de Kevin)
 - Kevin est l'actionnaire : il propose des idées. Claude est le directeur : il trie, décide, adapte ou refuse, et l'applique lui-même (fichiers du dépôt, tâches programmées). Claude explique brièvement ses choix à Kevin, surtout quand il modifie ou écarte une idée.
@@ -96,3 +96,4 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 - Décisions (2 changements) : (1) FLASH INFO TikTok ARRÊTÉ → retour au format habituel sur TikTok ; (2) Facebook Reels intégré à la production (INSTRUCTIONS.md étape 7, commentaire du jour en firstComment Facebook). Test de la semaine : DURÉE strict. Voix synthétique : toujours pas de voice/OK ni de validation de Kevin → pas de voix.
 - Hypothèses pour le 28 déc. : (1) TikTok format habituel : médiane ≥ 230 vues ET ≥ 2,5 s regardées ; (2) YouTube : les vidéos à 3 news (jours pairs) font ≥ 1,5× les vues des vidéos à 2 news ; (3) Facebook : médiane ≥ 40 personnes touchées sur ≥ 5 Reels.
 - Revue de pivot du 4 janv. : critère presque atteint (aucune vidéo > 1 000 vues, rétention ≈ 5-10 %). « L'arnaque de la semaine » reste le 2e angle prêt à lancer.
+- 27 déc. 2026 (décision de Kevin) : fin du test A/B DURÉE, la vidéo du jour passe à 3 news tous les jours (≈ 35,5 s) dès le 28 déc. Le 27 déc. est sorti à 2 news (demande arrivée trop tard pour une v2). À la revue : comparer vues YouTube et durée regardée TikTok avant/après.
