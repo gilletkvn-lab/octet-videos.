@@ -1,0 +1,89 @@
+{
+ "id": "cyberflash_20261228",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "pulse",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 28 DÉC. 2026",
+     "big": "T'utilises Mistral ?",
+     "sub": "Des pirates **dans son outil d'IA**"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "ai",
+   "n": 1,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · 27 DÉC.",
+     "stamp": "INTRUS",
+     "label": "Mistral AI, l'IA française de Le Chat",
+     "brand": "Mistral AI",
+     "ctx": "Le champion français de l'IA confirme : des pirates ont accédé à des espaces de son outil Vibe.",
+     "line": "Tes fichiers confiés à l'IA ? **Jamais de mot de passe.**",
+     "src": "Sources : Mistral AI (franceinfo, Cyberattaque.org), 27 déc."
+    }
+   },
+   "brand_bg": [250, 80, 15],
+   "brand_fg": [255, 255, 255]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gov",
+   "n": 2,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "BELGIQUE · 27 DÉC.",
+     "stamp": "CRISE",
+     "label": "La Fédération Wallonie-Bruxelles",
+     "brand": "Wallonie-Bruxelles",
+     "ctx": "Incident cyber majeur : des services informatiques sont coupés, cellule de crise. Salaires des profs pas menacés.",
+     "line": "Mail « change ton mot de passe » ? **Méfiance.**",
+     "src": "Sources : cabinet Degryse (Belga, Sudinfo), 27 déc."
+    }
+   },
+   "brand_bg": [255, 255, 255],
+   "brand_fg": [200, 16, 46]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "cloud",
+   "n": 3,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "ROYAUME-UNI · SÉRIE NOIRE",
+     "stamp": "TOUCHÉ",
+     "label": "Vodafone, après Proximus",
+     "brand": "Vodafone",
+     "ctx": "Après Proximus, l'opérateur confirme : des pirates ont vu des infos de moins de 25 000 clients.",
+     "line": "Appel « de ton opérateur » ? **Raccroche et rappelle.**",
+     "src": "Sources : Vodafone (Security Affairs, Neowin), 27 déc."
+    }
+   },
+   "brand_bg": [230, 0, 0],
+   "brand_fg": [255, 255, 255]
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}
