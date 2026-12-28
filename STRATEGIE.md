@@ -52,12 +52,12 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 
 ### Ponctuelles, semaine du 1er déc. 2026 : toutes faites (identité, bio, handle, 17 abonnements ; détail dans engagement/JOURNAL.md).
 
-### Ponctuelles, semaine du 21 déc. 2026 (voir le bilan du 21 déc.)
-- [ ] Captures des stats natives TikTok, YouTube Studio (sources de trafic des Shorts depuis le 14 déc.) et Facebook (10 min). Reporté depuis le 7 déc.
-- [ ] Instagram : vérifier si le Reel du 21 déc. est apparu via Facebook ; sinon activer le partage automatique des Reels Facebook → Instagram dans Meta Business Suite (gratuit) (10 min).
-- [ ] Tâche « engagement » : lire le commentaire du jour dans metadata.facebook.firstComment du post Facebook et répondre sur Facebook au lieu d'Instagram (5 min).
+### Ponctuelles, semaine du 28 déc. 2026 (bilan du 28 déc. ; reprend les actions non faites du 21 déc.)
+- [ ] AVANT LE 4 JANV. (revue de pivot) : captures des stats natives des 28 derniers jours : YouTube Studio (sources de trafic des Shorts + « Regardé / Balayé »), TikTok (% regardé en entier, durée moyenne, abonnés gagnés), Facebook (10 min). Reporté depuis le 7 déc.
 - [ ] Relancer la tâche « flashs TikTok » (en pause depuis le 4 déc. ; 1 flash/jour max, TikTok seulement) (2 min).
-- [ ] YouTube Studio : validation du compte pour épingler les commentaires (5 min).
+- [ ] Instagram : activer le partage automatique des Reels Facebook → Instagram dans Meta Business Suite (gratuit), ou dire s'il marche déjà (10 min).
+- [ ] YouTube Studio : validation du compte (épinglage des commentaires) (5 min).
+- [ ] Tâche « engagement » : vérifier qu'elle lit metadata.facebook.firstComment et répond sur Facebook (5 min).
 
 ## Journal
 ### Semaine 1 (1–6 déc. 2026) — résumé des décisions
@@ -75,14 +75,11 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 - 10 déc. 2026 (retour de Kevin) : les noms d'entreprises ne parlent pas assez (Hargreaves Lansdown, NAB…). Priorité aux marques connues de tous (Amazon, Apple, Google, Meta, Microsoft, Carrefour…) : n° 1 et accroche sur une marque connue, au moins 2 news sur 3. À la revue du lundi, comparer la rétention des vidéos « grande marque » contre les autres.
 - 13 déc. 2026 (demande de Kevin) : SON CONTINU. Toutes les vidéos (9 h et flashs) partagent le même morceau (la mineur, ≈ 102 BPM), commencent et finissent sur la mineur sans fondu, en mesures entières : en faisant défiler le profil dans un sens ou dans l'autre, la musique enchaîne au lieu de repartir d'une intro ; le milieu varie chaque jour. Effet à regarder à la revue du lundi : rétention en fin de vidéo et taux de boucle.
 
-### Revue du 14 déc. 2026 (résumé ; chiffres Buffer 7–13 déc.)
-- Palette semaine 3 (14–20 déc.) : « Violet néon ».
-- TikTok vidéo du jour : médiane 206 vues, 2,5 s regardées ; 0 commentaire. YouTube : médiane 185 (plateau). Instagram : médiane 26. Aucun flash (tâche en pause).
-- Accroche avec marque connue ou « tu » = 3,2-3,4 s regardées contre 1,7-2,5 s sans. Test outro pair/impair arrêté (non mesurable).
-- Décisions : accroche « TU + MARQUE » ; test A/B DURÉE (impairs 2 news / pairs 3 news). Voix synthétique reportée.
-- 14 déc. 2026 (décision du directeur, go de Kevin) : test format FLASH INFO pour la vidéo TikTok du jour (YouTube et Instagram inchangés), dès le 15 déc. Constat : les 2 flashs FLASH INFO ont fait 756 et 578 vues contre 220–342 pour le format habituel ; base actuelle ~200 spectateurs/jour. Seul changement testé (même heure 9 h, même fréquence). Revue du 21 déc. : comparer les vues médianes TikTok ; objectif > 400. Décision notée ici : GARDER / ARRÊTER.
-- 15 déc. 2026 (Kevin, après le 1er jour) : on GARDE le format FLASH INFO sur TikTok pendant 1 semaine (jusqu'à la revue du 21 déc.), mais la couleur de fond de la vidéo TikTok change CHAQUE JOUR (modeles/palette_jour_tiktok.py, 7 couleurs) pour colorer le profil et ne pas aligner 10 fois la même vidéo. YouTube et Instagram gardent la couleur de la semaine. Correctif zone sûre du moteur des flashs (texte coupé à droite sur TikTok le 15 déc.) : modeles/flash_zone_sure_patch.py, obligatoire avant chaque rendu flash.
-- 19 déc. 2026 (Kevin : « ça va plus cliquer sur FB que YouTube ou Insta » ; TikTok reste ≈ 200 vues/jour) : décision du directeur, Facebook Reels REMPLACE Instagram dans Buffer à partir de la revue du 21 déc. (Instagram = la plus petite portée, médiane ≈ 26 vues ; YouTube gardé, ≈ 185 vues). Action de Kevin : déconnecter Instagram dans Buffer et déverrouiller la page Facebook « OCTET · Cyber Flash » (limite 3 canaux). Le 21 déc. : tester une fois si le partage automatique Facebook → Instagram de Meta reprend un Reel publié par Buffer ; adapter INSTRUCTIONS.md (post Facebook type reel, commentaire du jour en firstComment Facebook) et les tâches engagement/flashs. À mesurer sur ≥ 5 vidéos : vues Facebook contre l'ancienne médiane Instagram. TikTok : objectif FLASH INFO > 400 vues pas atteint à ce stade (≈ 200) → à trancher à la revue du 21 déc.
+### Revue du 14 déc. 2026 et semaine 3 (résumé)
+- Palette semaine 3 (14–20 déc.) : « Violet néon ». TikTok médiane 206 vues, 2,5 s ; YouTube médiane 185 ; Instagram 26 ; 0 commentaire.
+- Accroche avec marque connue ou « tu » = 3,2-3,4 s regardées contre 1,7-2,5 s → accroche « TU + MARQUE ». Test A/B DURÉE lancé. Test outro arrêté (non mesurable).
+- 14-15 déc. : test FLASH INFO pour la vidéo TikTok du jour (objectif > 400 vues), couleur du jour sur TikTok ; correctif zone sûre des flashs.
+- 19 déc. : Facebook Reels remplace Instagram dans Buffer dès le 21 déc. (Instagram = plus petite portée).
 
 ### Revue du 21 déc. 2026 (chiffres Buffer 7–21 déc. ; aucune capture native reçue)
 - Palette semaine 4 (21–27 déc.) : rose/magenta, « Rose électrique » d'après le rendu du 21 déc. (nom non consigné dans le dépôt).
@@ -98,3 +95,16 @@ La production quotidienne en tire 1 à 3 par jour (15 min maximum en tout). La r
 - Revue de pivot du 4 janv. : critère presque atteint (aucune vidéo > 1 000 vues, rétention ≈ 5-10 %). « L'arnaque de la semaine » reste le 2e angle prêt à lancer.
 - 27 déc. 2026 (décision de Kevin) : fin du test A/B DURÉE, la vidéo du jour passe à 3 news tous les jours (≈ 35,5 s) dès le 28 déc. Le 27 déc. est sorti à 2 news (demande arrivée trop tard pour une v2). À la revue : comparer vues YouTube et durée regardée TikTok avant/après.
 - 27 déc. 2026 (demande de Kevin) : COULEUR DU JOUR pour la vidéo du jour sur les 3 plateformes (et les flashs), dès le 28 déc. : modeles/palette_jour_tiktok.py après palette.py, 7 couleurs, jamais 2 jours de suite la même. Remplace la couleur de la semaine.
+
+### Revue du 28 déc. 2026 (chiffres Buffer au 28 déc. ; aucune capture native reçue)
+- Palette semaine 4 (21–27 déc.) : rose « Rose électrique » ; dès le 28 déc., couleur du jour (Kevin) à la place des palettes de la semaine.
+- TikTok, retour au format habituel (22–27 déc., 6 vidéos, 1 à 6 jours de recul) : 286, 264, 267, 257, 256, 267 vues → médiane 266 (FLASH INFO 15–21 déc. : 246 ; habituel 7–14 déc. : 214). Durée regardée médiane 2,4 s (FLASH INFO 1,2 s). Hypothèse (1) « ≥ 230 vues ET ≥ 2,5 s » : vues OUI, durée de justesse NON. Plus haut niveau TikTok depuis le début, mais très stable (≈ 260 ± 15) : l'algorithme nous montre à notre cercle, aucune vidéo ne décolle.
+- YouTube : 49, 52, 59, 31, 105, 59, 49 (21–27 déc.) → médiane 52 (69 la semaine d'avant, 185 avant le 14 déc.). Hypothèse (2) « 3 news ≥ 1,5× 2 news » : ÉCHOUE (3 news : médiane 50 ; 2 news : 59). La durée n'explique pas la chute. Pistes restantes : l'accroche-titre « TU + MARQUE » (lancée le 14 déc., même date que la chute) ou l'algorithme Shorts (vues comptées dès la 1re image depuis août 2026, reach jugé sur « Regardé / Balayé »). Sans les sources de trafic de YouTube Studio, on ne tranche pas.
+- Facebook Reels (21–27 déc.) : personnes touchées 69, 153, 113, 95, 194, 87, 12 (27 déc. encore frais) → médiane 95. Hypothèse (3) « ≥ 40 » : ATTEINTE (Instagram : 26). Facebook dépasse YouTube depuis le 22 déc. Mais 1 réaction en 7 Reels.
+- Sujets : meilleures vidéos sur TikTok ET Facebook = « T'as un iPhone ? Mets-le à jour » (3,3 s, 4 likes ; 113 FB), « T'as une amende ? Le site est coupé » (2,9 s, 3 likes ; 194 FB, record), Carrefour (2,7 s ; 153 FB). Plus faibles : Suez (1,5 s), PSG (2,0 s), TotalEnergies (2,0 s). Hypothèse : un objet ou un geste que TOUT LE MONDE a (iPhone, amende) + une action à faire bat « marque + tes données ont pu fuiter » (7 vidéos sur 10 depuis le 15 déc. disent « a pu fuiter » : lassitude probable).
+- Flashs : aucun (tâche toujours en pause) → comparaison et cannibalisation non mesurables ; stories Instagram impossibles (Instagram déconnecté).
+- Engagement : 0 commentaire de spectateur en 4 semaines, toutes plateformes.
+- Décisions : AUCUN nouveau changement de format cette semaine. Kevin a déjà fait les 2 changements de la semaine le 27 déc. (3 news tous les jours ; couleur du jour) : en ajouter un 3e rendrait la revue de pivot illisible. Plus aucun test en cours.
+- Hypothèses pour le 4 janv. : (1) 3 news : durée regardée TikTok ≥ 2,4 s et vues ≥ 250 malgré la vidéo plus longue ; (2) couleur du jour : pas d'effet mesurable attendu sur les vues (effet profil seulement) ; (3) Facebook reste ≥ 80 personnes touchées en médiane ; (4) YouTube < 80 en médiane si rien ne change.
+- REVUE DE PIVOT DU 4 JANV. (pré-décision) : le critère sera presque sûrement rempli (aucune vidéo > 1 000 vues ; durée regardée ≈ 2,5 s sur 35 s). On ne quitte pas la niche : on change d'ANGLE pour la vidéo du jour, avec « L'arnaque de la semaine / le geste utile » (arnaque ou faille qui touche un objet de tous les jours, comment s'en protéger en 3 secondes), comme le suggèrent iPhone et amende. Le 4 janv., écrire le format exact dans INSTRUCTIONS.md et l'appliquer au moins 1 jour sur 2 pendant 2 semaines, comparé aux jours « actu ». Voix synthétique : toujours pas de voice/OK validé → pas avant.
+
