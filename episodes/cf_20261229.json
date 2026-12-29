@@ -1,0 +1,118 @@
+{
+ "id": "cyberflash_20261229",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "pulse",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 29 DÉC. 2026",
+     "big": "T'achètes chez Sephora ?",
+     "sub": "Ton **adresse** et ton numéro concernés"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gift",
+   "n": 1,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · 27 DÉC.",
+     "stamp": "FUITÉ",
+     "label": "Sephora, le géant de la beauté",
+     "brand": "Sephora",
+     "ctx": "Sephora prévient des clients en France : leurs coordonnées ont été touchées chez un prestataire piraté.",
+     "line": "Pas ta carte. **Faux SMS Sephora ? Va sur l'appli.**",
+     "src": "Sources : Sephora (Fuites Infos, KultureGeek), 27-28 déc."
+    }
+   },
+   "brand_bg": [
+    0,
+    0,
+    0
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ],
+   "brand_ol": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "cloud",
+   "n": 2,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "ÉTATS-UNIS · 25 DÉC.",
+     "stamp": "VOLÉ",
+     "label": "Coinbase, la plateforme crypto",
+     "brand": "Coinbase",
+     "ctx": "La plateforme crypto confirme un vol via un bug à Noël : ≈ 80 millions de dollars selon des analystes.",
+     "line": "Clients pas touchés. **Mail alarmant ? C'est une arnaque.**",
+     "src": "Sources : Coinbase (Reuters, BleepingComputer), 26-27 déc."
+    }
+   },
+   "brand_bg": [
+    0,
+    82,
+    255
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gift",
+   "n": 3,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · SÉRIE NOIRE",
+     "stamp": "ENCORE",
+     "label": "Mr.Bricolage, après Sephora",
+     "brand": "Mr.Bricolage",
+     "ctx": "L'enseigne confirme : nom, adresse et historique d'achats de clients exposés chez un prestataire.",
+     "line": "Il connaît tes achats ? **Vérifie sur le site officiel.**",
+     "src": "Sources : Mr.Bricolage (Fuites Infos, Cyberattaque.org), 26-29 déc."
+    }
+   },
+   "brand_bg": [
+    227,
+    6,
+    19
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}
