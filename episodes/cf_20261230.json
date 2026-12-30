@@ -1,0 +1,90 @@
+{
+ "id": "cyberflash_20261230",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "pulse",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 30 DÉC. 2026",
+     "big": "T'as un PC Asus ?",
+     "sub": "**239 modèles** à ne plus utiliser"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "cloud",
+   "n": 1,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "MONDE · 29 DÉC.",
+     "stamp": "PÉRIMÉS",
+     "label": "Asus, les ordinateurs portables",
+     "brand": "Asus",
+     "ctx": "Asus conseille d'arrêter 239 anciens portables (Zenbook, séries X, T100) : une faille et plus aucune mise à jour.",
+     "line": "Vieux Asus ? **Vérifie ton modèle sur asus.com.**",
+     "src": "Sources : avis Asus (Notebookcheck, MakeUseOf), 28-29 déc."
+    }
+   },
+   "brand_bg": [0, 0, 0],
+   "brand_fg": [255, 255, 255],
+   "brand_ol": [255, 255, 255]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "ai",
+   "n": 2,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "ÉTATS-UNIS · 29 DÉC.",
+     "stamp": "DÉROBÉ",
+     "label": "Google, le créateur de l'IA Gemini",
+     "brand": "Google",
+     "ctx": "Google confirme : un pirate a volé à Noël le code de deux IA Gemini, via l'accès d'un employé.",
+     "line": "Pas tes données, dit Google. **Le code de l'IA, oui.**",
+     "src": "Sources : Google, dépôt SEC (CyberScoop, ABC News), 29-30 déc."
+    }
+   },
+   "brand_bg": [66, 133, 244],
+   "brand_fg": [255, 255, 255]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gift",
+   "n": 3,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · SÉRIE NOIRE",
+     "stamp": "ET DE 3",
+     "label": "Monoprix, après Sephora et Mr.Bricolage",
+     "brand": "Monoprix",
+     "ctx": "Après Mr.Bricolage, Monoprix prévient : nom, adresse et date de naissance de clients ont pu être vus.",
+     "line": "Points « qui expirent » ? **Ouvre l'appli, pas le lien.**",
+     "src": "Sources : Monoprix (Selectra, Fuites Infos), 29-30 déc."
+    }
+   },
+   "brand_bg": [255, 255, 255],
+   "brand_fg": [0, 0, 0]
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}
