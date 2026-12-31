@@ -1,0 +1,90 @@
+{
+ "id": "cyberflash_20261231",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "pulse",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 31 DÉC. 2026",
+     "big": "T'es propriétaire ?",
+     "sub": "Le cadastre **piraté**, le fisc confirme"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gov",
+   "n": 1,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · 28 DÉC.",
+     "stamp": "PIRATÉ",
+     "label": "Cadastre.gouv.fr, le site du fisc français",
+     "brand": "Cadastre · fisc",
+     "ctx": "Le fisc confirme : des pirates ont volé des données du cadastre, dont des infos sur des propriétaires.",
+     "line": "Espace impôts épargné. **Faux courrier ? Méfiance.**",
+     "src": "Sources : DGFiP (Selectra, Cyberattaque.org), 28 déc."
+    }
+   },
+   "brand_bg": [0, 0, 145],
+   "brand_fg": [255, 255, 255]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "cloud",
+   "n": 2,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "MONDE · 29 DÉC.",
+     "stamp": "INFECTÉS",
+     "label": "iPhone, le smartphone d'Apple",
+     "brand": "iPhone",
+     "ctx": "Des milliers d'iPhone infectés dans plus de 90 pays, dont la France, via de faux sites de vidéos.",
+     "line": "Mots de passe visés. **Mise à jour iOS, tout de suite.**",
+     "src": "Sources : iVerify (The Hacker News, Cyberattaque.org), 29-30 déc."
+    }
+   },
+   "brand_bg": [0, 0, 0],
+   "brand_fg": [255, 255, 255],
+   "brand_ol": [255, 255, 255]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gov",
+   "n": 3,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · SÉRIE NOIRE",
+     "stamp": "VANDALISÉ",
+     "label": "L'Assemblée nationale, après le cadastre",
+     "brand": "Assemblée nationale",
+     "ctx": "Son site affichait le pseudo de celui qui revendique le cadastre. Pas de vol prouvé, enquête ouverte.",
+     "line": "Lecornu : une vague **« sans précédent ».**",
+     "src": "Sources : parquet de Paris (LCP, Cyberattaque.org), 30 déc."
+    }
+   },
+   "brand_bg": [255, 255, 255],
+   "brand_fg": [0, 35, 149]
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}
