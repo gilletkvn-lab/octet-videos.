@@ -1,0 +1,113 @@
+{
+ "id": "cyberflash_20270101",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "pulse",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 1ER JANV. 2027",
+     "big": "T'es client Interflora ?",
+     "sub": "Un pirate revendique **1,6 million** de Français"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gift",
+   "n": 1,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · 30 DÉC.",
+     "stamp": "REVENDIQUÉ",
+     "label": "Interflora, la livraison de fleurs",
+     "brand": "Interflora",
+     "ctx": "Un pirate dit détenir les commandes de 1,6 million de clients : nom, adresse, téléphone.",
+     "line": "Rien de confirmé. **Faux SMS de livraison ? Ne clique pas.**",
+     "src": "Sources : Cyberattaque.org, FrenchBreaches, 30-31 déc."
+    }
+   },
+   "brand_bg": [
+    206,
+    17,
+    38
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gov",
+   "n": 2,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · SÉRIE NOIRE",
+     "stamp": "CONFIRMÉ",
+     "label": "France Titres (ex-ANTS), après le cadastre",
+     "brand": "France Titres · ANTS",
+     "ctx": "Le site des permis et cartes d'identité est coupé : l'État confirme une fuite de données.",
+     "line": "Ampleur inconnue. **Faux mail de l'ANTS ? Supprime-le.**",
+     "src": "Sources : ministère de l'Intérieur (Selectronic, Entrevue), 31 déc."
+    }
+   },
+   "brand_bg": [
+    0,
+    0,
+    145
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gift",
+   "n": 3,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · 25 DÉC.",
+     "stamp": "EXPOSÉS",
+     "label": "Caisse d'Épargne et Banque Populaire",
+     "brand": "Caisse d'Épargne",
+     "ctx": "Chez leur prestataire de factures, l'IBAN de clients professionnels a pu être exposé.",
+     "line": "Pas ton argent. **Surveille tes prélèvements.**",
+     "src": "Sources : Caisse d'Épargne (Fuites Infos, Médi@terranée), 30-31 déc."
+    }
+   },
+   "brand_bg": [
+    227,
+    6,
+    19
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}
