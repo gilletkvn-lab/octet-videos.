@@ -1,0 +1,118 @@
+{
+ "id": "cyberflash_20270102",
+ "series": "OCTET",
+ "fps": 30,
+ "mood": "pulse",
+ "scenes": [
+  {
+   "type": "intro",
+   "dur": 2.0,
+   "text": {
+    "fr": {
+     "tag": "CYBER FLASH · 2 JANV. 2027",
+     "big": "T'as réservé chez Accor ?",
+     "sub": "Des **réservations** vues par un pirate"
+    }
+   }
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gift",
+   "n": 1,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "MONDE · 29 DÉC.",
+     "stamp": "INFILTRÉ",
+     "label": "Accor (ibis, Novotel, Mercure)",
+     "brand": "Accor",
+     "ctx": "Le géant des hôtels prévient : un pirate a eu accès à des réservations (nom, e-mail, téléphone).",
+     "line": "Mots de passe épargnés. **Gare aux faux WhatsApp.**",
+     "src": "Sources : notification Accor (Fuites Infos, FrenchBreaches), 1er janv."
+    }
+   },
+   "brand_bg": [
+    30,
+    24,
+    82
+   ],
+   "brand_fg": [
+    214,
+    178,
+    94
+   ],
+   "brand_ol": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "gift",
+   "n": 2,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "BELGIQUE · NOUVEL AN",
+     "stamp": "EN PAUSE",
+     "label": "Beobank, la banque belge",
+     "brand": "Beobank",
+     "ctx": "Par précaution face aux cyberattaques, virements instantanés coupés jusqu'au 4 janvier.",
+     "line": "Pas d'attaque connue. **Virement urgent ? Anticipe.**",
+     "src": "Sources : ITdaily, Dutch IT Channel (De Tijd), 29-30 déc."
+    }
+   },
+   "brand_bg": [
+    0,
+    62,
+    126
+   ],
+   "brand_fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "type": "news",
+   "dur": 10.0,
+   "icon": "cloud",
+   "n": 3,
+   "of": 3,
+   "text": {
+    "fr": {
+     "chip": "FRANCE · 1ER JANV.",
+     "stamp": "TOUCHÉ",
+     "label": "Michelin, le géant du pneu",
+     "brand": "Michelin",
+     "ctx": "Le géant du pneu confirme un incident de cybersécurité : des systèmes isolés depuis le 28 décembre.",
+     "line": "Aucune fuite confirmée. **Retour sans date.**",
+     "src": "Sources : communiqué Michelin (AFP, Ouest-France), 1er janv."
+    }
+   },
+   "brand_bg": [
+    39,
+    80,
+    159
+   ],
+   "brand_fg": [
+    252,
+    229,
+    0
+   ]
+  },
+  {
+   "type": "outro",
+   "dur": 3.5,
+   "text": {
+    "fr": {
+     "line": "Le prochain Cyber Flash **demain à 9 h.**",
+     "cta": "Abonne-toi"
+    }
+   }
+  }
+ ]
+}
